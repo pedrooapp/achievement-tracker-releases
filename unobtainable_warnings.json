@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1795830035,
+  "updated_at": 1795904476,
   "games": {
     "366260": {
       "revision": 2,
@@ -1597,6 +1597,63 @@
         }
       },
       "status": "dlc_required"
+    },
+    "1922560": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "Achievement_GOSCC_63": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "Achievement_GOSCC_62": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "Achievement_GOSCC_58": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "Achievement_GOSCC_56": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "Achievement_GOSCC_55": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "Achievement_GOSCC_54": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "Achievement_GOSCC_59": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
     }
   },
   "tags": {}
