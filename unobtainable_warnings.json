@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796005644,
+  "updated_at": 1796005855,
   "games": {
     "366260": {
       "revision": 2,
@@ -1713,6 +1713,54 @@
         "Achievement_11": {
           "dlc_app_id": 273300,
           "dlc_name": "Outlast: Whistleblower DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
+    },
+    "2810210": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_SURV_csv_chicago": {
+          "dlc_app_id": 5327340,
+          "dlc_name": "Codename CURE II – Metropolis Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_MISSION_cbe_chicago": {
+          "dlc_app_id": 5327340,
+          "dlc_name": "Codename CURE II – Metropolis Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_MISSION_INSANE_cbe_chicago": {
+          "dlc_app_id": 5327340,
+          "dlc_name": "Codename CURE II – Metropolis Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_SURV_INSANE_csv_chicago": {
+          "dlc_app_id": 5327340,
+          "dlc_name": "Codename CURE II – Metropolis Pack",
           "tags": [
             "dlc_required"
           ],
