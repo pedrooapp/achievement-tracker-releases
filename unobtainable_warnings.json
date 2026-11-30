@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1795904476,
+  "updated_at": 1796005644,
   "games": {
     "366260": {
       "revision": 2,
@@ -1654,6 +1654,74 @@
         }
       },
       "status": "partial_broken"
+    },
+    "238320": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "Achievement_8": {
+          "dlc_app_id": 273300,
+          "dlc_name": "Outlast: Whistleblower DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "Achievement_9": {
+          "dlc_app_id": 273300,
+          "dlc_name": "Outlast: Whistleblower DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "Achievement_10": {
+          "dlc_app_id": 273300,
+          "dlc_name": "Outlast: Whistleblower DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "Achievement_12": {
+          "dlc_app_id": 273300,
+          "dlc_name": "Outlast: Whistleblower DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "Achievement_13": {
+          "dlc_app_id": 273300,
+          "dlc_name": "Outlast: Whistleblower DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "Achievement_11": {
+          "dlc_app_id": 273300,
+          "dlc_name": "Outlast: Whistleblower DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
     }
   },
   "tags": {}
