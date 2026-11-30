@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796005855,
+  "updated_at": 1796006104,
   "games": {
     "366260": {
       "revision": 2,
@@ -1761,6 +1761,124 @@
         "ACH_SURV_INSANE_csv_chicago": {
           "dlc_app_id": 5327340,
           "dlc_name": "Codename CURE II – Metropolis Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
+    },
+    "740130": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "TROPHY_ID_SPNL_SCENARIO_01": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TROPHY_ID_SPNL_SCENARIO_02": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TROPHY_ID_SPNL_SCENARIO_03": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TROPHY_ID_SPNL_SCENARIO_04": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TROPHY_ID_SPNL_SCENARIO_05": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TROPHY_ID_SPNL_DIVE": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TROPHY_ID_SPNL_NZM_PICTURE_ALL": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TROPHY_ID_SPNL_SUB_QUEST_CHARA_ALL": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TROPHY_ID_SPNL_SUB_QUEST_COMPLETE": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TROPHY_ID_SPNL_WEAPON_CREATION_ASPIRATION": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TROPHY_ID_SPNL_BATTLE_ARENA_COMPLETE": {
+          "dlc_app_id": 2391960,
+          "dlc_name": "Tales of ARISE - Beyond the Dawn Expansion",
           "tags": [
             "dlc_required"
           ],
