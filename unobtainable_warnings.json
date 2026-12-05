@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796477414,
+  "updated_at": 1796478433,
   "games": {
     "366260": {
       "revision": 2,
@@ -2183,6 +2183,21 @@
         }
       },
       "status": "partial_broken"
+    },
+    "1583230": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_KILL_KRUBIS": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        }
+      },
+      "status": "unobtainable_100"
     }
   },
   "tags": {},
