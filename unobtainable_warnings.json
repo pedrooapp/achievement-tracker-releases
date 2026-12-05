@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796478433,
+  "updated_at": 1796478472,
   "games": {
     "366260": {
       "revision": 2,
@@ -2185,7 +2185,7 @@
       "status": "partial_broken"
     },
     "1583230": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
