@@ -490,6 +490,19 @@ class RoleOnly(unittest.TestCase):
         self.assertFalse(sync.is_admin(d, {"author": {"id": "has-role", "bot": True}}, "g", set(), ROLE))
 
 
+class AppCommands(unittest.TestCase):
+    """Comandos de uma linha do Flag mode do app (colados no /apply)."""
+
+    def test_single_line_notes(self):
+        feed = {"games": {}}
+        run(feed, '!ach 620 apiname=ACH_1;Pedro Approbato obtainability=unobtainable add=mp_required | en="Needs co-op." | pt="Precisa de co-op."')
+        a = feed["games"]["620"]["achievements"]["Pedro Approbato"]
+        self.assertEqual((a["obtainability"], a["tags"], a["note_en"], a["note_pt"]), ("unobtainable", ["mp_required"], "Needs co-op.", "Precisa de co-op."))
+        run(feed, '!shutdown 620 2027-01-31 scope="Online mode" achievements=ACH_1 | en="Servers off." | pt="Servidores desligados."')
+        info = feed["games"]["620"]["shutdown_info"]
+        self.assertEqual((info["scope"], info["target_achievements"], info["summary_pt"]), ("Online mode", ["ACH_1"], "Servidores desligados."))
+
+
 class Flaggers(unittest.TestCase):
     SID = "76561198000000001"
 

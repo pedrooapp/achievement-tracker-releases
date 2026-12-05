@@ -159,6 +159,31 @@ export function steamId64Of(v) {
   return s;
 }
 
+/**
+ * Comandos de texto que `/apply` aceita (os que mudam o feed). O Discord só entrega o texto de
+ * mensagens comuns ao bot com o "Message Content Intent"; pelo /apply o texto chega como opção
+ * e volta no bloco que o sync lê, então funciona sempre.
+ */
+const APPLY_COMMANDS = [
+  "ach", "setwarning", "clearwarning", "fix", "fixed", "cleartags", "clear_tags", "notags",
+  "shutdown", "setshutdown", "removeshutdown", "remove", "tag",
+  "allowflagger", "addflagger", "removeflagger", "delflagger",
+];
+
+/** Texto colado no /apply (ex.: o comando do Flag mode do app) → o mesmo comando, validado. */
+export function applyTextOf(v) {
+  // Uma linha só (opção de texto do Discord); notas vão em `| en="…" | pt="…"`.
+  let text = String(v ?? "").replace(/```/g, "'".repeat(3)).replace(/[\r\n]+/g, " ").trim();
+  if (!text) throw new UserError("Paste a command, e.g. `!ach 220 apiname=ACH_1 obtainability=unobtainable`.");
+  if (!text.startsWith("!")) text = `!${text}`;
+  const name = text.slice(1).split(/\s+/)[0].toLowerCase();
+  if (!APPLY_COMMANDS.includes(name)) {
+    throw new UserError(`\`!${clean(name)}\` can't be used with /apply. Use: ${APPLY_COMMANDS.map((c) => `!${c}`).join(", ")}.`);
+  }
+  if (text.length > 1800) throw new UserError("The command is too long for one message.");
+  return text;
+}
+
 /** Comando de barra → comando de texto equivalente (o que o sync aplica). */
 export function toTextCommand(name, sub, values, feed) {
   switch (name) {
@@ -210,6 +235,8 @@ export function toTextCommand(name, sub, values, feed) {
       const app = appIdOf(values.appid);
       return clean(values.api_name) ? `!remove ${app} apiname=${targetsOf(values.api_name, "api_name")}` : `!remove ${app}`;
     }
+    case "apply":
+      return applyTextOf(values.command);
     case "allowflagger":
     case "removeflagger":
       return `!${name} ${steamId64Of(values.steam_id)}`;
@@ -232,6 +259,7 @@ const HELP = [
   "`/ach` mark achievements: `obtainability` (unobtainable · possibly_obtainable · broken_but_obtainable · none), `add_tags` / `remove_tags`, `date` (date_sensitive: the day it can be unlocked) + `frequency` (once · yearly), `dlc_app_id` (dlc_required: which DLC; the name comes from Steam), note",
   "`/shutdown` servers shutting down on a date (`date: YYYY-MM-DD`) or already off (`now`); `achievements`: none · all · `ACH_1;ACH_2` (they break on the date) · `/removeshutdown` takes it off",
   "`/remove` a game or some achievements · `/show` what's published · `/tag add|remove|list` names for your own tags",
+  "`/apply command:` paste a text command (like the ones the app's Flag mode builds: `!ach …`, `!shutdown …`) and it is published like the slash commands.",
   "`/allowflagger` · `/removeflagger` · `/listflaggers`: Steam accounts (SteamID64) that see the achievement flagging mode in the app. It only builds commands: they still have to be posted here by an admin.",
   `Built-in tags: ${BUILTIN_TAGS.join(", ")} (any new key works too; \`shutdown\` is not a tag)`,
   "Who gets notified: obtainability → players who don't have that achievement · `none` (or removing the mark/shutdown) → the same players, saying they can unlock it now · `date` → players who don't have it, on that day · shutdown → players below 100% · tags → nobody. The app writes the game summary from what's marked.",

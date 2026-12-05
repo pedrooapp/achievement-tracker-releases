@@ -117,6 +117,19 @@ test("/allowflagger, /removeflagger validam o SteamID64; /listflaggers lê o fee
   assert.match((await call(cmd("listflaggers", [], "someone"))).data.data.content, /Only admins/);
 });
 
+test("/apply publica o comando de texto colado (com ou sem !) e recusa os que não mudam o feed", async () => {
+  const text = '!ach 620 apiname=ACH_1;Pedro Approbato obtainability=unobtainable add=dlc_required | en="Needs it." | pt="Precisa."';
+  const ok = await call(cmd("apply", [opt("command", `  ${text}  `)]));
+  assert.equal(ok.data.data.flags, 0);
+  assert.ok(ok.data.data.content.includes("```text\n" + text + "\n```"));
+  assert.equal(toTextCommand("apply", null, { command: "shutdown 620 now achievements=all" }, FEED), "!shutdown 620 now achievements=all");
+  for (const bad of ["", "!show 620", "!help", "hello there"]) {
+    const res = await call(cmd("apply", [opt("command", bad)]));
+    assert.equal(res.data.data.flags, 64, bad);
+  }
+  assert.match((await call(cmd("apply", [opt("command", text)], "someone"))).data.data.content, /Only admins/);
+});
+
 test("texto com ``` não quebra o bloco", () => {
   const out = toTextCommand("ach", null, { appid: "5", api_name: "X", en: "bad ``` text" }, FEED);
   assert.equal(out, "!ach 5 apiname=X\nen: bad ''' text");

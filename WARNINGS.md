@@ -115,6 +115,13 @@ syntax). They're applied on the next sync, with no instant reply. Old forms stil
 (adds the achievements to the shutdown list), `!ach … tags=a,b` (replaces all tags), `!shutdown <appid> remove`
 and `!game <appid> obtainability=…` / `!game <appid> servers_shutdown shutdown=YYYY-MM-DD`.
 
+## /apply (paste a text command)
+
+Discord only gives the bot the text of normal messages when the bot has the "Message Content Intent", so
+`!` commands typed in the channel may be ignored. `/apply command:` takes the same text (for example the
+command built by the app's Flag mode) and publishes it like any slash command. Notes go on the same line:
+`!ach 220 apiname=ACH_1 obtainability=unobtainable | en="Broken since patch 2" | pt="Quebrada desde o patch 2"`.
+
 ## In-app flagging mode (allowed flaggers)
 
 Admins choose which Steam accounts see the flagging mode in the app's game details (select achievements by
