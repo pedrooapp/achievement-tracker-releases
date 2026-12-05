@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796472599,
+  "updated_at": 1796474180,
   "games": {
     "366260": {
       "revision": 2,
@@ -1928,6 +1928,224 @@
         "scope": null
       },
       "status": "servers_shutdown"
+    },
+    "2101960": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ANewPath": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "OneMansTrash": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "EyesOfTheVocation": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "Repurposed": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ShakenConviction": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "SecondWind": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "AgainstTheTide": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "AnEndToFear": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "LazarusProtocol": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "FluffyFriends": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "LacrimaeRerum": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACodeInsteadOfASoul": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "WeAreTimeless": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "UnlikelyAlliance": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ThroughAndThrough": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "PointBlank": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "LineThemUp": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "GameOfAppearances": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "AdvancedManeuvers": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "IAmTheWarden": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ANewAwakening": {
+          "dlc_app_id": 4768180,
+          "dlc_name": "Cronos: Lazarus",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
     }
   },
   "tags": {},
