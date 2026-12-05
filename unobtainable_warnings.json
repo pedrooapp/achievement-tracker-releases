@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796474994,
+  "updated_at": 1796476534,
   "games": {
     "366260": {
       "revision": 2,
@@ -2146,6 +2146,28 @@
         }
       },
       "status": "dlc_required"
+    },
+    "1451810": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {},
+      "shutdown_info": {
+        "achievement_scope": "specific",
+        "target_achievements": [
+          "ACH_CHALLENGER"
+        ],
+        "summary_en": "",
+        "summary_pt": "",
+        "scope": null,
+        "is_shutdown": true,
+        "shutdown_date": "2027-05-31"
+      },
+      "shutdown": {
+        "date": "2027-05-31",
+        "scope": null
+      },
+      "status": "servers_shutdown"
     }
   },
   "tags": {},
