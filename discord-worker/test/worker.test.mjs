@@ -8,7 +8,11 @@ const { publicKey, privateKey } = await crypto.subtle.generateKey({ name: "Ed255
 const rawPub = new Uint8Array(await crypto.subtle.exportKey("raw", publicKey));
 const hex = (b) => [...b].map((x) => x.toString(16).padStart(2, "0")).join("");
 
-const FEED = { games: { 219150: { revision: 1, status: "servers_shutdown" } }, tags: { grindy: { label_en: "Very grindy", breaks_100: false } } };
+const FEED = {
+  games: { 219150: { revision: 1, status: "servers_shutdown" } },
+  tags: { grindy: { label_en: "Very grindy", breaks_100: false } },
+  allowed_flaggers: ["76561198000000001"],
+};
 globalThis.fetch = async () => new Response(JSON.stringify(FEED));
 
 const env = {
@@ -98,6 +102,19 @@ test("/show lê o feed; autocomplete completa o último item da lista de tags", 
   assert.match((await call(cmd("show", [opt("appid", "219150")]))).data.data.content, /servers_shutdown/);
   const ac = await call({ type: 4, member: { user: { id: "admin1" } }, data: { name: "ach", options: [{ name: "add_tags", value: "mp_required, gri", focused: true, type: 3 }] } });
   assert.deepEqual(ac.data.data.choices, [{ name: "mp_required,grindy — Very grindy", value: "mp_required,grindy" }]);
+});
+
+test("/allowflagger, /removeflagger validam o SteamID64; /listflaggers lê o feed", async () => {
+  const ok = await call(cmd("allowflagger", [opt("steam_id", " 76561198000000002 ")]));
+  assert.match(ok.data.data.content, /```text\n!allowflagger 76561198000000002\n```/);
+  assert.equal(toTextCommand("removeflagger", null, { steam_id: "76561198000000001" }, FEED), "!removeflagger 76561198000000001");
+  for (const bad of ["123", "12345678901234567", "7656119800000000x"]) {
+    const res = await call(cmd("allowflagger", [opt("steam_id", bad)]));
+    assert.match(res.data.data.content, /not a SteamID64/);
+    assert.equal(res.data.data.flags, 64);
+  }
+  assert.match((await call(cmd("listflaggers", []))).data.data.content, /76561198000000001/);
+  assert.match((await call(cmd("listflaggers", [], "someone"))).data.data.content, /Only admins/);
 });
 
 test("texto com ``` não quebra o bloco", () => {

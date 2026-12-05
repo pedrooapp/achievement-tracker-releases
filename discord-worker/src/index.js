@@ -152,6 +152,13 @@ function targetsOf(v, field, { allowNone = false } = {}) {
   return names.join(";");
 }
 
+/** SteamID64 de conta individual (17 dígitos, 7656119…). Texto: o número não cabe em Number. */
+export function steamId64Of(v) {
+  const s = String(v ?? "").trim();
+  if (!/^7656119\d{10}$/.test(s)) throw new UserError(`\`${clean(s)}\` is not a SteamID64 (17 digits starting with 7656119).`);
+  return s;
+}
+
 /** Comando de barra → comando de texto equivalente (o que o sync aplica). */
 export function toTextCommand(name, sub, values, feed) {
   switch (name) {
@@ -203,6 +210,9 @@ export function toTextCommand(name, sub, values, feed) {
       const app = appIdOf(values.appid);
       return clean(values.api_name) ? `!remove ${app} apiname=${targetsOf(values.api_name, "api_name")}` : `!remove ${app}`;
     }
+    case "allowflagger":
+    case "removeflagger":
+      return `!${name} ${steamId64Of(values.steam_id)}`;
     case "tag": {
       const key = clean(values.key).toLowerCase();
       if (BUILTIN_TAGS.includes(key)) throw new UserError(`\`${key}\` is a built-in tag: its name is already translated in the app.`);
@@ -222,6 +232,7 @@ const HELP = [
   "`/ach` mark achievements: `obtainability` (unobtainable · possibly_obtainable · broken_but_obtainable · none), `add_tags` / `remove_tags`, `date` (date_sensitive: the day it can be unlocked) + `frequency` (once · yearly), `dlc_app_id` (dlc_required: which DLC; the name comes from Steam), note",
   "`/shutdown` servers shutting down on a date (`date: YYYY-MM-DD`) or already off (`now`); `achievements`: none · all · `ACH_1;ACH_2` (they break on the date) · `/removeshutdown` takes it off",
   "`/remove` a game or some achievements · `/show` what's published · `/tag add|remove|list` names for your own tags",
+  "`/allowflagger` · `/removeflagger` · `/listflaggers`: Steam accounts (SteamID64) that see the achievement flagging mode in the app. It only builds commands: they still have to be posted here by an admin.",
   `Built-in tags: ${BUILTIN_TAGS.join(", ")} (any new key works too; \`shutdown\` is not a tag)`,
   "Who gets notified: obtainability → players who don't have that achievement · `none` (or removing the mark/shutdown) → the same players, saying they can unlock it now · `date` → players who don't have it, on that day · shutdown → players below 100% · tags → nobody. The app writes the game summary from what's marked.",
   "Changes are published in about 1 minute (✅ on the message, or ❌ with the reason). The app picks it up on its own within about 15 seconds after that.",
@@ -268,6 +279,11 @@ async function handleCommand(interaction, env, ctx) {
     if (!game) return reply(`No warning published for \`${appId}\` (changes from the last ~10 min may not be published yet).`);
     const text = JSON.stringify(game, null, 2);
     return reply("```json\n" + (text.length > 1900 ? text.slice(0, 1880) + "\n…" : text) + "\n```");
+  }
+  if (name === "listflaggers") {
+    const list = Array.isArray(feed.allowed_flaggers) ? feed.allowed_flaggers : [];
+    if (!list.length) return reply("No SteamID64 is allowed to flag achievements in the app yet. Use `/allowflagger`.");
+    return reply(`**Allowed flaggers** (${list.length})\n` + list.map((s) => `\`${s}\``).join("\n"));
   }
   if (name === "tag" && sub === "list") {
     const tags = feed.tags ?? {};

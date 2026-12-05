@@ -79,6 +79,12 @@ API_NAME = re.compile(r'^[^;|"=]{1,100}$')
 API = "https://discord.com/api/v10"
 USER_AGENT = "DiscordBot (https://github.com/pedrooapp/achievement-tracker-releases, 1.0)"
 MAX_REPLY = 1900
+# SteamID64 de conta individual: 17 dígitos começando por 7656119.
+STEAM_ID64 = re.compile(r"^7656119\d{10}$")
+# Contas que veem o modo de marcação de conquistas no app (feed `allowed_flaggers`).
+FLAGGER_ADD = ("allowflagger", "addflagger")
+FLAGGER_REMOVE = ("removeflagger", "delflagger")
+FLAGGER_LIST = ("listflaggers", "flaggers")
 
 HELP = """**Achievement Tracker — warnings commands**
 Targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all`.
@@ -91,6 +97,7 @@ Targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all`.
 `!removeshutdown <appid>`
 `!remove <appid>` · `!remove <appid> <targets>` · `!show <appid>` · `!help`
 `!tag add <key>` + lines `en: Name` / `pt: Nome` · `!tag remove <key>` · `!tags`
+`!allowflagger <SteamID64>` · `!removeflagger <SteamID64>` · `!listflaggers`: Steam accounts that see the achievement flagging mode in the app (it only builds commands; publishing still needs this channel)
 Obtainability notifies players who don't have the achievement · clearing it (`none`, `!clearwarning`, `!remove`, `!removeshutdown`) tells them they can unlock it now · a `date=` day notifies players who don't have the achievement when it arrives · shutdown notifies players below 100% · tags never notify.
 Tags: """ + ", ".join(BUILTIN_TAGS) + " + any new key (`!tags`)"
 
@@ -232,6 +239,15 @@ def _yes(text: str) -> bool:
     if text.lower() in ("no", "n", "false", "0", "nao", "não"):
         return False
     raise CommandError(f"`{text}` should be yes or no.")
+
+
+def _steam_id64(args: list[str]) -> str:
+    if len(args) != 1:
+        raise CommandError("Usage: `!allowflagger <SteamID64>` (17 digits, e.g. 76561198000000000)")
+    sid = args[0].strip()
+    if not STEAM_ID64.match(sid):
+        raise CommandError(f"`{sid}` is not a SteamID64 (17 digits starting with 7656119).")
+    return sid
 
 
 def _date(text: str) -> str:
@@ -788,6 +804,26 @@ def _apply(feed: dict, cmd: Command, now: int) -> str | None:
                     achievements.pop(api, None)
             _write_legacy(game)
             _touch(game)
+
+    elif cmd.name in FLAGGER_LIST:
+        flaggers = feed.get("allowed_flaggers", [])
+        if not flaggers:
+            return "No SteamID64 is allowed to flag achievements in the app yet. Use `!allowflagger <SteamID64>`."
+        return f"**Allowed flaggers** ({len(flaggers)})\n" + "\n".join(f"`{sid}`" for sid in flaggers)
+
+    elif cmd.name in FLAGGER_ADD or cmd.name in FLAGGER_REMOVE:
+        sid = _steam_id64(cmd.args)
+        flaggers = list(feed.get("allowed_flaggers", []))
+        if cmd.name in FLAGGER_ADD:
+            if sid in flaggers:
+                return f"`{sid}` is already allowed."
+            flaggers.append(sid)
+        else:
+            if sid not in flaggers:
+                raise CommandError(f"`{sid}` is not in the list (`!listflaggers`).")
+            flaggers.remove(sid)
+        # Ordem fixa: o arquivo só muda quando a lista muda.
+        feed["allowed_flaggers"] = sorted(flaggers)
 
     elif cmd.name == "tags":
         tags = feed.get("tags", {})

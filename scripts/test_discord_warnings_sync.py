@@ -490,6 +490,30 @@ class RoleOnly(unittest.TestCase):
         self.assertFalse(sync.is_admin(d, {"author": {"id": "has-role", "bot": True}}, "g", set(), ROLE))
 
 
+class Flaggers(unittest.TestCase):
+    SID = "76561198000000001"
+
+    def test_add_list_remove(self):
+        feed = {"games": {}}
+        run(feed, f"!allowflagger {self.SID}")
+        run(feed, "!addflagger 76561198000000000")
+        self.assertEqual(feed["allowed_flaggers"], ["76561198000000000", self.SID])
+        self.assertIn("already", run(feed, f"!allowflagger {self.SID}"))
+        self.assertIn(self.SID, run(feed, "!listflaggers"))
+        run(feed, f"!removeflagger {self.SID}")
+        self.assertEqual(feed["allowed_flaggers"], ["76561198000000000"])
+        with self.assertRaises(sync.CommandError):
+            run(feed, f"!removeflagger {self.SID}")
+
+    def test_validates_steam_id64(self):
+        for bad in ("!allowflagger 123", "!allowflagger 7656119800000000x", "!allowflagger 12345678901234567", "!allowflagger"):
+            with self.assertRaises(sync.CommandError, msg=bad):
+                run({"games": {}}, bad)
+
+    def test_list_empty(self):
+        self.assertIn("No SteamID64", run({"games": {}}, "!flaggers"))
+
+
 class FakeDiscord:
     """Canal simulado: guarda reações e respostas."""
 

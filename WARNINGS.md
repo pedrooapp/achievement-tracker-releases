@@ -115,6 +115,20 @@ syntax). They're applied on the next sync, with no instant reply. Old forms stil
 (adds the achievements to the shutdown list), `!ach … tags=a,b` (replaces all tags), `!shutdown <appid> remove`
 and `!game <appid> obtainability=…` / `!game <appid> servers_shutdown shutdown=YYYY-MM-DD`.
 
+## In-app flagging mode (allowed flaggers)
+
+Admins choose which Steam accounts see the flagging mode in the app's game details (select achievements by
+clicking them, pick obtainability / tags / DLC, and copy the ready `!ach` command):
+
+- `/allowflagger steam_id:76561198000000000` or `!allowflagger 76561198000000000`
+- `/removeflagger steam_id:…` or `!removeflagger …`
+- `/listflaggers` or `!listflaggers`
+
+The SteamID64 must have 17 digits and start with `7656119`. The list is saved in the feed as `allowed_flaggers`
+(a public file: it only says which accounts see the mode). The app compares it with the Steam account in use. The
+mode never publishes anything by itself: the copied command still has to be posted in the admin channel by
+someone with the admin role.
+
 ## Feed format (version 3)
 
 ```json

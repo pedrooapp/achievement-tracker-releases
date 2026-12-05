@@ -271,6 +271,38 @@
     ]
   },
   {
+    "name": "allowflagger",
+    "description": "Let a Steam account (SteamID64) use the achievement flagging mode in the app",
+    "options": [
+      {
+        "type": 3,
+        "name": "steam_id",
+        "description": "SteamID64 (17 digits, e.g. 76561198000000000)",
+        "required": true,
+        "min_length": 17,
+        "max_length": 17
+      }
+    ]
+  },
+  {
+    "name": "removeflagger",
+    "description": "Remove a Steam account (SteamID64) from the app's flagging mode",
+    "options": [
+      {
+        "type": 3,
+        "name": "steam_id",
+        "description": "SteamID64 (17 digits, e.g. 76561198000000000)",
+        "required": true,
+        "min_length": 17,
+        "max_length": 17
+      }
+    ]
+  },
+  {
+    "name": "listflaggers",
+    "description": "List the Steam accounts allowed to use the app's flagging mode"
+  },
+  {
     "name": "help",
     "description": "How the warnings bot works"
   }
