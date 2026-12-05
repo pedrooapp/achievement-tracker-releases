@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796470900,
+  "updated_at": 1796472599,
   "games": {
     "366260": {
       "revision": 2,
@@ -1930,5 +1930,9 @@
       "status": "servers_shutdown"
     }
   },
-  "tags": {}
+  "tags": {},
+  "allowed_flaggers": [
+    "76561198314879602",
+    "76561198365519916"
+  ]
 }
