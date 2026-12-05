@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796006104,
+  "updated_at": 1796470900,
   "games": {
     "366260": {
       "revision": 2,
@@ -1888,6 +1888,46 @@
         }
       },
       "status": "dlc_required"
+    },
+    "1110100": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {},
+      "shutdown_info": {
+        "achievement_scope": "specific",
+        "target_achievements": [
+          "CombatWin_Ranked_TierLvl0",
+          "HighestLeague_TierLvl1",
+          "HighestLeague_TierLvl2",
+          "HighestLeague_TierLvl3",
+          "CombatPlay_Ranked_TierLvl0",
+          "CombatWin_Ranked_TierLvl1",
+          "CombatPlay_All_TierLvl0",
+          "HighestLeague_TierLvl4",
+          "CombatPlay_All_TierLvl1",
+          "CombatWin_Ranked_TierLvl2",
+          "CombatPlay_Ranked_TierLvl1",
+          "HighestLeague_TierLvl5",
+          "CombatPlay_All_TierLvl2",
+          "CombatPlay_Ranked_TierLvl2",
+          "CombatWin_Ranked_TierLvl3",
+          "HighestLeague_TierLvl6",
+          "CombatPlay_All_TierLvl3",
+          "CombatPlay_Ranked_TierLvl3",
+          "HighestLeague_TierLvl7"
+        ],
+        "summary_en": "",
+        "summary_pt": "",
+        "scope": null,
+        "is_shutdown": true,
+        "shutdown_date": "2026-12-31"
+      },
+      "shutdown": {
+        "date": "2026-12-31",
+        "scope": null
+      },
+      "status": "servers_shutdown"
     }
   },
   "tags": {}
