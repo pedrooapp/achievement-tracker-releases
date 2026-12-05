@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796476534,
+  "updated_at": 1796477414,
   "games": {
     "366260": {
       "revision": 2,
@@ -2168,6 +2168,21 @@
         "scope": null
       },
       "status": "servers_shutdown"
+    },
+    "429780": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_WelkinBlue01": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
     }
   },
   "tags": {},
