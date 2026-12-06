@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796478541,
+  "updated_at": 1796580188,
   "games": {
     "366260": {
       "revision": 2,
@@ -2185,7 +2185,13 @@
       "status": "partial_broken"
     }
   },
-  "tags": {},
+  "tags": {
+    "missable": {
+      "label_en": "Missable",
+      "label_pt": "",
+      "breaks_100": false
+    }
+  },
   "allowed_flaggers": [
     "76561198314879602",
     "76561198365519916"
