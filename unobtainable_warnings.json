@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796732620,
+  "updated_at": 1796732680,
   "games": {
     "366260": {
       "revision": 2,
@@ -5941,6 +5941,30 @@
         }
       },
       "status": "collectible"
+    },
+    "1252830": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "c2_wolffree": {
+          "tags": [
+            "choice_dependent"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "choice_dependent"
+        },
+        "c2_wolfignore": {
+          "tags": [
+            "choice_dependent"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "choice_dependent"
+        }
+      },
+      "status": "choice_dependent"
     }
   },
   "tags": {
