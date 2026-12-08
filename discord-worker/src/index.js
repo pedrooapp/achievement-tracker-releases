@@ -17,6 +17,11 @@ const BUILTIN_TAGS = ["mp_required", "dlc_required", "unavailable", "developer_r
 // `shutdown` não é tag de classificação: tem bloco próprio (/shutdown).
 const NOT_TAGS = [...OBTAINABILITY, "unobtainable_100", "partial_broken", "servers_shutdown", "shutdown", "shut_down"];
 const TAG_KEY = /^[a-z][a-z0-9_]{1,31}$/;
+// Sets Oficiais (feed `official_sets`, mesmas regras do sync).
+const SET_TAGS = ["franchise", "developer", "others"];
+const SET_COLORS = ["emerald", "amber", "violet", "sky", "rose", "orange"];
+const SET_ID = /^[a-z0-9][a-z0-9-]{1,40}$/;
+const SET_TEXT_KEYS = ["name_en", "name_pt", "name_es", "desc_en", "desc_pt", "desc_es"];
 const EPHEMERAL = 64;
 
 // Tipos de interação/resposta do Discord.
@@ -167,7 +172,7 @@ export function steamId64Of(v) {
 const APPLY_COMMANDS = [
   "ach", "setwarning", "clearwarning", "fix", "fixed", "cleartags", "clear_tags", "notags",
   "shutdown", "setshutdown", "removeshutdown", "remove", "tag",
-  "allowflagger", "addflagger", "removeflagger", "delflagger",
+  "allowflagger", "addflagger", "removeflagger", "delflagger", "set",
 ];
 
 /** Texto colado no /apply (ex.: o comando do Flag mode do app) → o mesmo comando, validado. */
@@ -182,6 +187,70 @@ export function applyTextOf(v) {
   }
   if (text.length > 1800) throw new UserError("The command is too long for one message.");
   return text;
+}
+
+function setIdOf(v) {
+  const id = clean(v).toLowerCase();
+  if (!SET_ID.test(id)) throw new UserError(`\`${id}\` is not a valid set id: lowercase letters, numbers and \`-\`, e.g. \`valve-classics\`.`);
+  return id;
+}
+
+/** "400, 620;220 400" → "400,620,220". */
+export function setAppsOf(v) {
+  const ids = [];
+  for (const part of String(v ?? "").split(/[\s,;]+/).filter(Boolean)) {
+    if (!/^\d+$/.test(part) || Number(part) <= 0 || Number(part) > 4294967295) throw new UserError(`\`${clean(part)}\` is not a Steam AppID.`);
+    const id = String(Number(part));
+    if (!ids.includes(id)) ids.push(id);
+  }
+  if (!ids.length) throw new UserError("`apps`: give at least one AppID, e.g. `400, 620`.");
+  return ids.join(",");
+}
+
+/** /set create|edit|addgames|removegames|delete → `!set …` (list/show são respondidos aqui). */
+function setTextOf(sub, values) {
+  const head = [`!set ${sub} ${setIdOf(values.id)}`];
+  if (sub === "delete") return head[0];
+  if (sub === "addgames" || sub === "removegames") return `${head[0]} apps=${setAppsOf(values.apps)}`;
+  if (values.tag !== undefined) {
+    const tag = clean(values.tag).toLowerCase();
+    if (!SET_TAGS.includes(tag)) throw new UserError(`\`tag\` must be one of: ${SET_TAGS.join(", ")}.`);
+    head.push(`tag=${tag}`);
+  }
+  if (values.color !== undefined) {
+    const color = clean(values.color).toLowerCase();
+    if (!SET_COLORS.includes(color)) throw new UserError(`\`color\` must be one of: ${SET_COLORS.join(", ")}.`);
+    head.push(`color=${color}`);
+  }
+  if (values.order !== undefined && values.order !== null) head.push(`order=${Math.trunc(Number(values.order))}`);
+  if (clean(values.apps)) head.push(`apps=${setAppsOf(values.apps)}`);
+  for (const key of SET_TEXT_KEYS) {
+    const text = clean(values[key]);
+    if (text) head.push(quoteOpt(key, text.replace(/\|/g, "/")));
+  }
+  if (sub === "create") {
+    const missing = ["tag", "apps", "name_en"].filter((k) => !clean(values[k]));
+    if (missing.length) throw new UserError(`/set create needs ${missing.map((m) => `\`${m}\``).join(", ")}.`);
+  } else if (head.length === 1) {
+    throw new UserError("Nothing to change: set `tag`, `apps`, a name, a description, `color` or `order`.");
+  }
+  return head.join(" ");
+}
+
+/** Respostas de /set list e /set show (só leitura do feed publicado). */
+export function setInfo(sub, values, feed) {
+  const sets = feed.official_sets;
+  if (sub === "list") {
+    if (!sets) return "No Official Sets published yet: the app shows its built-in ones. The first `/set` change publishes them so they can be edited.";
+    const ids = Object.keys(sets).sort((a, b) => (sets[a].order ?? 0) - (sets[b].order ?? 0) || a.localeCompare(b));
+    if (!ids.length) return "No Official Sets.";
+    const lines = ids.map((id) => `\`${id}\` [${sets[id].tag || "others"}] ${sets[id].name_en || id} — ${(sets[id].app_ids ?? []).length} games`);
+    return `**Official Sets** (${ids.length})\n` + lines.join("\n");
+  }
+  const id = setIdOf(values.id);
+  if (!sets?.[id]) return `Official Set \`${id}\` doesn't exist (/set list). Changes from the last minute may not be published yet.`;
+  const text = JSON.stringify({ [id]: sets[id] }, null, 2);
+  return "```json\n" + (text.length > 1900 ? text.slice(0, 1880) + "\n…" : text) + "\n```";
 }
 
 /** Comando de barra → comando de texto equivalente (o que o sync aplica). */
@@ -237,6 +306,8 @@ export function toTextCommand(name, sub, values, feed) {
     }
     case "apply":
       return applyTextOf(values.command);
+    case "set":
+      return setTextOf(sub, values);
     case "allowflagger":
     case "removeflagger":
       return `!${name} ${steamId64Of(values.steam_id)}`;
@@ -261,6 +332,7 @@ const HELP = [
   "`/remove` a game or some achievements · `/show` what's published · `/tag add|remove|list` names for your own tags",
   "`/apply command:` paste a text command (like the ones the app's Flag mode builds: `!ach …`, `!shutdown …`) and it is published like the slash commands.",
   "`/allowflagger` · `/removeflagger` · `/listflaggers`: Steam accounts (SteamID64) that see the achievement flagging mode in the app. It only builds commands: they still have to be posted here by an admin.",
+  "`/set create|edit|addgames|removegames|delete|list|show`: Official Sets in the app. Each one has an `id` (e.g. `valve-classics`), a `tag` (franchise · developer · others), games (`apps`: AppIDs separated by commas), names and descriptions in en/pt/es, a `color` and an `order`. `edit` changes only what you pass (`apps` replaces the whole list).",
   `Built-in tags: ${BUILTIN_TAGS.join(", ")} (any new key works too; \`shutdown\` is not a tag)`,
   "Who gets notified: obtainability → players who don't have that achievement · `none` (or removing the mark/shutdown) → the same players, saying they can unlock it now · `date` → players who don't have it, on that day · shutdown → players below 100% · tags → nobody. The app writes the game summary from what's marked.",
   "Changes are published in about 1 minute (✅ on the message, or ❌ with the reason). The app picks it up on its own within about 15 seconds after that.",
@@ -313,6 +385,7 @@ async function handleCommand(interaction, env, ctx) {
     if (!list.length) return reply("No SteamID64 is allowed to flag achievements in the app yet. Use `/allowflagger`.");
     return reply(`**Allowed flaggers** (${list.length})\n` + list.map((s) => `\`${s}\``).join("\n"));
   }
+  if (name === "set" && (sub === "list" || sub === "show")) return reply(setInfo(sub, values, feed));
   if (name === "tag" && sub === "list") {
     const tags = feed.tags ?? {};
     const lines = [...BUILTIN_TAGS.map((k) => `\`${k}\` (built-in)`)];

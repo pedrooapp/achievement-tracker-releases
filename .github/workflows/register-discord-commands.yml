@@ -1,4 +1,4 @@
-# Registra os comandos de barra do bot (/game, /ach, /remove, /show, /tag, /help) no servidor.
+# Registra os comandos de barra do bot (/ach, /shutdown, /remove, /show, /tag, /set, /help…) no servidor.
 # Rode à mão (Actions → "Register Discord commands" → Run workflow) depois de mudar
 # discord-worker/commands.json. Usa o secret DISCORD_BOT_TOKEN e as variáveis
 # DISCORD_APPLICATION_ID e DISCORD_GUILD_ID deste repositório.

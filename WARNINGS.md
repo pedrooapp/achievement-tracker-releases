@@ -51,6 +51,7 @@ Spaces around `;` and repeated names are ignored.
 | `/remove appid [api_name]` | Remove a game's warning, or some achievements (`ACH_1;ACH_2`, or `all` for the all-achievements mark) |
 | `/show appid` | Show what is published (only you see it) |
 | `/tag add key [en] [pt]` · `/tag remove key` · `/tag list` | Names for your own tags |
+| `/set create` · `edit` · `addgames` · `removegames` · `delete` · `list` · `show` | Official Sets in the app (see below) |
 | `/help` | How it works |
 
 Tag options suggest the built-in tags and the ones already used as you type. A new key (for
@@ -122,6 +123,20 @@ Discord only gives the bot the text of normal messages when the bot has the "Mes
 command built by the app's Flag mode) and publishes it like any slash command. Notes go on the same line:
 `!ach 220 apiname=ACH_1 obtainability=unobtainable | en="Broken since patch 2" | pt="Quebrada desde o patch 2"`.
 
+## Official Sets
+
+The Sets tab shows the Official Sets published here, filtered by tag: **Franchise**, **Developer** or **Others**.
+
+- `/set create id:souls-like tag:Franchise apps:374320, 570940 name_en:Dark Souls [name_pt] [name_es] [desc_en] [desc_pt] [desc_es] [color] [order]`
+- `/set edit id:souls-like …` changes only what you fill in (`apps` replaces the whole list)
+- `/set addgames id:… apps:…` · `/set removegames id:… apps:…` · `/set delete id:…`
+- `/set list` · `/set show id:…` (read-only, any channel)
+
+Text form (also through `/apply`): `!set create souls-like tag=franchise apps=374320,570940 name_en="Dark Souls" desc_en="You will die."`.
+The `id` uses lowercase letters, numbers and `-`. Names and descriptions fall back to English when a language
+is missing. Until the first `/set` change, the app shows the Official Sets it ships with; that first change
+copies them into the feed, so they can be edited or deleted like any other.
+
 ## In-app flagging mode (allowed flaggers)
 
 Admins choose which Steam accounts see the flagging mode in the app's game details (select achievements by
@@ -160,7 +175,14 @@ someone with the admin role.
       }
     }
   },
-  "tags": { "needs_coop": { "label_en": "Needs coop", "label_pt": "" } }
+  "tags": { "needs_coop": { "label_en": "Needs coop", "label_pt": "" } },
+  "official_sets": {
+    "valve-classics": {
+      "tag": "developer", "color": "orange", "order": 1, "app_ids": [400, 620, 220, 550],
+      "name_en": "Valve Classics", "name_pt": "Clássicos da Valve", "name_es": "Clásicos de Valve",
+      "description_en": "…", "description_pt": "…", "description_es": "…"
+    }
+  }
 }
 ```
 

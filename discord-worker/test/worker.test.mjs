@@ -12,6 +12,7 @@ const FEED = {
   games: { 219150: { revision: 1, status: "servers_shutdown" } },
   tags: { grindy: { label_en: "Very grindy", breaks_100: false } },
   allowed_flaggers: ["76561198000000001"],
+  official_sets: { "valve-classics": { tag: "developer", app_ids: [400, 620], name_en: "Valve Classics", order: 1 } },
 };
 globalThis.fetch = async () => new Response(JSON.stringify(FEED));
 
@@ -229,4 +230,29 @@ test("cargo no secret com espaço/quebra de linha (gravado pelo PowerShell) aind
     assert.equal(isAdmin(member(["999"]), { ADMIN_ROLE_ID: secret }), false, JSON.stringify(secret));
   }
   assert.equal(isAdmin(member([ROLE]), {}), false, "sem cargo configurado ninguém passa");
+});
+
+test("/set create|edit|addgames|delete viram !set; list/show leem o feed; validação", async () => {
+  const sub = (name, options) => [{ type: 1, name, options }];
+  const create = await call(
+    cmd("set", sub("create", [opt("id", "Souls-Like"), opt("tag", "franchise"), opt("apps", "374320, 570940;374320"), opt("name_en", "Dark Souls"), opt("desc_en", 'You "will" die | a lot')])),
+  );
+  assert.match(create.data.data.content, /!set create souls-like tag=franchise apps=374320,570940 name_en="Dark Souls" desc_en="You 'will' die \/ a lot"/);
+  assert.equal(toTextCommand("set", "edit", { id: "souls-like", color: "rose", order: 3 }, FEED), "!set edit souls-like color=rose order=3");
+  assert.equal(toTextCommand("set", "addgames", { id: "souls-like", apps: "1 2" }, FEED), "!set addgames souls-like apps=1,2");
+  assert.equal(toTextCommand("set", "delete", { id: "souls-like" }, FEED), "!set delete souls-like");
+  for (const [s, values] of [
+    ["create", { id: "x1", tag: "genre", apps: "1", name_en: "X" }],
+    ["create", { id: "x1", tag: "others", name_en: "X" }],
+    ["create", { id: "bad id", tag: "others", apps: "1", name_en: "X" }],
+    ["edit", { id: "x1" }],
+    ["addgames", { id: "x1", apps: "abc" }],
+    ["edit", { id: "x1", color: "pink" }],
+  ]) {
+    assert.throws(() => toTextCommand("set", s, values, FEED), /./, `${s} ${JSON.stringify(values)}`);
+  }
+  const list = await call(cmd("set", sub("list", [])));
+  assert.match(list.data.data.content, /`valve-classics` \[developer\] Valve Classics — 2 games/);
+  const show = await call(cmd("set", sub("show", [opt("id", "valve-classics")]), "admin1", [], "other-chan"));
+  assert.match(show.data.data.content, /"app_ids"/, "leitura vale em qualquer canal");
 });

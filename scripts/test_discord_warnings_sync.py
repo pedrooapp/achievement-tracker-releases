@@ -308,6 +308,59 @@ class Migration(unittest.TestCase):
         self.assertNotIn("shutdown_info", feed["games"]["6"])
 
 
+class OfficialSets(unittest.TestCase):
+    def test_create_seeds_builtins_and_parses_spaced_values(self):
+        feed = {"games": {}}
+        run(feed, '!set create souls-like tag=franchise apps=374320, 570940;374320 name_en="Dark Souls" name_pt="Dark Souls" desc_en="You will die. A lot." color=rose', 5)
+        sets = feed["official_sets"]
+        # Os 5 que o app trazia embutidos entram junto (não somem do app).
+        self.assertEqual(set(sync.BUILTIN_SETS) - set(sets), set())
+        s = sets["souls-like"]
+        self.assertEqual((s["tag"], s["color"], s["app_ids"]), ("franchise", "rose", [374320, 570940]))
+        self.assertEqual((s["name_en"], s["description_en"]), ("Dark Souls", "You will die. A lot."))
+        self.assertEqual(s["order"], 6, "vai para o fim")
+        self.assertEqual(feed["updated_at"], 5)
+
+    def test_edit_add_remove_delete(self):
+        feed = {"games": {}}
+        run(feed, "!set create mario tag=franchise apps=1 name_en=Mario")
+        run(feed, "!set addgames mario apps=2,3,1")
+        self.assertEqual(feed["official_sets"]["mario"]["app_ids"], [1, 2, 3])
+        run(feed, "!set removegames mario apps=2")
+        run(feed, '!set edit mario tag=developer name_es="Mario Bros" desc_pt="Pulos"')
+        m = feed["official_sets"]["mario"]
+        self.assertEqual((m["app_ids"], m["tag"], m["name_es"], m["description_pt"], m["name_en"]), ([1, 3], "developer", "Mario Bros", "Pulos", "Mario"))
+        self.assertIn("mario", run(feed, "!set list"))
+        self.assertIn('"developer"', run(feed, "!set show mario"))
+        run(feed, "!set delete mario")
+        self.assertNotIn("mario", feed["official_sets"])
+
+    def test_errors(self):
+        feed = {"games": {}}
+        run(feed, "!set create x1 tag=franchise apps=1 name_en=X")
+        for text in (
+            "!set create x1 tag=franchise apps=1 name_en=X",  # já existe
+            "!set create x2 tag=genre apps=1 name_en=X",  # tag inválida
+            "!set create x3 tag=others name_en=X",  # sem jogos
+            "!set create x4 tag=others apps=1",  # sem nome
+            "!set create Bad_Id tag=others apps=1 name_en=X",
+            "!set edit nope name_en=X",
+            "!set edit x1",  # nada para mudar
+            "!set create x5 tag=others apps=abc name_en=X",
+            "!set create x6 tag=others apps=1 name_en=X color=pink",
+            "!set removegames x1 apps=1",  # ficaria vazio
+            "!set frobnicate x1",
+        ):
+            with self.assertRaises(sync.CommandError, msg=text):
+                run(feed, text)
+        self.assertIn("built-in", run({"games": {}}, "!set list"))
+
+    def test_key_inside_quotes_is_part_of_the_value(self):
+        feed = {"games": {}}
+        run(feed, '!set create q1 tag=others apps=1 name_en="Q" desc_pt="Morra muito, en=teste"')
+        self.assertEqual(feed["official_sets"]["q1"]["description_pt"], "Morra muito, en=teste")
+
+
 class Tags(unittest.TestCase):
     def test_label_rename_and_remove(self):
         feed = {"games": {}}

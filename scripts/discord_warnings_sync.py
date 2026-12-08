@@ -39,6 +39,11 @@ Comandos (uma por mensagem; linhas "en:" / "pt:" opcionais logo abaixo):
                                sozinhas ao serem usadas em !ach
   !tag remove <chave>          apaga o nome de uma tag (só se nenhuma conquista usar)
   !tags                        lista as tags
+  !set create <id> tag=franchise|developer|others apps=400,620 name_en=… [name_pt=…] [name_es=…]
+       [desc_en=…] [desc_pt=…] [desc_es=…] [color=sky] [order=N]     cria um Set Oficial
+  !set edit <id> [os mesmos campos]   muda só o que vier (apps= troca a lista inteira)
+  !set addgames <id> apps=…  ·  !set removegames <id> apps=…  ·  !set delete <id>
+  !set list  ·  !set show <id>
   !help                        lista os comandos
 
 Comandos antigos continuam aceitos (ex.: `!ach <appid> <API> unobtainable_100|partial_broken|
@@ -85,6 +90,51 @@ STEAM_ID64 = re.compile(r"^7656119\d{10}$")
 FLAGGER_ADD = ("allowflagger", "addflagger")
 FLAGGER_REMOVE = ("removeflagger", "delflagger")
 FLAGGER_LIST = ("listflaggers", "flaggers")
+# Sets Oficiais (feed `official_sets`): tag, cor e id (vira `official:<id>` no app).
+SET_TAGS = ("franchise", "developer", "others")
+SET_COLORS = ("emerald", "amber", "violet", "sky", "rose", "orange")
+SET_ID = re.compile(r"^[a-z0-9][a-z0-9-]{1,40}$")
+SET_ACTIONS = ("create", "edit", "addgames", "removegames", "delete", "list", "show")
+SET_TEXT_KEYS = ("name_en", "name_pt", "name_es", "desc_en", "desc_pt", "desc_es")
+MAX_SET_GAMES = 300
+# Os Sets Oficiais que o app trazia embutidos: entram no feed no primeiro !set, para não sumirem.
+BUILTIN_SETS = {
+    "valve-classics": {
+        "tag": "developer", "color": "orange", "order": 1, "app_ids": [400, 620, 220, 550],
+        "name_en": "Valve Classics", "name_pt": "Clássicos da Valve", "name_es": "Clásicos de Valve",
+        "description_en": "Portals, zombies and physics: the foundation of a lot that came after.",
+        "description_pt": "Portais, zumbis e física: a base de muita coisa que veio depois.",
+        "description_es": "Portales, zombis y física: la base de mucho de lo que vino después.",
+    },
+    "metroidvanias": {
+        "tag": "others", "color": "violet", "order": 2, "app_ids": [367520, 1057090, 774361, 588650],
+        "name_en": "Essential Metroidvanias", "name_pt": "Metroidvanias Essenciais", "name_es": "Metroidvanias esenciales",
+        "description_en": "Interconnected maps, abilities that open paths and memorable bosses.",
+        "description_pt": "Mapas interligados, habilidades que abrem caminhos e chefes memoráveis.",
+        "description_es": "Mapas interconectados, habilidades que abren caminos y jefes memorables.",
+    },
+    "roguelikes": {
+        "tag": "others", "color": "rose", "order": 3, "app_ids": [1145360, 646570, 632360, 311690],
+        "name_en": "Roguelike Royalty", "name_pt": "Roguelikes de Respeito", "name_es": "La realeza roguelike",
+        "description_en": "Every run is different; the achievements demand mastering the system.",
+        "description_pt": "Cada tentativa é diferente; as conquistas exigem dominar o sistema.",
+        "description_es": "Cada partida es distinta; los logros exigen dominar el sistema.",
+    },
+    "precision-platformers": {
+        "tag": "others", "color": "sky", "order": 4, "app_ids": [504230, 268910, 40800],
+        "name_en": "Precision Platformers", "name_pt": "Plataforma de Precisão", "name_es": "Plataformas de precisión",
+        "description_en": "For those who enjoy dying a thousand times until they nail it.",
+        "description_pt": "Para quem gosta de morrer mil vezes até acertar.",
+        "description_es": "Para quienes disfrutan morir mil veces hasta clavarlo.",
+    },
+    "cozy": {
+        "tag": "others", "color": "emerald", "order": 5, "app_ids": [413150, 1135690, 1055540],
+        "name_en": "Cozy Completionist", "name_pt": "Aconchegantes", "name_es": "Completista relajado",
+        "description_en": "Relaxed achievements to finish at your own pace.",
+        "description_pt": "Conquistas tranquilas para fechar no seu ritmo.",
+        "description_es": "Logros tranquilos para terminar a tu ritmo.",
+    },
+}
 
 HELP = """**Achievement Tracker — warnings commands**
 Targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all`.
@@ -98,6 +148,7 @@ Targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all`.
 `!remove <appid>` · `!remove <appid> <targets>` · `!show <appid>` · `!help`
 `!tag add <key>` + lines `en: Name` / `pt: Nome` · `!tag remove <key>` · `!tags`
 `!allowflagger <SteamID64>` · `!removeflagger <SteamID64>` · `!listflaggers`: Steam accounts that see the achievement flagging mode in the app (it only builds commands; publishing still needs this channel)
+`!set create <id> tag=franchise|developer|others apps=400,620 name_en=… [name_pt=…] [name_es=…] [desc_en=…] [desc_pt=…] [desc_es=…] [color=sky] [order=N]` · `!set edit <id> …` (only what you pass; `apps=` replaces the list) · `!set addgames|removegames <id> apps=…` · `!set delete <id>` · `!set list` · `!set show <id>`: Official Sets in the app
 Obtainability notifies players who don't have the achievement · clearing it (`none`, `!clearwarning`, `!remove`, `!removeshutdown`) tells them they can unlock it now · a `date=` day notifies players who don't have the achievement when it arrives · shutdown notifies players below 100% · tags never notify.
 Tags: """ + ", ".join(BUILTIN_TAGS) + " + any new key (`!tags`)"
 
@@ -122,7 +173,11 @@ class Command:
 # "|" ou o fim da linha — então listas de conquistas podem ter espaços DENTRO de cada nome
 # (`apiname=Pedro Approbato;Outra Conquista`).
 LIST_KEYS = ("apiname", "target", "shutdown_ach", "achievements")
-KNOWN_KEYS = LIST_KEYS + ("obtainability", "tags", "add", "del", "remove", "date", "frequency", "dlc_app_id", "dlc_name", "scope", "shutdown", "en", "pt", "breaks100")
+KNOWN_KEYS = LIST_KEYS + (
+    "obtainability", "tags", "add", "del", "remove", "date", "frequency", "dlc_app_id", "dlc_name", "scope", "shutdown", "en", "pt", "breaks100",
+    # !set
+    "tag", "apps", "color", "order", *SET_TEXT_KEYS,
+)
 _KEY_RE = re.compile(r"(?:^|(?<=\s))(" + "|".join(KNOWN_KEYS) + r")=", re.I)
 # Nomes alternativos dos comandos.
 ALIASES = {"setwarning": "ach", "setshutdown": "shutdown"}
@@ -157,8 +212,15 @@ def _unquote(value: str) -> str:
 
 
 def _named_options(text: str) -> tuple[str, dict[str, str]]:
-    """Texto antes do 1º parâmetro conhecido (posicionais) + {parâmetro: valor}."""
-    matches = list(_KEY_RE.finditer(text))
+    """Texto antes do 1º parâmetro conhecido (posicionais) + {parâmetro: valor}.
+
+    `chave=` dentro de aspas faz parte do valor (`desc_en="a en=b"`)."""
+    quoted, inside = False, []
+    for ch in text:
+        inside.append(quoted)
+        if ch == '"':
+            quoted = not quoted
+    matches = [m for m in _KEY_RE.finditer(text) if not inside[m.start()]]
     options: dict[str, str] = {}
     for n, m in enumerate(matches):
         end = matches[n + 1].start() if n + 1 < len(matches) else len(text)
@@ -805,6 +867,11 @@ def _apply(feed: dict, cmd: Command, now: int) -> str | None:
             _write_legacy(game)
             _touch(game)
 
+    elif cmd.name == "set":
+        answer = _apply_set(feed, cmd)
+        if answer is not None:
+            return answer  # !set list / !set show: nada muda
+
     elif cmd.name in FLAGGER_LIST:
         flaggers = feed.get("allowed_flaggers", [])
         if not flaggers:
@@ -866,6 +933,133 @@ def _apply(feed: dict, cmd: Command, now: int) -> str | None:
     prune_empty_games(feed)
     feed["updated_at"] = now
     feed["version"] = FEED_VERSION
+    return None
+
+
+# ---------------------------------------------------------------- Sets Oficiais
+
+
+def _set_id(text: str) -> str:
+    v = text.strip().lower()
+    if not SET_ID.match(v):
+        raise CommandError(f"`{v}` is not a valid set id: lowercase letters, numbers and `-` (2–41 chars), e.g. `valve-classics`.")
+    return v
+
+
+def _set_apps(text: str) -> list[int]:
+    """\"400, 620;220 400\" → [400, 620, 220] (ordem mantida, sem repetidos)."""
+    out: list[int] = []
+    for part in re.split(r"[\s,;]+", text.strip()):
+        if not part:
+            continue
+        if not part.isdigit() or int(part) <= 0 or int(part) > 4294967295:
+            raise CommandError(f"`{part}` is not a Steam AppID.")
+        if int(part) not in out:
+            out.append(int(part))
+    if not out:
+        raise CommandError("`apps`: give at least one AppID (e.g. `apps=400,620`).")
+    return out
+
+
+def _official_sets(feed: dict) -> dict:
+    """Bloco `official_sets` do feed; no primeiro uso já vem com os Sets que o app trazia embutidos."""
+    if "official_sets" not in feed:
+        feed["official_sets"] = json.loads(json.dumps(BUILTIN_SETS))
+    return feed["official_sets"]
+
+
+def _set_fields(cmd: Command, current: dict) -> None:
+    """Aplica os campos do comando no set (só os que vieram)."""
+    o = cmd.options
+    if "tag" in o:
+        tag = o["tag"].strip().lower()
+        if tag not in SET_TAGS:
+            raise CommandError(f"`tag` must be one of: {', '.join(SET_TAGS)}.")
+        current["tag"] = tag
+    if "color" in o:
+        color = o["color"].strip().lower()
+        if color not in SET_COLORS:
+            raise CommandError(f"`color` must be one of: {', '.join(SET_COLORS)}.")
+        current["color"] = color
+    if "order" in o:
+        try:
+            current["order"] = int(o["order"].strip())
+        except ValueError:
+            raise CommandError("`order` must be a whole number.") from None
+    if "apps" in o:
+        current["app_ids"] = _set_apps(o["apps"])
+    for key in SET_TEXT_KEYS:
+        if key in o:
+            value = re.sub(r"\s+", " ", o[key]).strip()
+            if len(value) > (60 if key.startswith("name") else 200):
+                raise CommandError(f"`{key}` is too long ({'60' if key.startswith('name') else '200'} characters max).")
+            current[key.replace("desc_", "description_")] = value
+
+
+def _set_line(set_id: str, s: dict) -> str:
+    return f"`{set_id}` [{s.get('tag', 'others')}] {s.get('name_en') or set_id} — {len(s.get('app_ids', []))} games"
+
+
+def _apply_set(feed: dict, cmd: Command) -> str | None:
+    usage = "Usage: `!set create|edit|addgames|removegames|delete|show <id> …` or `!set list` (`!help`)."
+    if not cmd.args or cmd.args[0].lower() not in SET_ACTIONS:
+        raise CommandError(usage)
+    action = cmd.args[0].lower()
+    if action == "list":
+        sets = feed.get("official_sets")
+        if sets is None:
+            return "No Official Sets published yet: the app shows its built-in ones. The first `!set` command publishes them so they can be edited."
+        if not sets:
+            return "No Official Sets."
+        ordered = sorted(sets.items(), key=lambda kv: (kv[1].get("order", 0), kv[0]))
+        return f"**Official Sets** ({len(sets)})\n" + "\n".join(_set_line(k, v) for k, v in ordered)
+    if len(cmd.args) != 2:
+        raise CommandError(usage)
+    set_id = _set_id(cmd.args[1])
+    if action == "show":
+        current = (feed.get("official_sets") or {}).get(set_id)
+        if current is None:
+            raise CommandError(f"Official Set `{set_id}` doesn't exist (`!set list`).")
+        return "```json\n" + json.dumps({set_id: current}, ensure_ascii=False, indent=2)[: MAX_REPLY - 20] + "\n```"
+
+    sets = _official_sets(feed)
+    if action == "create":
+        if set_id in sets:
+            raise CommandError(f"Official Set `{set_id}` already exists. Use `!set edit {set_id} …`.")
+        current = {"tag": "", "color": "sky", "order": max((v.get("order", 0) for v in sets.values()), default=0) + 1, "app_ids": []}
+        _set_fields(cmd, current)
+        missing = [k for k, ok in (("tag", current["tag"]), ("apps", current["app_ids"]), ("name_en", current.get("name_en"))) if not ok]
+        if missing:
+            raise CommandError(f"`!set create` needs {', '.join(f'`{m}`' for m in missing)}.")
+        if len(current["app_ids"]) > MAX_SET_GAMES:
+            raise CommandError(f"An Official Set can have up to {MAX_SET_GAMES} games.")
+        sets[set_id] = current
+        return None
+    if set_id not in sets:
+        raise CommandError(f"Official Set `{set_id}` doesn't exist (`!set list`).")
+    current = sets[set_id]
+    if action == "delete":
+        del sets[set_id]
+    elif action == "edit":
+        if not cmd.options:
+            raise CommandError("Nothing to change: pass `tag=`, `apps=`, `name_en=`, `desc_en=`, `color=`, `order=`…")
+        _set_fields(cmd, current)
+        if not current.get("name_en"):
+            raise CommandError("`name_en` can't be empty.")
+    else:
+        apps = _set_apps(cmd.options.get("apps", ""))
+        ids = current.setdefault("app_ids", [])
+        if action == "addgames":
+            ids.extend(a for a in apps if a not in ids)
+        else:
+            gone = [a for a in apps if a in ids]
+            if not gone:
+                raise CommandError(f"None of those games are in `{set_id}`.")
+            current["app_ids"] = [a for a in ids if a not in apps]
+            if not current["app_ids"]:
+                raise CommandError(f"`{set_id}` can't be left without games. Use `!set delete {set_id}` instead.")
+    if len(current.get("app_ids", [])) > MAX_SET_GAMES:
+        raise CommandError(f"An Official Set can have up to {MAX_SET_GAMES} games.")
     return None
 
 
