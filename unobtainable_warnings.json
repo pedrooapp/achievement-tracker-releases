@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796733265,
+  "updated_at": 1796733629,
   "games": {
     "366260": {
       "revision": 2,
@@ -6015,7 +6015,7 @@
       "status": "choice_dependent"
     },
     "752590": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -6154,6 +6154,102 @@
           "note_en": "",
           "note_pt": "",
           "type": "storyline"
+        },
+        "ACH_23": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_24": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_25": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_27": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_28": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_29": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_30": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_31": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_32": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_33": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_34": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "ACH_35": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
         }
       },
       "status": "storyline"
