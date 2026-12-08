@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796689372,
+  "updated_at": 1796689628,
   "games": {
     "366260": {
       "revision": 2,
@@ -5456,6 +5456,91 @@
           "type": "unobtainable_100"
         },
         "COMPLETE_GAME_NO_DEADS": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        }
+      },
+      "status": "unobtainable_100"
+    },
+    "1818750": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_5_TOASTS": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_10_TOASTS": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_100_TOASTS": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_ACCEPT_100_REMATCHES": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_PLAY_1_MACHMADE": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_WIN_10_MATCHMADE_GAMES": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_WIN_100_MATCHMADE_GAMES": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_WIN_300_MATCHMADE_GAMES": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_PLAY_25_PARTY_MATCHES": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_PLAY_100_PARTY_MATCHES": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_PLAY_500_PARTY_MATCHES": {
           "obtainability": "unobtainable",
           "tags": [],
           "note_en": "",
