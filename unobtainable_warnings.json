@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796732355,
+  "updated_at": 1796732620,
   "games": {
     "366260": {
       "revision": 2,
@@ -5961,6 +5961,11 @@
     },
     "storyline": {
       "label_en": "Storyline",
+      "label_pt": "",
+      "breaks_100": false
+    },
+    "choice_dependent": {
+      "label_en": "Choice dependent",
       "label_pt": "",
       "breaks_100": false
     }
