@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796731932,
+  "updated_at": 1796732115,
   "games": {
     "366260": {
       "revision": 2,
@@ -5709,6 +5709,62 @@
         }
       },
       "status": "unobtainable_100"
+    },
+    "3768760": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "KNT_Achievement_19": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        },
+        "KNT_Achievement_20": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        },
+        "KNT_Achievement_21": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        },
+        "KNT_Achievement_22": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        },
+        "KNT_Achievement_23": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        },
+        "KNT_Achievement_37": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        }
+      },
+      "status": "collectible"
     }
   },
   "tags": {
