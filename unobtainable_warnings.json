@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796733769,
+  "updated_at": 1796734179,
   "games": {
     "366260": {
       "revision": 2,
@@ -6298,6 +6298,142 @@
           "note_en": "",
           "note_pt": "",
           "type": "collectible"
+        }
+      },
+      "status": "storyline"
+    },
+    "787480": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "SUMMARY_ACHIEVEMENTS_01": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_02": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_03": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_04": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_05": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_06": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_07": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_08": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_09": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_10": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_11": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_12": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_13": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_14": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_26": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_30": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
         }
       },
       "status": "storyline"
