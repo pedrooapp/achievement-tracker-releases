@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796689628,
+  "updated_at": 1796690944,
   "games": {
     "366260": {
       "revision": 2,
@@ -5549,6 +5549,94 @@
         }
       },
       "status": "unobtainable_100"
+    },
+    "828170": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "complete_twenty": {
+          "dlc_app_id": 828180,
+          "dlc_name": "Pivross - Unlock 100 Levels",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "gold_twenty": {
+          "dlc_app_id": 828180,
+          "dlc_name": "Pivross - Unlock 100 Levels",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "complete_all": {
+          "dlc_app_id": 828180,
+          "dlc_name": "Pivross - Unlock 100 Levels",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "gold_all": {
+          "dlc_app_id": 828180,
+          "dlc_name": "Pivross - Unlock 100 Levels",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "complete_fifty": {
+          "dlc_app_id": 828180,
+          "dlc_name": "Pivross - Unlock 100 Levels",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "gold_fifty": {
+          "dlc_app_id": 828180,
+          "dlc_name": "Pivross - Unlock 100 Levels",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "complete_seventyfive": {
+          "dlc_app_id": 828180,
+          "dlc_name": "Pivross - Unlock 100 Levels",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "gold_seventyfive": {
+          "dlc_app_id": 828180,
+          "dlc_name": "Pivross - Unlock 100 Levels",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
     }
   },
   "tags": {
