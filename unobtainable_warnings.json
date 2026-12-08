@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796732287,
+  "updated_at": 1796732355,
   "games": {
     "366260": {
       "revision": 2,
@@ -5711,7 +5711,7 @@
       "status": "unobtainable_100"
     },
     "3768760": {
-      "revision": 2,
+      "revision": 3,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -5906,6 +5906,38 @@
           "note_en": "",
           "note_pt": "",
           "type": "storyline"
+        },
+        "KNT_Achievement_33": {
+          "tags": [
+            "online"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "online"
+        },
+        "KNT_Achievement_34": {
+          "tags": [
+            "online"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "online"
+        },
+        "KNT_Achievement_35": {
+          "tags": [
+            "online"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "online"
+        },
+        "KNT_Achievement_36": {
+          "tags": [
+            "online"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "online"
         }
       },
       "status": "collectible"
