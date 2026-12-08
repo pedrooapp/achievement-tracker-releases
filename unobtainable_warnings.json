@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796743923,
+  "updated_at": 1796746998,
   "games": {
     "366260": {
       "revision": 2,
@@ -6871,6 +6871,29 @@
           "name": "Human Fall Flat 2",
           "achievements": 0,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388550/header.jpg?t=1753300201"
+        }
+      }
+    },
+    "12": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 12,
+      "app_ids": [
+        1978210,
+        3470930
+      ],
+      "cover": 1978210,
+      "name_en": "The Grinch",
+      "apps_info": {
+        "1978210": {
+          "name": "The Grinch: Christmas Adventures",
+          "achievements": 18,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978210/header.jpg?t=1789725500"
+        },
+        "3470930": {
+          "name": "The Grinch 2: Saving Christmas",
+          "achievements": 23,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470930/bc55243d7db099180d5e486b2a404c6dd079c9e8/header.jpg?t=1795447422"
         }
       }
     }
