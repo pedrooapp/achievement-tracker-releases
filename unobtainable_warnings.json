@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796732969,
+  "updated_at": 1796733265,
   "games": {
     "366260": {
       "revision": 2,
@@ -6013,6 +6013,150 @@
         }
       },
       "status": "choice_dependent"
+    },
+    "752590": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_01": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_02": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_03": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_04": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_05": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_06": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_07": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_08": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_09": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_10": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_11": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_12": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_13": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_14": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_15": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_16": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "ACH_17": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        }
+      },
+      "status": "storyline"
     }
   },
   "tags": {
