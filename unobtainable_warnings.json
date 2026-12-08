@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796746998,
+  "updated_at": 1796755065,
   "games": {
     "366260": {
       "revision": 2,
@@ -6894,6 +6894,83 @@
           "name": "The Grinch 2: Saving Christmas",
           "achievements": 23,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470930/bc55243d7db099180d5e486b2a404c6dd079c9e8/header.jpg?t=1795447422"
+        }
+      }
+    },
+    "13": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 13,
+      "app_ids": [
+        32800,
+        214510,
+        111900,
+        285160,
+        241930,
+        356190,
+        509580,
+        1265780,
+        2933130,
+        2016460,
+        2523770
+      ],
+      "name_en": "Middle-earth",
+      "description_en": "Gollum's Precious",
+      "apps_info": {
+        "32800": {
+          "name": "Lord of the Rings: War in the North",
+          "achievements": 46,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32800/header.jpg?t=1550025329"
+        },
+        "214510": {
+          "name": "LEGO® The Lord of the Rings™",
+          "achievements": 48,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214510/header.jpg?t=1794606993"
+        },
+        "111900": {
+          "name": "Guardians of Middle-earth",
+          "achievements": 29,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/111900/header.jpg?t=1548442615"
+        },
+        "285160": {
+          "name": "LEGO® The Hobbit™",
+          "achievements": 39,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/285160/header.jpg?t=1780599886"
+        },
+        "241930": {
+          "name": "Middle-earth™: Shadow of Mordor™",
+          "achievements": 74,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/241930/header.jpg?t=1794606033"
+        },
+        "356190": {
+          "name": "Middle-earth™: Shadow of War™",
+          "achievements": 72,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356190/header.jpg?t=1780594801"
+        },
+        "509580": {
+          "name": "The Lord of the Rings: Adventure Card Game - Definitive Edition",
+          "achievements": 73,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/509580/header.jpg?t=1780409475"
+        },
+        "1265780": {
+          "name": "The Lord of the Rings: Gollum™",
+          "achievements": 37,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1265780/header.jpg?t=1793897364"
+        },
+        "2933130": {
+          "name": "The Lord of the Rings: Return to Moria™",
+          "achievements": 27,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933130/6b8f8cf6304969c5c1d72fb3b33e5a31a1255f83/header.jpg?t=1790022388"
+        },
+        "2016460": {
+          "name": "Tales of the Shire: A The Lord of The Rings™ Game",
+          "achievements": 30,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016460/header.jpg?t=1769187824"
+        },
+        "2523770": {
+          "name": "The Lord of the Rings: War in the North™ - Legacy Edition",
+          "achievements": 46,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523770/ce49411b23ef7bfe8dd88c1c58f29a4584cf961e/header.jpg?t=1794005624"
         }
       }
     }
