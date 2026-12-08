@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796743761,
+  "updated_at": 1796743923,
   "games": {
     "366260": {
       "revision": 2,
@@ -6765,8 +6765,8 @@
         2187220,
         2401970
       ],
-      "name_en": "A Lawyer Only Cries Once It's All Over",
-      "description_en": "Objection!",
+      "name_en": "Ace Attorney",
+      "description_en": "A Lawyer Only Cries Once It's All Over",
       "apps_info": {
         "787480": {
           "name": "Phoenix Wright: Ace Attorney Trilogy",
