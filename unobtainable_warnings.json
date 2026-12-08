@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796732115,
+  "updated_at": 1796732287,
   "games": {
     "366260": {
       "revision": 2,
@@ -5711,7 +5711,7 @@
       "status": "unobtainable_100"
     },
     "3768760": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -5762,6 +5762,150 @@
           "note_en": "",
           "note_pt": "",
           "type": "collectible"
+        },
+        "KNT_Achievement_01": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_02": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_03": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_04": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_05": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_06": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_07": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_08": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_09": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_10": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_11": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_12": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_13": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_14": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_15": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_16": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_17": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "KNT_Achievement_18": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
         }
       },
       "status": "collectible"
