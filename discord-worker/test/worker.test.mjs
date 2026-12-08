@@ -12,7 +12,7 @@ const FEED = {
   games: { 219150: { revision: 1, status: "servers_shutdown" } },
   tags: { grindy: { label_en: "Very grindy", breaks_100: false } },
   allowed_flaggers: ["76561198000000001"],
-  official_sets: { "valve-classics": { tag: "developer", app_ids: [400, 620], name_en: "Valve Classics", order: 1 } },
+  official_sets: { "1": { tag: "developer", app_ids: [400, 620], name_en: "Valve Classics", order: 1, cover: 620 } },
 };
 globalThis.fetch = async () => new Response(JSON.stringify(FEED));
 
@@ -232,27 +232,30 @@ test("cargo no secret com espaço/quebra de linha (gravado pelo PowerShell) aind
   assert.equal(isAdmin(member([ROLE]), {}), false, "sem cargo configurado ninguém passa");
 });
 
-test("/set create|edit|addgames|delete viram !set; list/show leem o feed; validação", async () => {
+test("/set create|edit|addgames|refresh|delete viram !set; list/show leem o feed; validação", async () => {
   const sub = (name, options) => [{ type: 1, name, options }];
   const create = await call(
-    cmd("set", sub("create", [opt("id", "Souls-Like"), opt("tag", "franchise"), opt("apps", "374320, 570940;374320"), opt("name_en", "Dark Souls"), opt("desc_en", 'You "will" die | a lot')])),
+    cmd("set", sub("create", [opt("tag", "franchise"), opt("apps", "374320, 570940;374320"), opt("name_en", "Dark Souls"), opt("cover", "570940"), opt("desc_en", 'You "will" die | a lot')])),
   );
-  assert.match(create.data.data.content, /!set create souls-like tag=franchise apps=374320,570940 name_en="Dark Souls" desc_en="You 'will' die \/ a lot"/);
-  assert.equal(toTextCommand("set", "edit", { id: "souls-like", color: "rose", order: 3 }, FEED), "!set edit souls-like color=rose order=3");
-  assert.equal(toTextCommand("set", "addgames", { id: "souls-like", apps: "1 2" }, FEED), "!set addgames souls-like apps=1,2");
-  assert.equal(toTextCommand("set", "delete", { id: "souls-like" }, FEED), "!set delete souls-like");
+  assert.match(create.data.data.content, /!set create tag=franchise apps=374320,570940 cover=570940 name_en="Dark Souls" desc_en="You 'will' die \/ a lot"/);
+  assert.equal(toTextCommand("set", "edit", { id: 3, color: "rose", order: 3 }, FEED), "!set edit 3 color=rose order=3");
+  assert.equal(toTextCommand("set", "edit", { id: "#3", cover: "none" }, FEED), "!set edit 3 cover=none");
+  assert.equal(toTextCommand("set", "addgames", { id: 3, apps: "1 2" }, FEED), "!set addgames 3 apps=1,2");
+  assert.equal(toTextCommand("set", "refresh", { id: 3 }, FEED), "!set refresh 3");
+  assert.equal(toTextCommand("set", "delete", { id: 3 }, FEED), "!set delete 3");
   for (const [s, values] of [
-    ["create", { id: "x1", tag: "genre", apps: "1", name_en: "X" }],
-    ["create", { id: "x1", tag: "others", name_en: "X" }],
-    ["create", { id: "bad id", tag: "others", apps: "1", name_en: "X" }],
-    ["edit", { id: "x1" }],
-    ["addgames", { id: "x1", apps: "abc" }],
-    ["edit", { id: "x1", color: "pink" }],
+    ["create", { tag: "genre", apps: "1", name_en: "X" }],
+    ["create", { tag: "others", name_en: "X" }],
+    ["edit", { id: "souls-like", name_en: "X" }],
+    ["edit", { id: 1 }],
+    ["edit", { id: 1, cover: "abc" }],
+    ["addgames", { id: 1, apps: "abc" }],
+    ["edit", { id: 1, color: "pink" }],
   ]) {
     assert.throws(() => toTextCommand("set", s, values, FEED), /./, `${s} ${JSON.stringify(values)}`);
   }
   const list = await call(cmd("set", sub("list", [])));
-  assert.match(list.data.data.content, /`valve-classics` \[developer\] Valve Classics — 2 games/);
-  const show = await call(cmd("set", sub("show", [opt("id", "valve-classics")]), "admin1", [], "other-chan"));
+  assert.match(list.data.data.content, /`#1` \[developer\] Valve Classics — 2 games · cover 620/);
+  const show = await call(cmd("set", sub("show", [opt("id", 1)]), "admin1", [], "other-chan"));
   assert.match(show.data.data.content, /"app_ids"/, "leitura vale em qualquer canal");
 });

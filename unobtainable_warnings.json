@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796739584,
+  "updated_at": 1796740033,
   "games": {
     "366260": {
       "revision": 2,
@@ -6584,7 +6584,7 @@
     "76561198365519916"
   ],
   "official_sets": {
-    "valve-classics": {
+    "1": {
       "tag": "developer",
       "color": "orange",
       "order": 1,
@@ -6599,9 +6599,31 @@
       "name_es": "Clásicos de Valve",
       "description_en": "Portals, zombies and physics: the foundation of a lot that came after.",
       "description_pt": "Portais, zumbis e física: a base de muita coisa que veio depois.",
-      "description_es": "Portales, zombis y física: la base de mucho de lo que vino después."
+      "description_es": "Portales, zombis y física: la base de mucho de lo que vino después.",
+      "apps_info": {
+        "400": {
+          "name": "Portal",
+          "achievements": 15,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/header.jpg?t=1745368554"
+        },
+        "620": {
+          "name": "Portal 2",
+          "achievements": 51,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113"
+        },
+        "220": {
+          "name": "Half-Life 2",
+          "achievements": 69,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/header.jpg?t=1745368545"
+        },
+        "550": {
+          "name": "Left 4 Dead 2",
+          "achievements": 101,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214"
+        }
+      }
     },
-    "metroidvanias": {
+    "2": {
       "tag": "others",
       "color": "violet",
       "order": 2,
@@ -6616,9 +6638,31 @@
       "name_es": "Metroidvanias esenciales",
       "description_en": "Interconnected maps, abilities that open paths and memorable bosses.",
       "description_pt": "Mapas interligados, habilidades que abrem caminhos e chefes memoráveis.",
-      "description_es": "Mapas interconectados, habilidades que abren caminos y jefes memorables."
+      "description_es": "Mapas interconectados, habilidades que abren caminos y jefes memorables.",
+      "apps_info": {
+        "367520": {
+          "name": "Hollow Knight",
+          "achievements": 63,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684"
+        },
+        "1057090": {
+          "name": "Ori and the Will of the Wisps",
+          "achievements": 37,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1057090/header.jpg?t=1759530749"
+        },
+        "774361": {
+          "name": "Blasphemous",
+          "achievements": 45,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg?t=1780479368"
+        },
+        "588650": {
+          "name": "Dead Cells",
+          "achievements": 121,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1779086887"
+        }
+      }
     },
-    "roguelikes": {
+    "3": {
       "tag": "others",
       "color": "rose",
       "order": 3,
@@ -6633,9 +6677,31 @@
       "name_es": "La realeza roguelike",
       "description_en": "Every run is different; the achievements demand mastering the system.",
       "description_pt": "Cada tentativa é diferente; as conquistas exigem dominar o sistema.",
-      "description_es": "Cada partida es distinta; los logros exigen dominar el sistema."
+      "description_es": "Cada partida es distinta; los logros exigen dominar el sistema.",
+      "apps_info": {
+        "1145360": {
+          "name": "Hades",
+          "achievements": 49,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023"
+        },
+        "646570": {
+          "name": "Slay the Spire",
+          "achievements": 46,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg?t=1774015376"
+        },
+        "632360": {
+          "name": "Risk of Rain 2",
+          "achievements": 205,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg?t=1791475448"
+        },
+        "311690": {
+          "name": "Enter the Gungeon",
+          "achievements": 54,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/471d245bd8a37011c16852694342e5ad2d8a4667/header.jpg?t=1779733990"
+        }
+      }
     },
-    "precision-platformers": {
+    "4": {
       "tag": "others",
       "color": "sky",
       "order": 4,
@@ -6649,9 +6715,26 @@
       "name_es": "Plataformas de precisión",
       "description_en": "For those who enjoy dying a thousand times until they nail it.",
       "description_pt": "Para quem gosta de morrer mil vezes até acertar.",
-      "description_es": "Para quienes disfrutan morir mil veces hasta clavarlo."
+      "description_es": "Para quienes disfrutan morir mil veces hasta clavarlo.",
+      "apps_info": {
+        "504230": {
+          "name": "Celeste",
+          "achievements": 32,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg?t=1714089525"
+        },
+        "268910": {
+          "name": "Cuphead",
+          "achievements": 42,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852"
+        },
+        "40800": {
+          "name": "Super Meat Boy",
+          "achievements": 48,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40800/header.jpg?t=1700669950"
+        }
+      }
     },
-    "cozy": {
+    "5": {
       "tag": "others",
       "color": "emerald",
       "order": 5,
@@ -6665,9 +6748,26 @@
       "name_es": "Completista relajado",
       "description_en": "Relaxed achievements to finish at your own pace.",
       "description_pt": "Conquistas tranquilas para fechar no seu ritmo.",
-      "description_es": "Logros tranquilos para terminar a tu ritmo."
+      "description_es": "Logros tranquilos para terminar a tu ritmo.",
+      "apps_info": {
+        "413150": {
+          "name": "Stardew Valley",
+          "achievements": 49,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168"
+        },
+        "1135690": {
+          "name": "Unpacking",
+          "achievements": 25,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/header.jpg?t=1789426289"
+        },
+        "1055540": {
+          "name": "A Short Hike",
+          "achievements": 12,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg?t=1777758958"
+        }
+      }
     },
-    "disney": {
+    "6": {
       "tag": "others",
       "color": "sky",
       "order": 6,
@@ -6696,9 +6796,126 @@
         4049170,
         4049180
       ],
-      "name_en": "Disney"
+      "name_en": "Disney",
+      "apps_info": {
+        "237630": {
+          "name": "DuckTales: Remastered",
+          "achievements": 20,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/237630/header.jpg?t=1760927242"
+        },
+        "227600": {
+          "name": "Castle of Illusion",
+          "achievements": 12,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227600/header.jpg?t=1763675859"
+        },
+        "245300": {
+          "name": "Disney Epic Mickey 2:  The Power of Two",
+          "achievements": 44,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245300/header.jpg?t=1776802535"
+        },
+        "357480": {
+          "name": "Frozen Free Fall: Snowball Fight",
+          "achievements": 21,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/357480/header.jpg?t=1741736711"
+        },
+        "392000": {
+          "name": "TRON RUN/r",
+          "achievements": 20,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392000/header.jpg?t=1741820808"
+        },
+        "525040": {
+          "name": "The Disney Afternoon Collection",
+          "achievements": 20,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/525040/header.jpg?t=1746583576"
+        },
+        "818320": {
+          "name": "LEGO® The Incredibles",
+          "achievements": 51,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/818320/header.jpg?t=1780600400"
+        },
+        "579490": {
+          "name": "RUSH: A Disney • PIXAR Adventure",
+          "achievements": 50,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/579490/header.jpg?t=1667851409"
+        },
+        "630610": {
+          "name": "Disneyland Adventures",
+          "achievements": 49,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/630610/header.jpg?t=1667838453"
+        },
+        "1126190": {
+          "name": "Disney Classic Games: Aladdin and The Lion King",
+          "achievements": 15,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1126190/header.jpg?t=1705522186"
+        },
+        "2109430": {
+          "name": "Tron: Identity",
+          "achievements": 23,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2109430/header.jpg?t=1685717679"
+        },
+        "1537830": {
+          "name": "Disney Speedstorm",
+          "achievements": 24,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1537830/header.jpg?t=1796430902"
+        },
+        "1928020": {
+          "name": "Gargoyles Remastered",
+          "achievements": 14,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928020/header.jpg?t=1709659667"
+        },
+        "1401590": {
+          "name": "Disney Dreamlight Valley",
+          "achievements": 15,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/6d8dbdfe6e1596412fce1444bad31e4d2b0540c3/header_alt_assets_11.jpg?t=1796430901"
+        },
+        "2552430": {
+          "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
+          "achievements": 197,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/header.jpg?t=1796385773"
+        },
+        "2552440": {
+          "name": "KINGDOM HEARTS HD 2.8 Final Chapter Prologue",
+          "achievements": 69,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552440/header.jpg?t=1796385857"
+        },
+        "2552450": {
+          "name": "KINGDOM HEARTS III + Re Mind (DLC)",
+          "achievements": 51,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552450/header.jpg?t=1796385917"
+        },
+        "1522160": {
+          "name": "Disney Epic Mickey: Rebrushed",
+          "achievements": 39,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1522160/header.jpg?t=1732714651"
+        },
+        "2439220": {
+          "name": "Disney Villains Cursed Café",
+          "achievements": 37,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2439220/4cdd0d79f9d988d2db03cb4f74ca50d64cfee06c/header.jpg?t=1755106758"
+        },
+        "2054660": {
+          "name": "Disney Illusion Island Starring Mickey and Friends",
+          "achievements": 52,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054660/header.jpg?t=1749233588"
+        },
+        "3025590": {
+          "name": "TRON: Catalyst",
+          "achievements": 33,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3025590/header.jpg?t=1758146110"
+        },
+        "4049170": {
+          "name": "Disney•Pixar Toy Story: Retro Roundup!",
+          "achievements": 16,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4049170/678f17396b23817c2b9a61deff6aa067b6b28a8a/header.jpg?t=1794581690"
+        },
+        "4049180": {
+          "name": "Disney•Pixar Toy Story 3 Complete Edition",
+          "achievements": 41,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4049180/8d4e4c2c303b6bca383f7d3473400236096fbca2/header.jpg?t=1794581607"
+        }
+      }
     },
-    "hol": {
+    "7": {
       "tag": "franchise",
       "color": "sky",
       "order": 7,
@@ -6706,9 +6923,21 @@
         1583230,
         2069250
       ],
-      "name_en": "High On Life"
+      "name_en": "High On Life",
+      "apps_info": {
+        "1583230": {
+          "name": "High On Life",
+          "achievements": 44,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583230/header.jpg?t=1792678709"
+        },
+        "2069250": {
+          "name": "High On Life 2",
+          "achievements": 31,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2069250/14a0a45da992ca33d59eb318b5cb9598c070e1c1/header.jpg?t=1792678731"
+        }
+      }
     },
-    "ace-attorney": {
+    "8": {
       "tag": "franchise",
       "color": "orange",
       "order": 8,
@@ -6719,7 +6948,29 @@
         2401970
       ],
       "name_en": "A Lawyer Only Cries Once It's All Over",
-      "description_en": "Objection!"
+      "description_en": "Objection!",
+      "apps_info": {
+        "787480": {
+          "name": "Phoenix Wright: Ace Attorney Trilogy",
+          "achievements": 30,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/header.jpg?t=1768866317"
+        },
+        "1158850": {
+          "name": "The Great Ace Attorney Chronicles",
+          "achievements": 30,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158850/header.jpg?t=1787717414"
+        },
+        "2187220": {
+          "name": "Apollo Justice: Ace Attorney Trilogy",
+          "achievements": 32,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187220/header.jpg?t=1791439477"
+        },
+        "2401970": {
+          "name": "Ace Attorney Investigations Collection",
+          "achievements": 30,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2401970/header.jpg?t=1768864791"
+        }
+      }
     }
   }
 }

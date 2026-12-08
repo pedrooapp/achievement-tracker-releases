@@ -20,7 +20,8 @@ const TAG_KEY = /^[a-z][a-z0-9_]{1,31}$/;
 // Sets Oficiais (feed `official_sets`, mesmas regras do sync).
 const SET_TAGS = ["franchise", "developer", "others"];
 const SET_COLORS = ["emerald", "amber", "violet", "sky", "rose", "orange"];
-const SET_ID = /^[a-z0-9][a-z0-9-]{1,40}$/;
+// Sets Oficiais são numerados pelo bot em ordem de criação.
+const SET_ID = /^[1-9][0-9]{0,5}$/;
 const SET_TEXT_KEYS = ["name_en", "name_pt", "name_es", "desc_en", "desc_pt", "desc_es"];
 const EPHEMERAL = 64;
 
@@ -190,9 +191,9 @@ export function applyTextOf(v) {
 }
 
 function setIdOf(v) {
-  const id = clean(v).toLowerCase();
-  if (!SET_ID.test(id)) throw new UserError(`\`${id}\` is not a valid set id: lowercase letters, numbers and \`-\`, e.g. \`valve-classics\`.`);
-  return id;
+  const id = clean(v).replace(/^#/, "");
+  if (!SET_ID.test(id)) throw new UserError(`\`${clean(v)}\` is not a set number. Use the number from /set list, e.g. \`3\`.`);
+  return String(Number(id));
 }
 
 /** "400, 620;220 400" → "400,620,220". */
@@ -207,10 +208,11 @@ export function setAppsOf(v) {
   return ids.join(",");
 }
 
-/** /set create|edit|addgames|removegames|delete → `!set …` (list/show são respondidos aqui). */
+/** /set create|edit|addgames|removegames|refresh|delete → `!set …` (list/show são respondidos aqui).
+ *  O create não tem número: o bot numera em ordem de criação. */
 function setTextOf(sub, values) {
-  const head = [`!set ${sub} ${setIdOf(values.id)}`];
-  if (sub === "delete") return head[0];
+  const head = [sub === "create" ? "!set create" : `!set ${sub} ${setIdOf(values.id)}`];
+  if (sub === "delete" || sub === "refresh") return head[0];
   if (sub === "addgames" || sub === "removegames") return `${head[0]} apps=${setAppsOf(values.apps)}`;
   if (values.tag !== undefined) {
     const tag = clean(values.tag).toLowerCase();
@@ -224,6 +226,10 @@ function setTextOf(sub, values) {
   }
   if (values.order !== undefined && values.order !== null) head.push(`order=${Math.trunc(Number(values.order))}`);
   if (clean(values.apps)) head.push(`apps=${setAppsOf(values.apps)}`);
+  if (clean(values.cover)) {
+    const cover = clean(values.cover).toLowerCase();
+    head.push(`cover=${cover === "none" || cover === "random" ? "none" : setAppsOf(cover).split(",")[0]}`);
+  }
   for (const key of SET_TEXT_KEYS) {
     const text = clean(values[key]);
     if (text) head.push(quoteOpt(key, text.replace(/\|/g, "/")));
@@ -232,7 +238,7 @@ function setTextOf(sub, values) {
     const missing = ["tag", "apps", "name_en"].filter((k) => !clean(values[k]));
     if (missing.length) throw new UserError(`/set create needs ${missing.map((m) => `\`${m}\``).join(", ")}.`);
   } else if (head.length === 1) {
-    throw new UserError("Nothing to change: set `tag`, `apps`, a name, a description, `color` or `order`.");
+    throw new UserError("Nothing to change: set `tag`, `apps`, `cover`, a name, a description, `color` or `order`.");
   }
   return head.join(" ");
 }
@@ -242,13 +248,16 @@ export function setInfo(sub, values, feed) {
   const sets = feed.official_sets;
   if (sub === "list") {
     if (!sets) return "No Official Sets published yet: the app shows its built-in ones. The first `/set` change publishes them so they can be edited.";
-    const ids = Object.keys(sets).sort((a, b) => (sets[a].order ?? 0) - (sets[b].order ?? 0) || a.localeCompare(b));
+    const ids = Object.keys(sets).sort((a, b) => (sets[a].order ?? 0) - (sets[b].order ?? 0) || Number(a) - Number(b) || a.localeCompare(b));
     if (!ids.length) return "No Official Sets.";
-    const lines = ids.map((id) => `\`${id}\` [${sets[id].tag || "others"}] ${sets[id].name_en || id} — ${(sets[id].app_ids ?? []).length} games`);
+    const lines = ids.map((id) => {
+      const cover = sets[id].cover ? ` · cover ${sets[id].cover}` : "";
+      return `\`#${id}\` [${sets[id].tag || "others"}] ${sets[id].name_en || id} — ${(sets[id].app_ids ?? []).length} games${cover}`;
+    });
     return `**Official Sets** (${ids.length})\n` + lines.join("\n");
   }
   const id = setIdOf(values.id);
-  if (!sets?.[id]) return `Official Set \`${id}\` doesn't exist (/set list). Changes from the last minute may not be published yet.`;
+  if (!sets?.[id]) return `Official Set \`#${id}\` doesn't exist (/set list). Changes from the last minute may not be published yet.`;
   const text = JSON.stringify({ [id]: sets[id] }, null, 2);
   return "```json\n" + (text.length > 1900 ? text.slice(0, 1880) + "\n…" : text) + "\n```";
 }
@@ -332,7 +341,7 @@ const HELP = [
   "`/remove` a game or some achievements · `/show` what's published · `/tag add|remove|list` names for your own tags",
   "`/apply command:` paste a text command (like the ones the app's Flag mode builds: `!ach …`, `!shutdown …`) and it is published like the slash commands.",
   "`/allowflagger` · `/removeflagger` · `/listflaggers`: Steam accounts (SteamID64) that see the achievement flagging mode in the app. It only builds commands: they still have to be posted here by an admin.",
-  "`/set create|edit|addgames|removegames|delete|list|show`: Official Sets in the app. Each one has an `id` (e.g. `valve-classics`), a `tag` (franchise · developer · others), games (`apps`: AppIDs separated by commas), names and descriptions in en/pt/es, a `color` and an `order`. `edit` changes only what you pass (`apps` replaces the whole list).",
+  "`/set create|edit|addgames|removegames|refresh|delete|list|show`: Official Sets in the app. The bot numbers each Set in creation order (`/set list` shows the numbers). Each one has a `tag` (franchise · developer · others), games (`apps`: AppIDs separated by commas), names and descriptions in en/pt/es, a `cover` (the AppID whose image represents the Set; empty or `none` = a random game of the Set), a `color` and an `order`. `edit` changes only what you pass (`apps` replaces the whole list). Game names and achievement counts come from Steam when the Set is saved; `refresh` reads them again.",
   `Built-in tags: ${BUILTIN_TAGS.join(", ")} (any new key works too; \`shutdown\` is not a tag)`,
   "Who gets notified: obtainability → players who don't have that achievement · `none` (or removing the mark/shutdown) → the same players, saying they can unlock it now · `date` → players who don't have it, on that day · shutdown → players below 100% · tags → nobody. The app writes the game summary from what's marked.",
   "Changes are published in about 1 minute (✅ on the message, or ❌ with the reason). The app picks it up on its own within about 15 seconds after that.",
