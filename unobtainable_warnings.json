@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796733629,
+  "updated_at": 1796733769,
   "games": {
     "366260": {
       "revision": 2,
@@ -6015,7 +6015,7 @@
       "status": "choice_dependent"
     },
     "752590": {
-      "revision": 2,
+      "revision": 3,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -6250,6 +6250,54 @@
           "note_en": "",
           "note_pt": "",
           "type": "missable"
+        },
+        "ACH_18": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        },
+        "ACH_19": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        },
+        "ACH_20": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        },
+        "ACH_21": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        },
+        "ACH_22": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
+        },
+        "ACH_26": {
+          "tags": [
+            "collectible"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "collectible"
         }
       },
       "status": "storyline"
