@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796734281,
+  "updated_at": 1796738421,
   "games": {
     "366260": {
       "revision": 2,
@@ -6582,5 +6582,121 @@
     "76561198112874540",
     "76561198314879602",
     "76561198365519916"
-  ]
+  ],
+  "official_sets": {
+    "valve-classics": {
+      "tag": "developer",
+      "color": "orange",
+      "order": 1,
+      "app_ids": [
+        400,
+        620,
+        220,
+        550
+      ],
+      "name_en": "Valve Classics",
+      "name_pt": "Clássicos da Valve",
+      "name_es": "Clásicos de Valve",
+      "description_en": "Portals, zombies and physics: the foundation of a lot that came after.",
+      "description_pt": "Portais, zumbis e física: a base de muita coisa que veio depois.",
+      "description_es": "Portales, zombis y física: la base de mucho de lo que vino después."
+    },
+    "metroidvanias": {
+      "tag": "others",
+      "color": "violet",
+      "order": 2,
+      "app_ids": [
+        367520,
+        1057090,
+        774361,
+        588650
+      ],
+      "name_en": "Essential Metroidvanias",
+      "name_pt": "Metroidvanias Essenciais",
+      "name_es": "Metroidvanias esenciales",
+      "description_en": "Interconnected maps, abilities that open paths and memorable bosses.",
+      "description_pt": "Mapas interligados, habilidades que abrem caminhos e chefes memoráveis.",
+      "description_es": "Mapas interconectados, habilidades que abren caminos y jefes memorables."
+    },
+    "roguelikes": {
+      "tag": "others",
+      "color": "rose",
+      "order": 3,
+      "app_ids": [
+        1145360,
+        646570,
+        632360,
+        311690
+      ],
+      "name_en": "Roguelike Royalty",
+      "name_pt": "Roguelikes de Respeito",
+      "name_es": "La realeza roguelike",
+      "description_en": "Every run is different; the achievements demand mastering the system.",
+      "description_pt": "Cada tentativa é diferente; as conquistas exigem dominar o sistema.",
+      "description_es": "Cada partida es distinta; los logros exigen dominar el sistema."
+    },
+    "precision-platformers": {
+      "tag": "others",
+      "color": "sky",
+      "order": 4,
+      "app_ids": [
+        504230,
+        268910,
+        40800
+      ],
+      "name_en": "Precision Platformers",
+      "name_pt": "Plataforma de Precisão",
+      "name_es": "Plataformas de precisión",
+      "description_en": "For those who enjoy dying a thousand times until they nail it.",
+      "description_pt": "Para quem gosta de morrer mil vezes até acertar.",
+      "description_es": "Para quienes disfrutan morir mil veces hasta clavarlo."
+    },
+    "cozy": {
+      "tag": "others",
+      "color": "emerald",
+      "order": 5,
+      "app_ids": [
+        413150,
+        1135690,
+        1055540
+      ],
+      "name_en": "Cozy Completionist",
+      "name_pt": "Aconchegantes",
+      "name_es": "Completista relajado",
+      "description_en": "Relaxed achievements to finish at your own pace.",
+      "description_pt": "Conquistas tranquilas para fechar no seu ritmo.",
+      "description_es": "Logros tranquilos para terminar a tu ritmo."
+    },
+    "disney": {
+      "tag": "others",
+      "color": "sky",
+      "order": 6,
+      "app_ids": [
+        237630,
+        227600,
+        245300,
+        357480,
+        392000,
+        525040,
+        818320,
+        579490,
+        630610,
+        1126190,
+        2109430,
+        1537830,
+        1928020,
+        1401590,
+        2552430,
+        2552440,
+        2552450,
+        1522160,
+        2439220,
+        2054660,
+        3025590,
+        4049170,
+        4049180
+      ],
+      "name_en": "Disney"
+    }
+  }
 }
