@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796734179,
+  "updated_at": 1796734281,
   "games": {
     "366260": {
       "revision": 2,
@@ -6303,7 +6303,7 @@
       "status": "storyline"
     },
     "787480": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -6434,6 +6434,118 @@
           "note_en": "",
           "note_pt": "",
           "type": "storyline"
+        },
+        "SUMMARY_ACHIEVEMENTS_15": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_16": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_17": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_18": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_19": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_20": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_21": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_22": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_23": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_24": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_25": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_27": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_28": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
+        },
+        "SUMMARY_ACHIEVEMENTS_29": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
         }
       },
       "status": "storyline"
