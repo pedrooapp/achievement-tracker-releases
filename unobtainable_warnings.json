@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796689214,
+  "updated_at": 1796689372,
   "games": {
     "366260": {
       "revision": 2,
@@ -5434,6 +5434,28 @@
           "type": "unobtainable_100"
         },
         "NEW_ACHIEVEMENT_4_11": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        }
+      },
+      "status": "unobtainable_100"
+    },
+    "338050": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "HAPPY_END": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "COMPLETE_GAME_NO_DEADS": {
           "obtainability": "unobtainable",
           "tags": [],
           "note_en": "",
