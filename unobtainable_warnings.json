@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796688568,
+  "updated_at": 1796688620,
   "games": {
     "366260": {
       "revision": 2,
@@ -669,7 +669,7 @@
       "status": "dlc_required"
     },
     "668580": {
-      "revision": 2,
+      "revision": 3,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -876,6 +876,106 @@
         "CrystalPlatinum": {
           "dlc_app_id": 2214824,
           "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "appleSurfer": {
+          "dlc_app_id": 2214822,
+          "dlc_name": "Atomic Heart - Trapped in Limbo",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "defenderOfNature": {
+          "dlc_app_id": 2214822,
+          "dlc_name": "Atomic Heart - Trapped in Limbo",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "iLoveThisCasino": {
+          "dlc_app_id": 2214822,
+          "dlc_name": "Atomic Heart - Trapped in Limbo",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "cuttingThroughTheWavesOfLimbo": {
+          "dlc_app_id": 2214822,
+          "dlc_name": "Atomic Heart - Trapped in Limbo",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "conquerorOfAnnapurna": {
+          "dlc_app_id": 2214822,
+          "dlc_name": "Atomic Heart - Trapped in Limbo",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "conquerorOfChomolungma": {
+          "dlc_app_id": 2214822,
+          "dlc_name": "Atomic Heart - Trapped in Limbo",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "limboSurfer": {
+          "dlc_app_id": 2214822,
+          "dlc_name": "Atomic Heart - Trapped in Limbo",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "easyWalk": {
+          "dlc_app_id": 2214822,
+          "dlc_name": "Atomic Heart - Trapped in Limbo",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "goldenFever": {
+          "dlc_app_id": 2214822,
+          "dlc_name": "Atomic Heart - Trapped in Limbo",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "overKill": {
+          "dlc_app_id": 2214822,
+          "dlc_name": "Atomic Heart - Trapped in Limbo",
           "tags": [
             "dlc_required"
           ],
