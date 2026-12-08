@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796688620,
+  "updated_at": 1796688717,
   "games": {
     "366260": {
       "revision": 2,
@@ -669,7 +669,7 @@
       "status": "dlc_required"
     },
     "668580": {
-      "revision": 3,
+      "revision": 4,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -976,6 +976,86 @@
         "overKill": {
           "dlc_app_id": 2214822,
           "dlc_name": "Atomic Heart - Trapped in Limbo",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "playthroughWeirdScience": {
+          "dlc_app_id": 2214821,
+          "dlc_name": "Atomic Heart - Annihilation Instinct",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "playthroughLordOfTheFlies": {
+          "dlc_app_id": 2214821,
+          "dlc_name": "Atomic Heart - Annihilation Instinct",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "playthroughGirsBestFriend": {
+          "dlc_app_id": 2214821,
+          "dlc_name": "Atomic Heart - Annihilation Instinct",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "playthroughReturnToUtopia": {
+          "dlc_app_id": 2214821,
+          "dlc_name": "Atomic Heart - Annihilation Instinct",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "battleDivideEtImpera": {
+          "dlc_app_id": 2214821,
+          "dlc_name": "Atomic Heart - Annihilation Instinct",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "battleBoxInBottle": {
+          "dlc_app_id": 2214821,
+          "dlc_name": "Atomic Heart - Annihilation Instinct",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "battleJohnSilversCrew": {
+          "dlc_app_id": 2214821,
+          "dlc_name": "Atomic Heart - Annihilation Instinct",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "craftMaximumStrength": {
+          "dlc_app_id": 2214821,
+          "dlc_name": "Atomic Heart - Annihilation Instinct",
           "tags": [
             "dlc_required"
           ],
