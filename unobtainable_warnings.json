@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796707422,
+  "updated_at": 1796731822,
   "games": {
     "366260": {
       "revision": 2,
@@ -5714,6 +5714,11 @@
   "tags": {
     "missable": {
       "label_en": "Missable",
+      "label_pt": "",
+      "breaks_100": false
+    },
+    "online": {
+      "label_en": "Online",
       "label_pt": "",
       "breaks_100": false
     }
