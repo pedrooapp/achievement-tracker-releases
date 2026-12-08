@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796586308,
+  "updated_at": 1796688568,
   "games": {
     "366260": {
       "revision": 2,
@@ -669,7 +669,7 @@
       "status": "dlc_required"
     },
     "668580": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -746,6 +746,136 @@
         "MobiDik": {
           "dlc_app_id": 2214823,
           "dlc_name": "Atomic Heart - Enchantment Under the Sea",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "MurenaDead": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "LastJump": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "EnotDead": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ValidolsTasks": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "EasterEggFromFluffy": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "RaccoonFigurine": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "SecretMeet": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "DeathTerminator": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "LastTwinsDead": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "SaveSechinov": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "GoodbyeOldFriend": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "DLC4End": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "CrystalPlatinum": {
+          "dlc_app_id": 2214824,
+          "dlc_name": "Atomic Heart - Blood On Crystal",
           "tags": [
             "dlc_required"
           ],
