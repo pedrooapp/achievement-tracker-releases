@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796738421,
+  "updated_at": 1796738492,
   "games": {
     "366260": {
       "revision": 2,
@@ -6697,6 +6697,16 @@
         4049180
       ],
       "name_en": "Disney"
+    },
+    "hol": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 7,
+      "app_ids": [
+        1583230,
+        2069250
+      ],
+      "name_en": "High On Life"
     }
   }
 }
