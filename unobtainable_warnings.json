@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796740923,
+  "updated_at": 1796741025,
   "games": {
     "366260": {
       "revision": 2,
@@ -6786,6 +6786,36 @@
           "name": "Ace Attorney Investigations Collection",
           "achievements": 30,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2401970/header.jpg?t=1768864791"
+        }
+      }
+    },
+    "9": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 9,
+      "app_ids": [
+        990080,
+        2878600,
+        2950340
+      ],
+      "cover": 990080,
+      "name_en": "Wizarding World",
+      "description_en": "You're a wizard, Harry",
+      "apps_info": {
+        "990080": {
+          "name": "Hogwarts Legacy",
+          "achievements": 45,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992"
+        },
+        "2878600": {
+          "name": "Harry Potter: Quidditch Champions",
+          "achievements": 31,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878600/header.jpg?t=1793840059"
+        },
+        "2950340": {
+          "name": "LEGO® Harry Potter™ Collection",
+          "achievements": 84,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950340/header.jpg?t=1781547985"
         }
       }
     }
