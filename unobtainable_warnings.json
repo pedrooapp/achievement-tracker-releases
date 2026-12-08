@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796738492,
+  "updated_at": 1796739584,
   "games": {
     "366260": {
       "revision": 2,
@@ -6707,6 +6707,19 @@
         2069250
       ],
       "name_en": "High On Life"
+    },
+    "ace-attorney": {
+      "tag": "franchise",
+      "color": "orange",
+      "order": 8,
+      "app_ids": [
+        787480,
+        1158850,
+        2187220,
+        2401970
+      ],
+      "name_en": "A Lawyer Only Cries Once It's All Over",
+      "description_en": "Objection!"
     }
   }
 }
