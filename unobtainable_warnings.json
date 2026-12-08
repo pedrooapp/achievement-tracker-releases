@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796731822,
+  "updated_at": 1796731913,
   "games": {
     "366260": {
       "revision": 2,
@@ -5719,6 +5719,11 @@
     },
     "online": {
       "label_en": "Online",
+      "label_pt": "",
+      "breaks_100": false
+    },
+    "collectible": {
+      "label_en": "Collectible",
       "label_pt": "",
       "breaks_100": false
     }
