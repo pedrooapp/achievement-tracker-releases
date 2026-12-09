@@ -138,7 +138,7 @@ BUILTIN_SETS = {
     },
 }
 
-HELP = """**Achievement Tracker — warnings commands**
+HELP = """**Achievement Helper — warnings commands**
 Targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all`.
 `!ach <appid> <targets> [unobtainable|possibly_obtainable|broken_but_obtainable|none] [tags=a,b] [add=a,b] [del=a,b]` + lines `en: …` / `pt: …` (note)
 `!clearwarning <appid> <targets>` (or `apiname=…`): clears the obtainability (= `none`; tags and note stay)

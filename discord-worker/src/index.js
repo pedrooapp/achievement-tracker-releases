@@ -334,7 +334,7 @@ export function toTextCommand(name, sub, values, feed) {
 }
 
 const HELP = [
-  "**Achievement Tracker — warnings**",
+  "**Achievement Helper — warnings**",
   "Achievement targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all` (every achievement of the game).",
   "`/ach` mark achievements: `obtainability` (unobtainable · possibly_obtainable · broken_but_obtainable · none), `add_tags` / `remove_tags`, `date` (date_sensitive: the day it can be unlocked) + `frequency` (once · yearly), `dlc_app_id` (dlc_required: which DLC; the name comes from Steam), note",
   "`/shutdown` servers shutting down on a date (`date: YYYY-MM-DD`) or already off (`now`); `achievements`: none · all · `ACH_1;ACH_2` (they break on the date) · `/removeshutdown` takes it off",
@@ -440,7 +440,7 @@ async function handleAutocomplete(interaction, env) {
 
 export default {
   async fetch(request, env, ctx) {
-    if (request.method !== "POST") return new Response("Achievement Tracker warnings bot", { status: 200 });
+    if (request.method !== "POST") return new Response("Achievement Helper warnings bot", { status: 200 });
     const body = await request.text();
     if (!(await verify(request, body, env.DISCORD_PUBLIC_KEY))) return new Response("invalid request signature", { status: 401 });
 
