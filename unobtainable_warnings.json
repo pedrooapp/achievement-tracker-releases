@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796834211,
+  "updated_at": 1796834469,
   "games": {
     "366260": {
       "revision": 2,
@@ -7138,6 +7138,35 @@
           "name": "LEGO® Skylines",
           "achievements": 0,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1573550/782eac4f6d5430d14031ef783a2e938fe553d513/header.jpg?t=1789548234"
+        }
+      }
+    },
+    "15": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 15,
+      "app_ids": [
+        448510,
+        728880,
+        1243830
+      ],
+      "cover": 1243830,
+      "name_en": "Overcooked",
+      "apps_info": {
+        "448510": {
+          "name": "Overcooked",
+          "achievements": 12,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/448510/header.jpg?t=1788969012"
+        },
+        "728880": {
+          "name": "Overcooked! 2",
+          "achievements": 54,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/9305414f49b2f7aee7f7198dc507d6b66383fdd6/header.jpg?t=1789548883"
+        },
+        "1243830": {
+          "name": "Overcooked! All You Can Eat",
+          "achievements": 42,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg?t=1788969190"
         }
       }
     }
