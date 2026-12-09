@@ -277,6 +277,8 @@ test("/badge create|edit|give|remove|delete viram !badge; imagem validada; list/
   // Nome com espaço, acento e parênteses (o Discord codifica na URL) também vale.
   const odd = { attachments: { 9: ATT({ filename: "minha badge (1) é.png", url: "https://cdn.discordapp.com/attachments/1/2/minha%20badge%20(1)%20%C3%A9.png?ex=a&is=b&hm=c&" }) } };
   assert.match(toTextCommand("badge", "create", { name_en: "X", image: "9" }, FEED, odd), /image_url=https:\/\/cdn\.discordapp\.com\/attachments\/1\/2\/minha%20badge/);
+  const eph = { attachments: { 9: ATT({ url: "https://cdn.discordapp.com/ephemeral-attachments/1/2/star%20(1).png?ex=a&is=b&hm=c&" }) } };
+  assert.match(toTextCommand("badge", "edit", { id: 3, image: "9" }, FEED, eph), /ephemeral-attachments\/1\/2\/star%20\(1\)\.png/, "anexo efêmero de comando de barra");
   const bad = (a) => ({ attachments: { 9: ATT(a) } });
   for (const [s, values, res] of [
     ["create", { name_en: "X" }, resolved],                                   // sem imagem

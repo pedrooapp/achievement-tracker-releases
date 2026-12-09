@@ -38,7 +38,8 @@ function discordAttachmentUrl(raw) {
     return null;
   }
   if (u.protocol !== "https:" || !BADGE_IMAGE_HOSTS.includes(u.hostname) || u.port || u.username || u.password) return null;
-  if (!u.pathname.startsWith("/attachments/")) return null;
+  // Anexos de comandos de barra costumam vir em /ephemeral-attachments/<app>/<id>/<arquivo>.
+  if (!/^\/(ephemeral-)?attachments\//.test(u.pathname)) return null;
   return u.href.length <= 1500 && !/\s/.test(u.href) ? u.href : null;
 }
 const EPHEMERAL = 64;
