@@ -27,7 +27,20 @@ const SET_TEXT_KEYS = ["name_en", "name_pt", "name_es", "desc_en", "desc_pt", "d
 const BADGE_TEXT_KEYS = ["name_en", "name_pt", "name_es", "desc_en", "desc_pt", "desc_es"];
 const BADGE_MAX_IMAGE_BYTES = 256 * 1024;
 const BADGE_IMAGE_TYPES = { png: ["image/png"], webp: ["image/webp"], jpg: ["image/jpeg"], jpeg: ["image/jpeg"], gif: ["image/gif"] };
-const BADGE_IMAGE_URL = /^https:\/\/(cdn\.discordapp\.com|media\.discordapp\.net)\/attachments\/[A-Za-z0-9_\-./%]+(\?[A-Za-z0-9_\-=&%.]*)?$/;
+const BADGE_IMAGE_HOSTS = ["cdn.discordapp.com", "media.discordapp.net"];
+
+/** URL do anexo do CDN do Discord, normalizada (nomes com espaço, acento, parênteses etc. valem). */
+function discordAttachmentUrl(raw) {
+  let u;
+  try {
+    u = new URL(String(raw));
+  } catch {
+    return null;
+  }
+  if (u.protocol !== "https:" || !BADGE_IMAGE_HOSTS.includes(u.hostname) || u.port || u.username || u.password) return null;
+  if (!u.pathname.startsWith("/attachments/")) return null;
+  return u.href.length <= 1500 && !/\s/.test(u.href) ? u.href : null;
+}
 const EPHEMERAL = 64;
 
 // Tipos de interação/resposta do Discord.
@@ -266,8 +279,8 @@ export function badgeImageOf(attachmentId, resolved) {
   if (!(Number(att.size) > 0) || Number(att.size) > BADGE_MAX_IMAGE_BYTES) {
     throw new UserError(`\`image\` is too big: ${BADGE_MAX_IMAGE_BYTES / 1024} KB at most (it is shown small in the app).`);
   }
-  const url = String(att.url ?? "");
-  if (!BADGE_IMAGE_URL.test(url) || url.length > 900) throw new UserError("`image` must be a file attached in Discord.");
+  const url = discordAttachmentUrl(att.url);
+  if (!url) throw new UserError("`image` must be a file attached in Discord.");
   return url;
 }
 
