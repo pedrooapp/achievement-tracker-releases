@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796834778,
+  "updated_at": 1796834865,
   "games": {
     "366260": {
       "revision": 2,
@@ -2480,7 +2480,7 @@
       "status": "servers_shutdown"
     },
     "429780": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -2490,6 +2490,66 @@
           "note_en": "",
           "note_pt": "",
           "type": "partial_broken"
+        },
+        "ACH_Azure01": {
+          "dlc_app_id": 640670,
+          "dlc_name": "Bunny Hop League - Map Pack 1",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_Ocean01": {
+          "dlc_app_id": 640670,
+          "dlc_name": "Bunny Hop League - Map Pack 1",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_Cinder01": {
+          "dlc_app_id": 640670,
+          "dlc_name": "Bunny Hop League - Map Pack 1",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_Cinder02": {
+          "dlc_app_id": 640670,
+          "dlc_name": "Bunny Hop League - Map Pack 1",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_Azure02": {
+          "dlc_app_id": 640670,
+          "dlc_name": "Bunny Hop League - Map Pack 1",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_Forgotten02": {
+          "dlc_app_id": 640670,
+          "dlc_name": "Bunny Hop League - Map Pack 1",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
         }
       },
       "status": "partial_broken"
