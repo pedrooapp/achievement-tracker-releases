@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796755065,
+  "updated_at": 1796834211,
   "games": {
     "366260": {
       "revision": 2,
@@ -6971,6 +6971,173 @@
           "name": "The Lord of the Rings: War in the North™ - Legacy Edition",
           "achievements": 46,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523770/ce49411b23ef7bfe8dd88c1c58f29a4584cf961e/header.jpg?t=1794005624"
+        }
+      }
+    },
+    "14": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 14,
+      "app_ids": [
+        214510,
+        267530,
+        285160,
+        313690,
+        352400,
+        405310,
+        438640,
+        332310,
+        578330,
+        640590,
+        647830,
+        818320,
+        829110,
+        881320,
+        1544360,
+        920210,
+        1731460,
+        1898290,
+        1451810,
+        2950340,
+        2428810,
+        1538550,
+        1969370,
+        249130,
+        2215200,
+        1573550
+      ],
+      "cover": 438640,
+      "name_en": "LEGO",
+      "apps_info": {
+        "214510": {
+          "name": "LEGO® The Lord of the Rings™",
+          "achievements": 48,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214510/header.jpg?t=1794606993"
+        },
+        "267530": {
+          "name": "The LEGO® Movie - Videogame",
+          "achievements": 48,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/header.jpg?t=1780600195"
+        },
+        "285160": {
+          "name": "LEGO® The Hobbit™",
+          "achievements": 39,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/285160/header.jpg?t=1780599886"
+        },
+        "313690": {
+          "name": "LEGO® Batman™ 3: Beyond Gotham",
+          "achievements": 70,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/313690/header.jpg?t=1780597097"
+        },
+        "352400": {
+          "name": "LEGO® Jurassic World",
+          "achievements": 49,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/352400/header.jpg?t=1780600160"
+        },
+        "405310": {
+          "name": "LEGO® MARVEL's Avengers",
+          "achievements": 70,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405310/header.jpg?t=1780599434"
+        },
+        "438640": {
+          "name": "LEGO® STAR WARS™: The Force Awakens",
+          "achievements": 69,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438640/header.jpg?t=1780600084"
+        },
+        "332310": {
+          "name": "LEGO® Worlds",
+          "achievements": 71,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332310/header.jpg?t=1794606367"
+        },
+        "578330": {
+          "name": "LEGO® City Undercover",
+          "achievements": 48,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578330/header.jpg?t=1780600124"
+        },
+        "640590": {
+          "name": "The LEGO® NINJAGO® Movie Video Game",
+          "achievements": 50,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640590/header.jpg?t=1780600472"
+        },
+        "647830": {
+          "name": "LEGO® Marvel Super Heroes 2",
+          "achievements": 75,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/647830/header.jpg?t=1780599093"
+        },
+        "818320": {
+          "name": "LEGO® The Incredibles",
+          "achievements": 51,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/818320/header.jpg?t=1780600400"
+        },
+        "829110": {
+          "name": "LEGO® DC Super-Villains",
+          "achievements": 75,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/829110/header.jpg?t=1793897679"
+        },
+        "881320": {
+          "name": "The LEGO Movie 2 Videogame",
+          "achievements": 50,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881320/header.jpg?t=1780600225"
+        },
+        "1544360": {
+          "name": "LEGO® Builder's Journey",
+          "achievements": 22,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544360/header.jpg?t=1768472865"
+        },
+        "920210": {
+          "name": "LEGO® Star Wars™: The Skywalker Saga",
+          "achievements": 45,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1793839537"
+        },
+        "1731460": {
+          "name": "LEGO® Brawls",
+          "achievements": 18,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731460/header.jpg?t=1704236044"
+        },
+        "1898290": {
+          "name": "LEGO® Bricktales",
+          "achievements": 21,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1898290/header.jpg?t=1759330526"
+        },
+        "1451810": {
+          "name": "LEGO® 2K Drive",
+          "achievements": 38,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451810/header.jpg?t=1779216020"
+        },
+        "2950340": {
+          "name": "LEGO® Harry Potter™ Collection",
+          "achievements": 84,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950340/header.jpg?t=1781547985"
+        },
+        "2428810": {
+          "name": "LEGO® Horizon Adventures™",
+          "achievements": 23,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428810/header.jpg?t=1780592414"
+        },
+        "1538550": {
+          "name": "LEGO® Voyagers",
+          "achievements": 38,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1538550/db718ae2be60558df2ef9fcd65302ad87a6045d4/header.jpg?t=1765323947"
+        },
+        "1969370": {
+          "name": "LEGO® Party!",
+          "achievements": 34,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969370/bdd135d96ca368b1e1cb4f221052adcd0cfbff61/header.jpg?t=1783611891"
+        },
+        "249130": {
+          "name": "LEGO® Marvel™ Super Heroes",
+          "achievements": 45,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249130/header.jpg?t=1794607445"
+        },
+        "2215200": {
+          "name": "LEGO® Batman™: Legacy of the Dark Knight",
+          "achievements": 64,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215200/a07a9a6c0c9c1225f5b260b4f29fe40e6f099f6b/header.jpg?t=1789746326"
+        },
+        "1573550": {
+          "name": "LEGO® Skylines",
+          "achievements": 0,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1573550/782eac4f6d5430d14031ef783a2e938fe553d513/header.jpg?t=1789548234"
         }
       }
     }
