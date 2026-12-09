@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796834469,
+  "updated_at": 1796834778,
   "games": {
     "366260": {
       "revision": 2,
@@ -6549,6 +6549,134 @@
         }
       },
       "status": "storyline"
+    },
+    "1583230": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_COLLECT_ALL_TRADING_CARDS": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_DEFEAT_MUX": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_KNIFEY_EXECUTE_BLOAT": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_TOXXO_BATH": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_PARASITE_PASSENGER_LOVE": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_PLAY_ALL_CHEEKS_SCENARIOS": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_FIND_ALL_LANDMARKS": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_FIND_ALL_PACKAGES": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_CHARGED_BALL_KILLS": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_RIDDLE_MASTER": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_HARPER_GLOB_SHOT_KILLS": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACH_MAKE_A_WISH": {
+          "dlc_app_id": 2447000,
+          "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
     }
   },
   "tags": {
