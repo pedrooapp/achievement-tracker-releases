@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796834865,
+  "updated_at": 1796850377,
   "games": {
     "366260": {
       "revision": 2,
@@ -7357,6 +7357,19 @@
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg?t=1788969190"
         }
       }
+    }
+  },
+  "badges": {
+    "1": {
+      "name_en": "Alpha Tester",
+      "name_pt": "Alpha Tester",
+      "name_es": "Alpha Tester",
+      "description_en": "Helped test Achievement Helper in its alpha.",
+      "description_pt": "Ajudou a testar o Achievement Helper na fase alpha.",
+      "description_es": "Ayudó a probar Achievement Helper en su fase alpha.",
+      "order": 1,
+      "image": "badge-1-b0bf04be.png",
+      "steam_ids": []
     }
   }
 }
