@@ -23,6 +23,11 @@ const SET_COLORS = ["emerald", "amber", "violet", "sky", "rose", "orange"];
 // Sets Oficiais são numerados pelo bot em ordem de criação.
 const SET_ID = /^[1-9][0-9]{0,5}$/;
 const SET_TEXT_KEYS = ["name_en", "name_pt", "name_es", "desc_en", "desc_pt", "desc_es"];
+// Badges do Perfil (feed `badges`): criadas e atribuídas só por admins; a imagem é um anexo do Discord.
+const BADGE_TEXT_KEYS = ["name_en", "name_pt", "name_es", "desc_en", "desc_pt", "desc_es"];
+const BADGE_MAX_IMAGE_BYTES = 256 * 1024;
+const BADGE_IMAGE_TYPES = { png: ["image/png"], webp: ["image/webp"], jpg: ["image/jpeg"], jpeg: ["image/jpeg"], gif: ["image/gif"] };
+const BADGE_IMAGE_URL = /^https:\/\/(cdn\.discordapp\.com|media\.discordapp\.net)\/attachments\/[A-Za-z0-9_\-./%]+(\?[A-Za-z0-9_\-=&%.]*)?$/;
 const EPHEMERAL = 64;
 
 // Tipos de interação/resposta do Discord.
@@ -173,7 +178,7 @@ export function steamId64Of(v) {
 const APPLY_COMMANDS = [
   "ach", "setwarning", "clearwarning", "fix", "fixed", "cleartags", "clear_tags", "notags",
   "shutdown", "setshutdown", "removeshutdown", "remove", "tag",
-  "allowflagger", "addflagger", "removeflagger", "delflagger", "set",
+  "allowflagger", "addflagger", "removeflagger", "delflagger", "set", "badge",
 ];
 
 /** Texto colado no /apply (ex.: o comando do Flag mode do app) → o mesmo comando, validado. */
@@ -243,6 +248,65 @@ function setTextOf(sub, values) {
   return head.join(" ");
 }
 
+function badgeIdOf(v) {
+  const id = clean(v).replace(/^#/, "");
+  if (!SET_ID.test(id)) throw new UserError(`\`${clean(v)}\` is not a badge number. Use the number from /badge list, e.g. \`3\`.`);
+  return String(Number(id));
+}
+
+/** Anexo do Discord (data.resolved.attachments[id]) → URL do CDN, depois de validar tipo e tamanho. */
+export function badgeImageOf(attachmentId, resolved) {
+  const att = resolved?.attachments?.[attachmentId];
+  if (!att) throw new UserError("`image`: attach the badge image to the command.");
+  const ext = String(att.filename ?? "").toLowerCase().match(/\.([a-z0-9]+)$/)?.[1];
+  if (!ext || !BADGE_IMAGE_TYPES[ext]) throw new UserError("`image` must be a png, webp, jpg or gif file.");
+  if (att.content_type && !BADGE_IMAGE_TYPES[ext].includes(String(att.content_type).split(";")[0].toLowerCase())) {
+    throw new UserError("`image` must be a png, webp, jpg or gif file.");
+  }
+  if (!(Number(att.size) > 0) || Number(att.size) > BADGE_MAX_IMAGE_BYTES) {
+    throw new UserError(`\`image\` is too big: ${BADGE_MAX_IMAGE_BYTES / 1024} KB at most (it is shown small in the app).`);
+  }
+  const url = String(att.url ?? "");
+  if (!BADGE_IMAGE_URL.test(url) || url.length > 900) throw new UserError("`image` must be a file attached in Discord.");
+  return url;
+}
+
+/** /badge create|edit|give|remove|delete → `!badge …` (list/show são respondidos aqui). O create não tem
+ *  número: o bot numera em ordem de criação. */
+function badgeTextOf(sub, values, resolved) {
+  if (sub === "create") {
+    if (!clean(values.name_en)) throw new UserError("/badge create needs `name_en`.");
+    if (!values.image) throw new UserError("/badge create needs the `image` (attach a file).");
+  }
+  const head = [sub === "create" ? "!badge create" : `!badge ${sub} ${badgeIdOf(values.id)}`];
+  if (sub === "delete") return head[0];
+  if (sub === "give" || sub === "remove") return `${head[0]} steam_id=${steamId64Of(values.steam_id)}`;
+  if (values.order !== undefined && values.order !== null) head.push(`order=${Math.trunc(Number(values.order))}`);
+  for (const key of BADGE_TEXT_KEYS) {
+    const text = clean(values[key]);
+    if (!text) continue;
+    if (text.length > (key.startsWith("name") ? 40 : 200)) throw new UserError(`\`${key}\` is too long (${key.startsWith("name") ? 40 : 200} characters max).`);
+    head.push(quoteOpt(key, text.replace(/\|/g, "/")));
+  }
+  if (values.image) head.push(`image_url=${badgeImageOf(values.image, resolved)}`);
+  if (sub === "edit" && head.length === 1) throw new UserError("Nothing to change: set a name, a description, `order` or a new `image`.");
+  return head.join(" ");
+}
+
+/** Respostas de /badge list e /badge show (só leitura do feed publicado). */
+export function badgeInfo(sub, values, feed) {
+  const badges = feed.badges ?? {};
+  if (sub === "list") {
+    const ids = Object.keys(badges).sort((a, b) => (badges[a].order ?? 0) - (badges[b].order ?? 0) || Number(a) - Number(b));
+    if (!ids.length) return "No badges yet. Create one with `/badge create`.";
+    return `**Badges** (${ids.length})\n` + ids.map((id) => `\`#${id}\` ${badges[id].name_en || id} — ${(badges[id].steam_ids ?? []).length} players · order ${badges[id].order ?? 0}`).join("\n");
+  }
+  const id = badgeIdOf(values.id);
+  if (!badges[id]) return `Badge \`#${id}\` doesn't exist (/badge list). Changes from the last minute may not be published yet.`;
+  const text = JSON.stringify({ [id]: badges[id] }, null, 2);
+  return "```json\n" + (text.length > 1900 ? text.slice(0, 1880) + "\n…" : text) + "\n```";
+}
+
 /** Respostas de /set list e /set show (só leitura do feed publicado). */
 export function setInfo(sub, values, feed) {
   const sets = feed.official_sets;
@@ -263,7 +327,7 @@ export function setInfo(sub, values, feed) {
 }
 
 /** Comando de barra → comando de texto equivalente (o que o sync aplica). */
-export function toTextCommand(name, sub, values, feed) {
+export function toTextCommand(name, sub, values, feed, resolved) {
   switch (name) {
     case "ach": {
       // Forma nomeada: o sync lê `apiname=` até o próximo parâmetro (nomes podem ter espaço).
@@ -317,6 +381,8 @@ export function toTextCommand(name, sub, values, feed) {
       return applyTextOf(values.command);
     case "set":
       return setTextOf(sub, values);
+    case "badge":
+      return badgeTextOf(sub, values, resolved);
     case "allowflagger":
     case "removeflagger":
       return `!${name} ${steamId64Of(values.steam_id)}`;
@@ -335,16 +401,17 @@ export function toTextCommand(name, sub, values, feed) {
 
 const HELP = [
   "**Achievement Helper — warnings**",
-  "Achievement targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all` (every achievement of the game).",
-  "`/ach` mark achievements: `obtainability` (unobtainable · possibly_obtainable · broken_but_obtainable · none), `add_tags` / `remove_tags`, `date` (date_sensitive: the day it can be unlocked) + `frequency` (once · yearly), `dlc_app_id` (dlc_required: which DLC; the name comes from Steam), note",
-  "`/shutdown` servers shutting down on a date (`date: YYYY-MM-DD`) or already off (`now`); `achievements`: none · all · `ACH_1;ACH_2` (they break on the date) · `/removeshutdown` takes it off",
-  "`/remove` a game or some achievements · `/show` what's published · `/tag add|remove|list` names for your own tags",
-  "`/apply command:` paste a text command (like the ones the app's Flag mode builds: `!ach …`, `!shutdown …`) and it is published like the slash commands.",
-  "`/allowflagger` · `/removeflagger` · `/listflaggers`: Steam accounts (SteamID64) that see the achievement flagging mode in the app. It only builds commands: they still have to be posted here by an admin.",
-  "`/set create|edit|addgames|removegames|refresh|delete|list|show`: Official Sets in the app. The bot numbers each Set in creation order (`/set list` shows the numbers). Each one has a `tag` (franchise · developer · others), games (`apps`: AppIDs separated by commas), names and descriptions in en/pt/es, a `cover` (the AppID whose image represents the Set; empty or `none` = a random game of the Set), a `color` and an `order`. `edit` changes only what you pass (`apps` replaces the whole list). Game names and achievement counts come from Steam when the Set is saved; `refresh` reads them again.",
-  `Built-in tags: ${BUILTIN_TAGS.join(", ")} (any new key works too; \`shutdown\` is not a tag)`,
-  "Who gets notified: obtainability → players who don't have that achievement · `none` (or removing the mark/shutdown) → the same players, saying they can unlock it now · `date` → players who don't have it, on that day · shutdown → players below 100% · tags → nobody. The app writes the game summary from what's marked.",
-  "Changes are published in about 1 minute (✅ on the message, or ❌ with the reason). The app picks it up on its own within about 15 seconds after that.",
+  "Targets: one API name, several with `;` or `all`.",
+  "`/ach` mark achievements: `obtainability` (unobtainable · possibly_obtainable · broken_but_obtainable · none), `add_tags` / `remove_tags`, `date` + `frequency` (date_sensitive: the day it unlocks; once · yearly), `dlc_app_id` (dlc_required), note",
+  "`/shutdown` servers shutting down on a date (`YYYY-MM-DD`) or already off (`now`); `achievements`: none · all · `ACH_1;ACH_2` · `/removeshutdown` takes it off",
+  "`/remove` a game or achievements · `/show` what's published · `/tag add|remove|list` names for your tags",
+  "`/apply command:` paste a text command (`!ach …`, `!shutdown …`, e.g. from the app's Flag mode); it is published like a slash command.",
+  "`/allowflagger` · `/removeflagger` · `/listflaggers`: Steam accounts (SteamID64) that see the app's flagging mode (it only builds commands).",
+  "`/set create|edit|addgames|removegames|refresh|delete|list|show`: Official Sets, numbered in creation order. Fields: `tag` (franchise · developer · others), `apps` (AppIDs, comma-separated), names/descriptions en/pt/es, `cover` (AppID; `none` = random), `color`, `order`. `edit` changes only what you pass; `refresh` re-reads Steam names and achievement counts.",
+  "`/badge create|edit|give|remove|delete|list|show`: Profile badges, numbered in creation order. `create`: `name_en` (+ pt/es, descriptions) and the `image` attached (png · webp · jpg · gif, 256 KB max). `give` / `remove`: badge `id` + player `steam_id`. `edit` changes only what you pass.",
+  `Built-in tags: ${BUILTIN_TAGS.join(", ")} (new keys work too)`,
+  "Notified: obtainability → players without that achievement · `none` / removing a mark or shutdown → the same players (can unlock now) · `date` → players without it, that day · shutdown → players below 100% · tags → nobody.",
+  "Changes are published in about 1 minute (✅ on the message, or ❌ with the reason); the app picks them up within ~15 seconds after that.",
 ].join("\n");
 
 /** "id1, id2\r\n" → ["id1", "id2"]: o secret pode vir com espaço/quebra de linha do terminal. */
@@ -395,6 +462,7 @@ async function handleCommand(interaction, env, ctx) {
     return reply(`**Allowed flaggers** (${list.length})\n` + list.map((s) => `\`${s}\``).join("\n"));
   }
   if (name === "set" && (sub === "list" || sub === "show")) return reply(setInfo(sub, values, feed));
+  if (name === "badge" && (sub === "list" || sub === "show")) return reply(badgeInfo(sub, values, feed));
   if (name === "tag" && sub === "list") {
     const tags = feed.tags ?? {};
     const lines = [...BUILTIN_TAGS.map((k) => `\`${k}\` (built-in)`)];
@@ -410,7 +478,7 @@ async function handleCommand(interaction, env, ctx) {
   if (env.ADMIN_CHANNEL_ID && interaction.channel_id !== env.ADMIN_CHANNEL_ID) {
     return reply(`⚠️ Use this command in <#${env.ADMIN_CHANNEL_ID}> so it can be published.`);
   }
-  const command = toTextCommand(name, sub, values, feed);
+  const command = toTextCommand(name, sub, values, feed, interaction.data.resolved);
   const user = interaction.member?.user?.id ?? interaction.user?.id;
   // Visível no canal (não efêmera): é esta mensagem que o sync aplica.
   const instant = Boolean(env.GITHUB_DISPATCH_TOKEN && env.GITHUB_REPO);

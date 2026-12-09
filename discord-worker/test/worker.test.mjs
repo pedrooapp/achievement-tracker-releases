@@ -12,6 +12,7 @@ const FEED = {
   games: { 219150: { revision: 1, status: "servers_shutdown" } },
   tags: { grindy: { label_en: "Very grindy", breaks_100: false } },
   allowed_flaggers: ["76561198000000001"],
+  badges: { "1": { name_en: "Beta Tester", order: 1, image: "badge-1-aa.png", steam_ids: ["76561198000000001"] } },
   official_sets: { "1": { tag: "developer", app_ids: [400, 620], name_en: "Valve Classics", order: 1, cover: 620 } },
 };
 globalThis.fetch = async () => new Response(JSON.stringify(FEED));
@@ -258,4 +259,54 @@ test("/set create|edit|addgames|refresh|delete viram !set; list/show leem o feed
   assert.match(list.data.data.content, /`#1` \[developer\] Valve Classics — 2 games · cover 620/);
   const show = await call(cmd("set", sub("show", [opt("id", 1)]), "admin1", [], "other-chan"));
   assert.match(show.data.data.content, /"app_ids"/, "leitura vale em qualquer canal");
+});
+
+const ATT = (over = {}) => ({ id: "9", filename: "star.png", content_type: "image/png", size: 4096, url: "https://cdn.discordapp.com/attachments/1/2/star.png?ex=abc&is=def&hm=123&", ...over });
+const attOpt = (name, value) => ({ name, value, type: 11 });
+
+test("/badge create|edit|give|remove|delete viram !badge; imagem validada; list/show leem o feed", async () => {
+  const sub = (name, options) => [{ type: 1, name, options }];
+  const resolved = { attachments: { 9: ATT() } };
+  const create = await call({ ...cmd("badge", sub("create", [opt("name_en", "Beta Tester"), opt("name_pt", "Testador"), opt("desc_en", "Was here | early"), attOpt("image", "9")])), data: { name: "badge", resolved, options: sub("create", [opt("name_en", "Beta Tester"), opt("name_pt", "Testador"), opt("desc_en", "Was here | early"), attOpt("image", "9")]) } });
+  assert.match(create.data.data.content, /!badge create name_en="Beta Tester" name_pt=Testador desc_en="Was here \/ early" image_url=https:\/\/cdn\.discordapp\.com\/attachments\/1\/2\/star\.png\?ex=abc&is=def&hm=123&/);
+  assert.equal(toTextCommand("badge", "give", { id: 3, steam_id: "76561198000000002" }, FEED), "!badge give 3 steam_id=76561198000000002");
+  assert.equal(toTextCommand("badge", "remove", { id: "#3", steam_id: "76561198000000002" }, FEED), "!badge remove 3 steam_id=76561198000000002");
+  assert.equal(toTextCommand("badge", "delete", { id: 3 }, FEED), "!badge delete 3");
+  assert.equal(toTextCommand("badge", "edit", { id: 3, order: 2 }, FEED), "!badge edit 3 order=2");
+  assert.match(toTextCommand("badge", "edit", { id: 3, image: "9" }, FEED, resolved), /^!badge edit 3 image_url=https:\/\/cdn\.discordapp\.com\//);
+  const bad = (a) => ({ attachments: { 9: ATT(a) } });
+  for (const [s, values, res] of [
+    ["create", { name_en: "X" }, resolved],                                   // sem imagem
+    ["create", { image: "9" }, resolved],                                      // sem nome
+    ["create", { name_en: "X", image: "9" }, bad({ size: 256 * 1024 + 1 })],  // grande demais
+    ["create", { name_en: "X", image: "9" }, bad({ filename: "x.svg", content_type: "image/svg+xml" })],
+    ["create", { name_en: "X", image: "9" }, bad({ filename: "x.exe" })],
+    ["create", { name_en: "X", image: "9" }, bad({ content_type: "text/html" })],
+    ["create", { name_en: "X", image: "9" }, bad({ url: "https://evil.example/attachments/1/2/x.png" })],
+    ["create", { name_en: "X", image: "9" }, bad({ url: "http://cdn.discordapp.com/attachments/1/2/x.png" })],
+    ["create", { name_en: "X", image: "9" }, { attachments: {} }],
+    ["create", { name_en: "X".repeat(41), image: "9" }, resolved],
+    ["edit", { id: 1 }, resolved],
+    ["edit", { id: "abc", order: 1 }, resolved],
+    ["give", { id: 1, steam_id: "123" }, resolved],
+    ["give", { id: 1 }, resolved],
+  ]) {
+    assert.throws(() => toTextCommand("badge", s, values, FEED, res), /./, `${s} ${JSON.stringify(values)}`);
+  }
+  const list = await call(cmd("badge", sub("list", [])));
+  assert.match(list.data.data.content, /`#1` Beta Tester — 1 players · order 1/);
+  const show = await call(cmd("badge", sub("show", [opt("id", 1)]), "admin1", [], "other-chan"));
+  assert.match(show.data.data.content, /"steam_ids"/, "leitura vale em qualquer canal");
+});
+
+test("/badge: só admins; /help cabe numa mensagem e cita /badge", async () => {
+  const sub = [{ type: 1, name: "list", options: [] }];
+  const denied = await call(cmd("badge", sub, "someone", []));
+  assert.match(denied.data.data.content, /Only admins/);
+  const give = [{ type: 1, name: "give", options: [opt("id", 1), opt("steam_id", "76561198000000002")] }];
+  assert.match((await call(cmd("badge", give, "someone", []))).data.data.content, /Only admins/);
+  assert.match((await call(cmd("badge", give, "member", ["role-admins"]))).data.data.content, /!badge give 1 steam_id=76561198000000002/);
+  const help = (await call({ type: 2, data: { name: "help" } })).data.data.content;
+  assert.match(help, /\/badge create/);
+  assert.match(help, /the app picks them up/, "a última linha da ajuda não pode ser cortada");
 });

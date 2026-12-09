@@ -52,6 +52,7 @@ Spaces around `;` and repeated names are ignored.
 | `/show appid` | Show what is published (only you see it) |
 | `/tag add key [en] [pt]` · `/tag remove key` · `/tag list` | Names for your own tags |
 | `/set create` · `edit` · `addgames` · `removegames` · `delete` · `list` · `show` | Official Sets in the app (see below) |
+| `/badge create` · `edit` · `give` · `remove` · `delete` · `list` · `show` | Profile badges (see below) |
 | `/help` | How it works |
 
 Tag options suggest the built-in tags and the ones already used as you type. A new key (for
@@ -136,6 +137,37 @@ Text form (also through `/apply`): `!set create souls-like tag=franchise apps=37
 The `id` uses lowercase letters, numbers and `-`. Names and descriptions fall back to English when a language
 is missing. Until the first `/set` change, the app shows the Official Sets it ships with; that first change
 copies them into the feed, so they can be edited or deleted like any other.
+
+## Profile badges
+
+Badges show in the header of the player's Profile in the app. Only admins create them and give them to
+Steam accounts (there is no way to earn one in the app).
+
+- `/badge create name_en:Beta Tester image:<attach a file> [name_pt] [name_es] [desc_en] [desc_pt] [desc_es] [order]`
+  creates a badge. The bot numbers badges in creation order (`/badge list` shows the numbers). The image is
+  a normal Discord attachment: **png, webp, jpg or gif, up to 256 KB** (the app shows it small, so a square
+  64–128 px image is plenty).
+- `/badge give id:1 steam_id:76561198000000000` · `/badge remove id:1 steam_id:…` (SteamID64 of the account)
+- `/badge edit id:1 …` changes only what you fill in; a new `image` replaces the old one
+- `/badge delete id:1` deletes the badge and takes it from every player
+- `/badge list` · `/badge show id:1` (read-only, any channel)
+
+Text form (also through `/apply`; `/apply` can't carry an image, so create badges with the slash command):
+`!badge give 1 steam_id=76561198000000000`.
+
+How it is published: the Worker checks the attachment (type, size, Discord CDN link) and queues
+`!badge create … image_url=…`; the sync downloads the image, checks its real content (not just the name),
+saves it as `badges/badge-<n>-<hash>.<ext>` in this repository and adds the badge to the `badges` block of
+`unobtainable_warnings.json`:
+
+```json
+"badges": { "1": { "name_en": "Beta Tester", "name_pt": "", "name_es": "", "description_en": "", "description_pt": "",
+  "description_es": "", "image": "badge-1-1a2b3c4d.png", "order": 1, "steam_ids": ["76561198000000000"] } }
+```
+
+The app builds the image address from `image` (a plain file name, never a path or URL):
+`https://raw.githubusercontent.com/pedrooapp/achievement-tracker-releases/main/badges/<image>`. A new image
+gets a new file name, so the old picture never lingers in caches; the old file is deleted.
 
 ## In-app flagging mode (allowed flaggers)
 

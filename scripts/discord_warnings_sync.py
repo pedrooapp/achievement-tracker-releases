@@ -44,6 +44,11 @@ Comandos (uma por mensagem; linhas "en:" / "pt:" opcionais logo abaixo):
   !set edit <id> [os mesmos campos]   muda só o que vier (apps= troca a lista inteira)
   !set addgames <id> apps=…  ·  !set removegames <id> apps=…  ·  !set delete <id>
   !set list  ·  !set show <id>
+  !badge create name_en=… [name_pt=…] [name_es=…] [desc_en=…] [desc_pt=…] [desc_es=…] [order=N]
+       image_url=<anexo do Discord>   cria uma badge do Perfil (o bot numera em ordem de criação;
+                                      a imagem é baixada, validada e gravada em badges/)
+  !badge edit <id> [os mesmos campos]  ·  !badge give <id> steam_id=7656119…  ·  !badge remove <id> steam_id=…
+  !badge delete <id>  ·  !badge list  ·  !badge show <id>
   !help                        lista os comandos
 
 Comandos antigos continuam aceitos (ex.: `!ach <appid> <API> unobtainable_100|partial_broken|
@@ -61,6 +66,7 @@ Sem dependências externas (só a biblioteca padrão do Python 3.10+).
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -99,6 +105,13 @@ SET_ACTIONS = ("create", "edit", "addgames", "removegames", "refresh", "delete",
 STORE_APPDETAILS_API = "https://store.steampowered.com/api/appdetails"
 SET_TEXT_KEYS = ("name_en", "name_pt", "name_es", "desc_en", "desc_pt", "desc_es")
 MAX_SET_GAMES = 300
+# Badges do Perfil (feed `badges`): criadas e atribuídas só por admins. A imagem vem como anexo do
+# Discord, é validada e gravada em badges/<arquivo> (o app a lê de raw.githubusercontent.com).
+BADGE_ACTIONS = ("create", "edit", "give", "remove", "delete", "list", "show")
+BADGE_TEXT_KEYS = ("name_en", "name_pt", "name_es", "desc_en", "desc_pt", "desc_es")
+BADGE_MAX_IMAGE_BYTES = 256 * 1024
+BADGE_IMAGE_HOSTS = ("cdn.discordapp.com", "media.discordapp.net")
+BADGE_FILE = re.compile(r"^[A-Za-z0-9_-]+\.(png|webp|jpg|gif)$")
 # Os Sets Oficiais que o app trazia embutidos: entram no feed no primeiro !set, para não sumirem.
 BUILTIN_SETS = {
     "1": {
@@ -150,6 +163,7 @@ Targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all`.
 `!remove <appid>` · `!remove <appid> <targets>` · `!show <appid>` · `!help`
 `!tag add <key>` + lines `en: Name` / `pt: Nome` · `!tag remove <key>` · `!tags`
 `!allowflagger <SteamID64>` · `!removeflagger <SteamID64>` · `!listflaggers`: Steam accounts that see the achievement flagging mode in the app (it only builds commands; publishing still needs this channel)
+`!badge create name_en=… [name_pt=…] [name_es=…] [desc_en=…] [desc_pt=…] [desc_es=…] [order=N] image_url=<Discord attachment>` (the bot numbers badges in creation order; images: png/webp/jpg/gif, up to 256 KB) · `!badge edit <n> …` · `!badge give|remove <n> steam_id=<SteamID64>` · `!badge delete <n>` · `!badge list` · `!badge show <n>`: Profile badges, created and given only by admins
 `!set create tag=franchise|developer|others apps=400,620 name_en=… [name_pt=…] [name_es=…] [desc_en=…] [desc_pt=…] [desc_es=…] [cover=<AppID>] [color=sky] [order=N]` (the bot numbers Sets in creation order) · `!set edit <n> …` (only what you pass; `apps=` replaces the list; `cover=none` = random cover) · `!set addgames|removegames <n> apps=…` · `!set refresh <n>` (re-reads game names and achievement counts from Steam) · `!set delete <n>` · `!set list` · `!set show <n>`: Official Sets in the app
 Obtainability notifies players who don't have the achievement · clearing it (`none`, `!clearwarning`, `!remove`, `!removeshutdown`) tells them they can unlock it now · a `date=` day notifies players who don't have the achievement when it arrives · shutdown notifies players below 100% · tags never notify.
 Tags: """ + ", ".join(BUILTIN_TAGS) + " + any new key (`!tags`)"
@@ -179,6 +193,8 @@ KNOWN_KEYS = LIST_KEYS + (
     "obtainability", "tags", "add", "del", "remove", "date", "frequency", "dlc_app_id", "dlc_name", "scope", "shutdown", "en", "pt", "breaks100",
     # !set
     "tag", "apps", "cover", "color", "order", *SET_TEXT_KEYS,
+    # !badge
+    "image_url", "steam_id",
 )
 _KEY_RE = re.compile(r"(?:^|(?<=\s))(" + "|".join(KNOWN_KEYS) + r")=", re.I)
 # Nomes alternativos dos comandos.
@@ -692,6 +708,7 @@ def apply_command(feed: dict, cmd: Command, now: int) -> str | None:
     """Aplica no feed (tudo ou nada). Devolve um texto para responder (ex.: !show) ou None."""
     work = json.loads(json.dumps(feed))
     migrate(work)
+    BADGE_FILE_OPS.clear()
     answer = _apply(work, cmd, now)
     feed.clear()
     feed.update(work)
@@ -872,6 +889,13 @@ def _apply(feed: dict, cmd: Command, now: int) -> str | None:
     elif cmd.name == "set":
         answer = _apply_set(feed, cmd)
         if cmd.args[0].lower() not in ("list", "show"):  # list/show: nada muda
+            feed["updated_at"] = now
+            feed["version"] = FEED_VERSION
+        return answer
+
+    elif cmd.name == "badge":
+        answer = _apply_badge(feed, cmd)
+        if cmd.args[0].lower() not in ("list", "show"):
             feed["updated_at"] = now
             feed["version"] = FEED_VERSION
         return answer
@@ -1141,6 +1165,185 @@ def _set_saved(text: str, unread: int) -> str:
     return text
 
 
+# ---------------------------------------------------------------- Badges do Perfil
+
+# Gravações/remoções em badges/ pedidas pelo último comando aplicado: ("write", nome, bytes) ou
+# ("delete", nome). Só valem se o comando deu certo; quem chama (run) as executa depois.
+BADGE_FILE_OPS: list[tuple] = []
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def _badge_image_type(data: bytes) -> str | None:
+    """Tipo real pelo conteúdo (não pelo nome): png | jpg | gif | webp."""
+    if data.startswith(b"\x89PNG\r\n\x1a\n"):
+        return "png"
+    if data.startswith(b"\xff\xd8\xff"):
+        return "jpg"
+    if data[:6] in (b"GIF87a", b"GIF89a"):
+        return "gif"
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return "webp"
+    return None
+
+
+def _check_badge_url(url: str) -> None:
+    """Só anexos do CDN do Discord (https, sem porta nem usuário): nunca outro endereço."""
+    try:
+        parts = urllib.parse.urlsplit(url)
+        bad = parts.scheme != "https" or parts.hostname not in BADGE_IMAGE_HOSTS or parts.port or parts.username or parts.password
+    except ValueError:
+        bad = True
+    if bad:
+        raise CommandError("`image_url` must be an image attached in Discord (cdn.discordapp.com).")
+
+
+def _fetch_badge_image(url: str) -> bytes:
+    """Baixa o anexo do Discord (só https dos hosts do CDN, sem redirecionar, no máximo 256 KB)."""
+    _check_badge_url(url)
+    try:
+        opener = urllib.request.build_opener(_NoRedirect)
+        with opener.open(urllib.request.Request(url, headers={"User-Agent": USER_AGENT}), timeout=20) as resp:
+            data = resp.read(BADGE_MAX_IMAGE_BYTES + 1)
+    except (urllib.error.URLError, TimeoutError, ValueError) as e:
+        raise CommandError(f"Couldn't download the image ({e}). Attachment links expire: run the command again with the image.") from None
+    return data
+
+
+def _badge_image(url: str) -> tuple[bytes, str]:
+    """Imagem validada → (bytes, extensão)."""
+    _check_badge_url(url)
+    data = _fetch_badge_image(url)
+    if len(data) > BADGE_MAX_IMAGE_BYTES:
+        raise CommandError(f"The image is too big (max {BADGE_MAX_IMAGE_BYTES // 1024} KB).")
+    kind = _badge_image_type(data)
+    if kind is None:
+        raise CommandError("The image must be a real png, webp, jpg or gif file.")
+    return data, kind
+
+
+def _badge_id(text: str) -> str:
+    v = text.strip().lstrip("#")
+    if not SET_ID.match(v):
+        raise CommandError(f"`{text.strip()}` is not a badge number. Use the number from `!badge list`.")
+    return str(int(v))
+
+
+def _badge_steam_ids(text: str) -> list[str]:
+    out: list[str] = []
+    for part in re.split(r"[\s,;]+", text.strip()):
+        if not part:
+            continue
+        if not STEAM_ID64.match(part):
+            raise CommandError(f"`{part}` is not a SteamID64 (17 digits starting with 7656119).")
+        if part not in out:
+            out.append(part)
+    if not out:
+        raise CommandError("`steam_id`: give a SteamID64 (17 digits starting with 7656119).")
+    return out
+
+
+def _badge_fields(cmd: Command, current: dict) -> None:
+    o = cmd.options
+    if "order" in o:
+        try:
+            current["order"] = int(o["order"].strip())
+        except ValueError:
+            raise CommandError("`order` must be a whole number.") from None
+    for key in BADGE_TEXT_KEYS:
+        if key in o:
+            value = re.sub(r"\s+", " ", o[key]).strip()
+            limit = 40 if key.startswith("name") else 200
+            if len(value) > limit:
+                raise CommandError(f"`{key}` is too long ({limit} characters max).")
+            current[key.replace("desc_", "description_")] = value
+
+
+def _set_badge_image(badge_id: str, current: dict, url: str) -> None:
+    data, kind = _badge_image(url)
+    name = f"badge-{badge_id}-{hashlib.sha256(data).hexdigest()[:8]}.{kind}"
+    old = current.get("image")
+    if old and old != name and BADGE_FILE.match(old):
+        BADGE_FILE_OPS.append(("delete", old))
+    BADGE_FILE_OPS.append(("write", name, data))
+    current["image"] = name  # nome novo a cada imagem: o cache do GitHub não mostra a antiga
+
+
+def _badge_line(badge_id: str, b: dict) -> str:
+    return f"`#{badge_id}` {b.get('name_en') or badge_id} — {len(b.get('steam_ids', []))} players · order {b.get('order', 0)}"
+
+
+def _apply_badge(feed: dict, cmd: Command) -> str | None:
+    usage = "Usage: `!badge create name_en=… image_url=…`, `!badge edit|give|remove|delete|show <number> …` or `!badge list` (`!help`)."
+    if not cmd.args or cmd.args[0].lower() not in BADGE_ACTIONS:
+        raise CommandError(usage)
+    action = cmd.args[0].lower()
+    badges: dict = feed.get("badges") or {}
+    if action == "list":
+        if not badges:
+            return "No badges yet. Create one with `/badge create`."
+        ordered = sorted(badges.items(), key=lambda kv: (kv[1].get("order", 0), int(kv[0]) if kv[0].isdigit() else 0, kv[0]))
+        return f"**Badges** ({len(badges)})\n" + "\n".join(_badge_line(k, v) for k, v in ordered)
+
+    if action == "create":
+        if len(cmd.args) != 1:
+            raise CommandError("`!badge create` doesn't take a number: the bot numbers badges in creation order.")
+        badge_id = str(max((int(k) for k in badges if k.isdigit()), default=0) + 1)
+        current = {f: "" for f in ("name_en", "name_pt", "name_es", "description_en", "description_pt", "description_es")}
+        current["order"] = max((b.get("order", 0) for b in badges.values()), default=0) + 1
+        _badge_fields(cmd, current)
+        if not current["name_en"]:
+            raise CommandError("`!badge create` needs `name_en`.")
+        if not cmd.options.get("image_url"):
+            raise CommandError("`!badge create` needs an image (attach it to `/badge create`).")
+        _set_badge_image(badge_id, current, cmd.options["image_url"])
+        current["steam_ids"] = []
+        feed["badges"] = {**badges, badge_id: current}
+        return f"Badge **#{badge_id}** created: {current['name_en']}."
+
+    if len(cmd.args) != 2:
+        raise CommandError(usage)
+    badge_id = _badge_id(cmd.args[1])
+    if action == "show":
+        if badge_id not in badges:
+            raise CommandError(f"Badge `#{badge_id}` doesn't exist (`!badge list`).")
+        return "```json\n" + json.dumps({badge_id: badges[badge_id]}, ensure_ascii=False, indent=2)[: MAX_REPLY - 20] + "\n```"
+    if badge_id not in badges:
+        raise CommandError(f"Badge `#{badge_id}` doesn't exist (`!badge list`).")
+    current = badges[badge_id]
+    if action == "delete":
+        if current.get("image") and BADGE_FILE.match(current["image"]):
+            BADGE_FILE_OPS.append(("delete", current["image"]))
+        del badges[badge_id]
+        return f"Badge **#{badge_id}** deleted (and taken from its {len(current.get('steam_ids', []))} players)."
+    if action in ("give", "remove"):
+        ids = current.setdefault("steam_ids", [])
+        wanted = _badge_steam_ids(cmd.options.get("steam_id", ""))
+        if action == "give":
+            new = [s for s in wanted if s not in ids]
+            if not new:
+                raise CommandError(f"Already given: {', '.join(f'`{s}`' for s in wanted)}.")
+            ids.extend(new)
+            return f"Badge **#{badge_id}** given to {', '.join(f'`{s}`' for s in new)}."
+        gone = [s for s in wanted if s in ids]
+        if not gone:
+            raise CommandError(f"{', '.join(f'`{s}`' for s in wanted)} doesn't have badge `#{badge_id}`.")
+        current["steam_ids"] = [s for s in ids if s not in gone]
+        return f"Badge **#{badge_id}** removed from {', '.join(f'`{s}`' for s in gone)}."
+    # edit
+    if not cmd.options:
+        raise CommandError("Nothing to change: pass a name, a description, `order=` or a new image.")
+    _badge_fields(cmd, current)
+    if not current.get("name_en"):
+        raise CommandError("`name_en` can't be empty.")
+    if cmd.options.get("image_url"):
+        _set_badge_image(badge_id, current, cmd.options["image_url"])
+    return f"Badge **#{badge_id}** updated."
+
+
 # ---------------------------------------------------------------- Discord
 
 
@@ -1254,6 +1457,7 @@ def run() -> int:
     changed = changed_by_migration
     # Só grava o estado quando houve comando (evita um commit a cada mensagem de conversa).
     processed_any = False
+    file_ops: list[tuple] = []
     while True:
         batch = discord.messages_after(channel, last)
         if not batch:
@@ -1281,6 +1485,7 @@ def run() -> int:
                 answer = apply_command(trial, cmd, int(time.time()))
                 changed |= json.dumps(trial, sort_keys=True) != json.dumps(feed, sort_keys=True)
                 feed = trial
+                file_ops.extend(BADGE_FILE_OPS)
                 discord.react(channel, msg["id"], "✅")
                 if answer:
                     discord.reply(channel, msg["id"], answer)
@@ -1291,6 +1496,16 @@ def run() -> int:
         if len(batch) < 100:
             break
 
+    if file_ops:
+        badges_dir = feed_path.resolve().parent / "badges"
+        for op in file_ops:
+            if not BADGE_FILE.match(op[1]):
+                continue
+            if op[0] == "write":
+                badges_dir.mkdir(exist_ok=True)
+                (badges_dir / op[1]).write_bytes(op[2])
+            else:
+                (badges_dir / op[1]).unlink(missing_ok=True)
     if changed:
         feed_path.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     if processed_any and last != state.get("last_message_id"):

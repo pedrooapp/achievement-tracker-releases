@@ -45,6 +45,8 @@ jobs:
       - name: Publicar a mudança
         run: |
           git add unobtainable_warnings.json discord_sync_state.json 2>/dev/null || true
+          # badges/ (imagens das badges do Perfil) só existe depois da primeira /badge create; -A pega remoções.
+          if [ -d badges ] || git ls-files --error-unmatch badges >/dev/null 2>&1; then git add -A badges; fi
           if git diff --cached --quiet; then
             echo "Nada novo."
             exit 0

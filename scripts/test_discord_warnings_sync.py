@@ -14,6 +14,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import discord_warnings_sync as sync  # noqa: E402
 
 
+REAL_FETCH = sync._fetch_badge_image
+
+
 def run(feed, text, now=1):
     return sync.apply_command(feed, sync.parse_command(text), now)
 
@@ -695,6 +698,164 @@ class RunFlow(unittest.TestCase):
             finally:
                 sync.Discord = original
             self.assertEqual(fake.reactions, [])
+
+
+class Badges(unittest.TestCase):
+    PNG = b"\x89PNG\r\n\x1a\n" + b"x" * 100
+    URL = "https://cdn.discordapp.com/attachments/1/2/star.png?ex=abc&is=def&hm=123&"
+
+    def setUp(self):
+        self.fetched = []
+        self.data = self.PNG
+
+        def fetch(url):
+            self.fetched.append(url)
+            return self.data
+
+        original = sync._fetch_badge_image
+        sync._fetch_badge_image = fetch
+        self.addCleanup(setattr, sync, "_fetch_badge_image", original)
+
+    def create(self, feed, extra=""):
+        return run(feed, f'!badge create name_en="Beta Tester" name_pt=Testador desc_en="Was here early" {extra} image_url={self.URL}'.replace("  ", " "), 7)
+
+    def test_create_numbers_badges_and_writes_feed_block_and_file_op(self):
+        feed = {"games": {}}
+        reply = self.create(feed)
+        self.assertIn("#1", reply)
+        self.assertEqual(self.fetched, [self.URL])
+        b = feed["badges"]["1"]
+        self.assertEqual((b["name_en"], b["name_pt"], b["name_es"], b["description_en"], b["order"], b["steam_ids"]), ("Beta Tester", "Testador", "", "Was here early", 1, []))
+        self.assertRegex(b["image"], r"^badge-1-[0-9a-f]{8}\.png$")
+        self.assertTrue(sync.BADGE_FILE.match(b["image"]))
+        self.assertEqual(sync.BADGE_FILE_OPS, [("write", b["image"], self.PNG)])
+        self.assertEqual((feed["version"], feed["updated_at"]), (3, 7))
+        self.create(feed, "order=5")
+        self.assertEqual(sorted(feed["badges"], key=int), ["1", "2"])
+        self.assertEqual(feed["badges"]["2"]["order"], 5)
+        run(feed, "!badge delete 2")
+        self.create(feed)
+        self.assertEqual(sorted(feed["badges"], key=int), ["1", "2"], "o número do último apagado é reaproveitado")
+
+    def test_create_validation(self):
+        feed = {"games": {}}
+        for text in (
+            "!badge create image_url=" + self.URL,                                   # sem nome
+            '!badge create name_en="X"',                                             # sem imagem
+            '!badge create 3 name_en="X" image_url=' + self.URL,                     # create não leva número
+            '!badge create name_en="' + "X" * 41 + '" image_url=' + self.URL,
+            '!badge create name_en="X" order=abc image_url=' + self.URL,
+            '!badge create name_en="X" image_url=https://evil.example/a.png',
+            '!badge create name_en="X" image_url=http://cdn.discordapp.com/attachments/1/2/a.png',
+            '!badge create name_en="X" image_url=https://cdn.discordapp.com.evil.example/attachments/1/2/a.png',
+            '!badge create name_en="X" image_url=https://user@cdn.discordapp.com/attachments/1/2/a.png',
+            "!badge", "!badge nope",
+        ):
+            self.fetched.clear()
+            with self.assertRaises(sync.CommandError, msg=text):
+                run(feed, text)
+        self.assertNotIn("badges", feed)
+
+    def test_image_checks_by_content(self):
+        feed = {"games": {}}
+        for data, ok in (
+            (b"GIF89a" + b"x" * 20, True),
+            (b"\xff\xd8\xff\xe0" + b"x" * 20, True),
+            (b"RIFF\x00\x00\x00\x00WEBPVP8 ", True),
+            (b"<svg xmlns='http://www.w3.org/2000/svg'/>", False),
+            (b"MZ\x90\x00" + b"x" * 20, False),
+            (self.PNG + b"x" * sync.BADGE_MAX_IMAGE_BYTES, False),
+            (b"", False),
+        ):
+            self.data = data
+            if ok:
+                self.create(feed)
+            else:
+                with self.assertRaises(sync.CommandError):
+                    self.create(feed)
+        self.assertEqual({b["image"].rsplit(".", 1)[1] for b in feed["badges"].values()}, {"gif", "jpg", "webp"})
+
+    def test_real_fetch_refuses_other_hosts_before_connecting(self):
+        for url in ("https://evil.example/a.png", "http://cdn.discordapp.com/a.png", "https://cdn.discordapp.com:8443/a.png", "file:///etc/passwd", "https://127.0.0.1/a.png"):
+            with self.assertRaises(sync.CommandError, msg=url):
+                REAL_FETCH(url)
+
+    def test_give_remove_edit_delete_list_show(self):
+        feed = {"games": {}}
+        self.create(feed)
+        old_image = feed["badges"]["1"]["image"]
+        run(feed, "!badge give 1 steam_id=76561198000000001")
+        run(feed, "!badge give #1 steam_id=76561198000000002")
+        self.assertEqual(feed["badges"]["1"]["steam_ids"], ["76561198000000001", "76561198000000002"])
+        with self.assertRaises(sync.CommandError):
+            run(feed, "!badge give 1 steam_id=76561198000000001")          # já tem
+        with self.assertRaises(sync.CommandError):
+            run(feed, "!badge give 1 steam_id=123")                        # SteamID inválido
+        with self.assertRaises(sync.CommandError):
+            run(feed, "!badge give 9 steam_id=76561198000000001")          # badge inexistente
+        with self.assertRaises(sync.CommandError):
+            run(feed, "!badge remove 1 steam_id=76561198000000009")        # não tem
+        run(feed, "!badge remove 1 steam_id=76561198000000001")
+        self.assertEqual(feed["badges"]["1"]["steam_ids"], ["76561198000000002"])
+
+        run(feed, '!badge edit 1 name_es="Probador" order=4')
+        self.assertEqual((feed["badges"]["1"]["name_es"], feed["badges"]["1"]["order"], feed["badges"]["1"]["name_en"]), ("Probador", 4, "Beta Tester"))
+        self.assertEqual(feed["badges"]["1"]["image"], old_image)
+        self.assertEqual(sync.BADGE_FILE_OPS, [], "editar texto não mexe nas imagens")
+        with self.assertRaises(sync.CommandError):
+            run(feed, "!badge edit 1")
+        self.data = self.PNG + b"different"
+        run(feed, f"!badge edit 1 image_url={self.URL}")
+        new_image = feed["badges"]["1"]["image"]
+        self.assertNotEqual(new_image, old_image)
+        self.assertEqual(sync.BADGE_FILE_OPS, [("delete", old_image), ("write", new_image, self.data)])
+
+        self.assertIn("`#1` Beta Tester — 1 players", run(feed, "!badge list"))
+        self.assertIn('"steam_ids"', run(feed, "!badge show 1"))
+        before = json.dumps(feed, sort_keys=True)
+        run(feed, "!badge list")
+        self.assertEqual(json.dumps(feed, sort_keys=True), before, "list/show não mudam nada")
+        run(feed, "!badge delete 1")
+        self.assertEqual(feed["badges"], {})
+        self.assertEqual(sync.BADGE_FILE_OPS, [("delete", new_image)])
+        self.assertIn("No badges", run(feed, "!badge list"))
+
+    def test_failed_command_leaves_feed_untouched(self):
+        feed = {"games": {}}
+        self.create(feed)
+        before = json.dumps(feed, sort_keys=True)
+        with self.assertRaises(sync.CommandError):
+            run(feed, f'!badge edit 1 name_en="Ok" order=x image_url={self.URL}')
+        self.assertEqual(json.dumps(feed, sort_keys=True), before)
+
+    def test_run_flow_writes_files_and_only_for_admins(self):
+        worker_block = f"```text\n!badge create name_en=\"Beta Tester\" image_url={self.URL}\n```"
+        msgs = [
+            {"id": "1", "author": {"id": "app-1", "bot": True}, "interaction_metadata": {"user": {"id": "u-admin"}}, "content": "✅ Queued\n" + worker_block},
+            {"id": "2", "author": {"id": "app-1", "bot": True}, "interaction_metadata": {"user": {"id": "u-random"}}, "content": worker_block},
+            {"id": "3", "author": {"id": "u-admin", "username": "pedro"}, "content": "!badge give 1 steam_id=76561198000000001"},
+            {"id": "4", "author": {"id": "u-random", "username": "x"}, "content": "!badge delete 1"},
+        ]
+        fake = FakeDiscord(msgs)
+        with tempfile.TemporaryDirectory() as tmp:
+            feed_path, state_path = Path(tmp, "feed.json"), Path(tmp, "state.json")
+            os.environ.update(
+                DISCORD_BOT_TOKEN="t", DISCORD_CHANNEL_ID="c", DISCORD_ADMIN_USER_IDS="u-admin",
+                DISCORD_ADMIN_ROLE_ID="admin-role", DISCORD_APPLICATION_ID="app-1", FEED_PATH=str(feed_path), STATE_PATH=str(state_path),
+            )
+            original = sync.Discord
+            sync.Discord = fake
+            try:
+                self.assertEqual(sync.run(), 0)
+            finally:
+                sync.Discord = original
+            feed = json.loads(feed_path.read_text(encoding="utf8"))
+            self.assertEqual(sorted(feed["badges"]), ["1"])
+            badge = feed["badges"]["1"]
+            self.assertEqual(badge["steam_ids"], ["76561198000000001"])
+            self.assertEqual(Path(tmp, "badges", badge["image"]).read_bytes(), self.PNG)
+            self.assertEqual([p.name for p in Path(tmp, "badges").iterdir()], [badge["image"]])
+            self.assertEqual(fake.reactions, [("1", "✅"), ("2", "⛔"), ("3", "✅"), ("4", "⛔")])
 
 
 if __name__ == "__main__":
