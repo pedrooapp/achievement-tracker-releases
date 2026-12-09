@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796850377,
+  "updated_at": 1796850661,
   "games": {
     "366260": {
       "revision": 2,
@@ -7369,7 +7369,9 @@
       "description_es": "Ayudó a probar Achievement Helper en su fase alpha.",
       "order": 1,
       "image": "badge-1-b0bf04be.png",
-      "steam_ids": []
+      "steam_ids": [
+        "76561198314879602"
+      ]
     }
   }
 }
