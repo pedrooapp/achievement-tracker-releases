@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796851226,
+  "updated_at": 1796851253,
   "games": {
     "366260": {
       "revision": 2,
@@ -7383,7 +7383,10 @@
       "description_es": "",
       "order": 2,
       "image": "badge-2-4024f56c.png",
-      "steam_ids": []
+      "steam_ids": [
+        "76561198314879602",
+        "76561198365519916"
+      ]
     }
   }
 }
