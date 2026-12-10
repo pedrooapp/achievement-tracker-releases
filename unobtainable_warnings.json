@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796914372,
+  "updated_at": 1796915018,
   "games": {
     "366260": {
       "revision": 2,
@@ -6999,6 +6999,70 @@
         }
       },
       "status": "dlc_required"
+    },
+    "203140": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "NEW_ACHIEVEMENT_3_28": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_30": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_31": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_0": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_1": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_3": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_4": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_5": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        }
+      },
+      "status": "unobtainable_100"
     }
   },
   "tags": {
