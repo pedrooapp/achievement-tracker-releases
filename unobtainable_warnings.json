@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796917373,
+  "updated_at": 1796917820,
   "games": {
     "366260": {
       "revision": 2,
@@ -7697,6 +7697,118 @@
           "name": "Overcooked! All You Can Eat",
           "achievements": 42,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg?t=1788969190"
+        }
+      }
+    },
+    "16": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 16,
+      "app_ids": [
+        360830,
+        846870,
+        2448020
+      ],
+      "name_en": "Yooka-Laylee",
+      "apps_info": {
+        "360830": {
+          "name": "Yooka-Laylee",
+          "achievements": 35,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360830/e813fdd4b8d4acd419826b321d6a4e82578901ac/header.jpg?t=1763031099"
+        },
+        "846870": {
+          "name": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+          "achievements": 47,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/header.jpg?t=1796833197"
+        },
+        "2448020": {
+          "name": "Yooka-Replaylee",
+          "achievements": 45,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448020/646586732091dcb5d4d35a4d5148d1c48536e065/header.jpg?t=1790692778"
+        }
+      }
+    },
+    "17": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 17,
+      "app_ids": [
+        969990,
+        1282150,
+        2322380,
+        3592510,
+        2479650
+      ],
+      "name_en": "SpongeBob SquarePants",
+      "apps_info": {
+        "969990": {
+          "name": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
+          "achievements": 32,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/header.jpg?t=1754079607"
+        },
+        "1282150": {
+          "name": "SpongeBob SquarePants: The Cosmic Shake",
+          "achievements": 44,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282150/header.jpg?t=1786972018"
+        },
+        "2322380": {
+          "name": "SpongeBob SquarePants™: The Patrick Star Game",
+          "achievements": 34,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322380/header.jpg?t=1728029958"
+        },
+        "3592510": {
+          "name": "SpongeBob: Krusty Cook-Off",
+          "achievements": 28,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3592510/5ec90c128d51d6ae9c3a0f39437318b7c544d7b6/header.jpg?t=1781170434"
+        },
+        "2479650": {
+          "name": "SpongeBob SquarePants: Titans of the Tide",
+          "achievements": 27,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479650/f8d8218dfd7c0e2012459a0580cd908a8938a267/header.jpg?t=1770127075"
+        }
+      }
+    },
+    "18": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 18,
+      "app_ids": [
+        673950,
+        2418520
+      ],
+      "name_en": "Farm Together",
+      "apps_info": {
+        "673950": {
+          "name": "Farm Together",
+          "achievements": 56,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673950/a636eb1c7b4ae49f799c09c348018da77de95af4/header.jpg?t=1791993129"
+        },
+        "2418520": {
+          "name": "Farm Together 2",
+          "achievements": 109,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2418520/2d3d3334350852e452327ee9feb81249f0e8bba6/header.jpg?t=1795449785"
+        }
+      }
+    },
+    "19": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 19,
+      "app_ids": [
+        1225560,
+        1225570
+      ],
+      "name_en": "Unravel",
+      "apps_info": {
+        "1225560": {
+          "name": "Unravel",
+          "achievements": 26,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225560/header.jpg?t=1777484649"
+        },
+        "1225570": {
+          "name": "Unravel Two",
+          "achievements": 28,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg?t=1777389655"
         }
       }
     }
