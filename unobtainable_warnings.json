@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796914242,
+  "updated_at": 1796914372,
   "games": {
     "366260": {
       "revision": 2,
@@ -6932,6 +6932,64 @@
         "BOSS_KILLED_DLC3": {
           "dlc_app_id": 1906170,
           "dlc_name": "The Textorcist: The Village",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
+    },
+    "466270": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "Vacancies": {
+          "dlc_app_id": 590860,
+          "dlc_name": "Half-Life: A Place in the West - Chapter 2",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "BlackMesa": {
+          "dlc_app_id": 590860,
+          "dlc_name": "Half-Life: A Place in the West - Chapter 2",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "VortRider": {
+          "dlc_app_id": 590860,
+          "dlc_name": "Half-Life: A Place in the West - Chapter 2",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "LastOrder": {
+          "dlc_app_id": 590860,
+          "dlc_name": "Half-Life: A Place in the West - Chapter 2",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "TheresEleven": {
+          "dlc_app_id": 590860,
+          "dlc_name": "Half-Life: A Place in the West - Chapter 2",
           "tags": [
             "dlc_required"
           ],
