@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796918163,
+  "updated_at": 1796920677,
   "games": {
     "366260": {
       "revision": 2,
@@ -7933,6 +7933,46 @@
           "name": "Destroy All Humans! 2 - Reprobed",
           "achievements": 44,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266700/header.jpg?t=1696424271"
+        }
+      }
+    },
+    "24": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 24,
+      "app_ids": [
+        1502560,
+        1911220,
+        2397500,
+        2800630,
+        2602020
+      ],
+      "name_en": "The Smurfs",
+      "apps_info": {
+        "1502560": {
+          "name": "The Smurfs - Mission Vileaf",
+          "achievements": 28,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1502560/header.jpg?t=1743167767"
+        },
+        "1911220": {
+          "name": "Smurfs Kart",
+          "achievements": 33,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1911220/header.jpg?t=1743167780"
+        },
+        "2397500": {
+          "name": "The Smurfs 2 - The Prisoner of the Green Stone",
+          "achievements": 36,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397500/header.jpg?t=1743167762"
+        },
+        "2800630": {
+          "name": "The Smurfs - Village Party",
+          "achievements": 36,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2800630/header.jpg?t=1784728707"
+        },
+        "2602020": {
+          "name": "The Smurfs – Dreams",
+          "achievements": 21,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2602020/header.jpg?t=1787564341"
         }
       }
     }
