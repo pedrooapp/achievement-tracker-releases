@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796910536,
+  "updated_at": 1796911398,
   "games": {
     "366260": {
       "revision": 2,
@@ -7390,6 +7390,17 @@
         "76561198314879602",
         "76561198365519916"
       ]
+    },
+    "3": {
+      "name_en": "Bug Hunter",
+      "name_pt": "",
+      "name_es": "",
+      "description_en": "",
+      "description_pt": "",
+      "description_es": "",
+      "order": 3,
+      "image": "badge-3-cd22e912.png",
+      "steam_ids": []
     }
   }
 }
