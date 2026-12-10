@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796914170,
+  "updated_at": 1796914242,
   "games": {
     "366260": {
       "revision": 2,
@@ -6894,6 +6894,44 @@
         "Paladin": {
           "dlc_app_id": 1117850,
           "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
+    },
+    "940680": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "BOSS_KILLED_DLC1": {
+          "dlc_app_id": 1906170,
+          "dlc_name": "The Textorcist: The Village",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "BOSS_KILLED_DLC2": {
+          "dlc_app_id": 1906170,
+          "dlc_name": "The Textorcist: The Village",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "BOSS_KILLED_DLC3": {
+          "dlc_app_id": 1906170,
+          "dlc_name": "The Textorcist: The Village",
           "tags": [
             "dlc_required"
           ],
