@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796917934,
+  "updated_at": 1796918163,
   "games": {
     "366260": {
       "revision": 2,
@@ -7352,7 +7352,7 @@
       "description_es": "El peluca sapeeee"
     },
     "10": {
-      "tag": "others",
+      "tag": "franchise",
       "color": "sky",
       "order": 10,
       "app_ids": [
