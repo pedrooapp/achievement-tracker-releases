@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796920677,
+  "updated_at": 1796934598,
   "games": {
     "366260": {
       "revision": 2,
@@ -7973,6 +7973,40 @@
           "name": "The Smurfs – Dreams",
           "achievements": 21,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2602020/header.jpg?t=1787564341"
+        }
+      }
+    },
+    "25": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 25,
+      "app_ids": [
+        4315530,
+        242550,
+        4094670,
+        4084710
+      ],
+      "name_en": "Rayman",
+      "apps_info": {
+        "4315530": {
+          "name": "Rayman Origins Enhanced Edition",
+          "achievements": 39,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4315530/5a375863ecbbef14483043174832c941acd9e258/header.jpg?t=1796313633"
+        },
+        "242550": {
+          "name": "Rayman® Legends",
+          "achievements": 42,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242550/baa48d04ecc914d5f193550c640c8450ddf67065/header.jpg?t=1792072424"
+        },
+        "4094670": {
+          "name": "Rayman: 30th Anniversary Edition",
+          "achievements": 24,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4094670/e8a9b8ebdc48c9efc79458627c7880093957ae93/header.jpg?t=1790072824"
+        },
+        "4084710": {
+          "name": "Rayman Legends Retold",
+          "achievements": 50,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg?t=1796401127"
         }
       }
     }
