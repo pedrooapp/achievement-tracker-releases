@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796915018,
+  "updated_at": 1796917373,
   "games": {
     "366260": {
       "revision": 2,
@@ -7063,6 +7063,22 @@
         }
       },
       "status": "unobtainable_100"
+    },
+    "745920": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "Kudo_032": {
+          "tags": [
+            "mp_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "mp_required"
+        }
+      },
+      "status": "mp_required"
     }
   },
   "tags": {
