@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796935095,
+  "updated_at": 1796935276,
   "games": {
     "366260": {
       "revision": 2,
@@ -8070,6 +8070,41 @@
           "name": "Hitman: Absolution™",
           "achievements": 47,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203140/header.jpg?t=1734461136"
+        }
+      }
+    },
+    "28": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 28,
+      "app_ids": [
+        346110,
+        529910,
+        593600,
+        2399830
+      ],
+      "cover": 2399830,
+      "name_en": "ARK",
+      "apps_info": {
+        "346110": {
+          "name": "ARK: Survival Evolved",
+          "achievements": 32,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/header.jpg?t=1793226330"
+        },
+        "529910": {
+          "name": "ARK Park",
+          "achievements": 72,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/header.jpg?t=1764705616"
+        },
+        "593600": {
+          "name": "PixARK",
+          "achievements": 51,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/593600/header.jpg?t=1787790345"
+        },
+        "2399830": {
+          "name": "ARK: Survival Ascended",
+          "achievements": 32,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1793226168"
         }
       }
     }
