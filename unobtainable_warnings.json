@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796934895,
+  "updated_at": 1796935095,
   "games": {
     "366260": {
       "revision": 2,
@@ -8030,6 +8030,46 @@
           "name": "Subnautica: Below Zero",
           "achievements": 13,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg?t=1777456254"
+        }
+      }
+    },
+    "27": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 27,
+      "app_ids": [
+        427820,
+        236870,
+        863550,
+        1659040,
+        203140
+      ],
+      "name_en": "Hitman",
+      "apps_info": {
+        "427820": {
+          "name": "Hitman GO: Definitive Edition",
+          "achievements": 26,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427820/header.jpg?t=1699905509"
+        },
+        "236870": {
+          "name": "HITMAN™",
+          "achievements": 69,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236870/header.jpg?t=1768906497"
+        },
+        "863550": {
+          "name": "HITMAN™ 2",
+          "achievements": 146,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863550/header.jpg?t=1674755762"
+        },
+        "1659040": {
+          "name": "HITMAN World of Assassination",
+          "achievements": 83,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/a5296d01885f78286a5dea976a039f4b3bc45cf9/header_alt_assets_17.jpg?t=1796219082"
+        },
+        "203140": {
+          "name": "Hitman: Absolution™",
+          "achievements": 47,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203140/header.jpg?t=1734461136"
         }
       }
     }
