@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796917886,
+  "updated_at": 1796917910,
   "games": {
     "366260": {
       "revision": 2,
@@ -7883,6 +7883,28 @@
           "name": "Garfield - Escape from Monday",
           "achievements": 30,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932790/4969712a29cab096dbde9f232ee78e4c7c1cffab/header.jpg?t=1792507651"
+        }
+      }
+    },
+    "22": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 22,
+      "app_ids": [
+        564710,
+        946050
+      ],
+      "name_en": "Soda Dungeon",
+      "apps_info": {
+        "564710": {
+          "name": "Soda Dungeon",
+          "achievements": 24,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/564710/header.jpg?t=1726581480"
+        },
+        "946050": {
+          "name": "Soda Dungeon 2",
+          "achievements": 32,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/946050/header.jpg?t=1745866248"
         }
       }
     }
