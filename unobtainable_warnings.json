@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796911609,
+  "updated_at": 1796914024,
   "games": {
     "366260": {
       "revision": 2,
@@ -6728,6 +6728,24 @@
         "ACH_MAKE_A_WISH": {
           "dlc_app_id": 2447000,
           "dlc_name": "High On Life: High On Knife",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
+    },
+    "480430": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "HNS_ACH_MEAT_SHRIEK": {
+          "dlc_app_id": 729850,
+          "dlc_name": "Hide and Shriek - Mask Pack",
           "tags": [
             "dlc_required"
           ],
