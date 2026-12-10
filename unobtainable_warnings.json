@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796914024,
+  "updated_at": 1796914170,
   "games": {
     "366260": {
       "revision": 2,
@@ -6746,6 +6746,154 @@
         "HNS_ACH_MEAT_SHRIEK": {
           "dlc_app_id": 729850,
           "dlc_name": "Hide and Shriek - Mask Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
+    },
+    "268910": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "CompleteWorldDLC": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ARankWorldDLC": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "DefeatBossAsChalice": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "DefeatXBossesAsChalice": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ChaliceSuperWin": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "DefeatBossDLCWeapon": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "DefeatAllKOG": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "DefeatKOGGauntlet": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "DefeatSaltbaker": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "SRankAnyDLC": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "DefeatBossNoMinions": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "HP9": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "DefeatDevilPhase2": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "Paladin": {
+          "dlc_app_id": 1117850,
+          "dlc_name": "Cuphead - The Delicious Last Course",
           "tags": [
             "dlc_required"
           ],
