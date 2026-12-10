@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796935276,
+  "updated_at": 1796935438,
   "games": {
     "366260": {
       "revision": 2,
@@ -8105,6 +8105,112 @@
           "name": "ARK: Survival Ascended",
           "achievements": 32,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1793226168"
+        }
+      }
+    },
+    "29": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 29,
+      "app_ids": [
+        2313250,
+        2313240,
+        2356500,
+        2551170,
+        2608050,
+        2485180,
+        2608040,
+        2377970,
+        2776570,
+        2933990,
+        2700540,
+        2951880,
+        2934080,
+        4380310,
+        3196850,
+        2806540
+      ],
+      "name_en": "Travellin Cats",
+      "apps_info": {
+        "2313250": {
+          "name": "Travellin Cats in Paris",
+          "achievements": 363,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2313250/49c9f77d1f0b1515276b87a1d15b325a71cbf68e/header.jpg?t=1775748713"
+        },
+        "2313240": {
+          "name": "Travellin Cats in Italy",
+          "achievements": 102,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2313240/9d3e7fcc5ecdac15c621391badeaa73ec0bc864b/header.jpg?t=1795079872"
+        },
+        "2356500": {
+          "name": "Travellin Cats in Bali",
+          "achievements": 102,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2356500/b5d27d08fcc77030cfd5e88399ca12d6d90e579a/header.jpg?t=1775748800"
+        },
+        "2551170": {
+          "name": "Travellin Cats in Maple Hollow 🍂",
+          "achievements": 102,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2551170/905fe5355840b48fa39ef09b37df7432fd42dfbd/header.jpg?t=1775748829"
+        },
+        "2608050": {
+          "name": "Travellin Cats in Jingle Jam",
+          "achievements": 100,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2608050/4ad075734f9b017761a23a6bec864a3081ad5cc6/header.jpg?t=1795068430"
+        },
+        "2485180": {
+          "name": "Travellin Cats in Georgia",
+          "achievements": 100,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2485180/32aadb36b3d199b7498f08775f3998330ac00e9f/header.jpg?t=1775748865"
+        },
+        "2608040": {
+          "name": "Travellin Cats in China",
+          "achievements": 100,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2608040/184ce66e8e8d09187bba8beaacecb89e69b00cf2/header.jpg?t=1775748899"
+        },
+        "2377970": {
+          "name": "Travellin Cats Around the World",
+          "achievements": 22,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2377970/02ebda43f4e7a572be0bd41a1ffef1a8876b6752/header.jpg?t=1793085871"
+        },
+        "2776570": {
+          "name": "Travellin Cats in Germany",
+          "achievements": 100,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776570/ebd76f4d05536085d6e1c6fb0ab9cdc365f5589f/header.jpg?t=1775748959"
+        },
+        "2933990": {
+          "name": "Travellin Cats in Christmas",
+          "achievements": 100,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933990/d6fbc796fe1627d04c082a16606dd904a9b23e48/header.jpg?t=1795068438"
+        },
+        "2700540": {
+          "name": "Travellin Cats in Japan",
+          "achievements": 100,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700540/03ce638166d204e03a23ff26627712d38400d682/header.jpg?t=1775749024"
+        },
+        "2951880": {
+          "name": "Travellin Cats Around the World 2",
+          "achievements": 22,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2951880/540ded2bea2e2827740e0a63d62c19b8a6fe260e/header.jpg?t=1779340980"
+        },
+        "2934080": {
+          "name": "Travellin Cats in England",
+          "achievements": 0,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2934080/5b814a8345a4ef4e1e4fb74d0cecae7f08a0edf7/header.jpg?t=1793012459"
+        },
+        "4380310": {
+          "name": "Cat Cursor by Travellin Cats",
+          "achievements": 23,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4380310/f8a7b6e63590b79510c884185afba11781064ada/header.jpg?t=1796123678"
+        },
+        "3196850": {
+          "name": "Travellin Cats in USA",
+          "achievements": 15,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196850/582b8aca1d2904bac9a851bf354ba37e37de6dc2/header.jpg?t=1791438923"
+        },
+        "2806540": {
+          "name": "Travellin Cats Advent Calendar",
+          "achievements": 27,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806540/1d58d18a0343b7ac5b3867d48761d802a9a9996f/header.jpg?t=1796366965"
         }
       }
     }
