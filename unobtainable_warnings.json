@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796991278,
+  "updated_at": 1796992099,
   "games": {
     "366260": {
       "revision": 2,
@@ -8438,6 +8438,29 @@
           "name": "Bloons Monkey City",
           "achievements": 52,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252780/header.jpg?t=1725012313"
+        }
+      }
+    },
+    "31": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 31,
+      "app_ids": [
+        996580,
+        4245560
+      ],
+      "cover": 996580,
+      "name_en": "Spyro",
+      "apps_info": {
+        "996580": {
+          "name": "Spyro™ Reignited Trilogy",
+          "achievements": 105,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1781038162"
+        },
+        "4245560": {
+          "name": "Spyro™: A Realm Beyond",
+          "achievements": 0,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/d2cee0772014e74c490a964cb2f22c1012adf9a2/header.jpg?t=1796963641"
         }
       }
     }
