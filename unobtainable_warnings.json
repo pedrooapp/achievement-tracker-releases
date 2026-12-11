@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796966942,
+  "updated_at": 1796966979,
   "games": {
     "366260": {
       "revision": 2,
@@ -7272,6 +7272,11 @@
     },
     "choice_dependent": {
       "label_en": "Choice dependent",
+      "label_pt": "",
+      "breaks_100": false
+    },
+    "difficulty": {
+      "label_en": "Difficulty",
       "label_pt": "",
       "breaks_100": false
     }
