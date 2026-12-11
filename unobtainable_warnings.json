@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796966701,
+  "updated_at": 1796966886,
   "games": {
     "366260": {
       "revision": 2,
@@ -7001,7 +7001,7 @@
       "status": "dlc_required"
     },
     "203140": {
-      "revision": 2,
+      "revision": 3,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -7076,6 +7076,150 @@
           "note_en": "",
           "note_pt": "",
           "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_4": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_5": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_6": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_7": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_8": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_9": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_10": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_11": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_12": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_14": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_15": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_17": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_18": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_19": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_20": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_21": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_22": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
+        },
+        "NEW_ACHIEVEMENT_3_23": {
+          "tags": [
+            "storyline"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "storyline"
         }
       },
       "status": "unobtainable_100"
