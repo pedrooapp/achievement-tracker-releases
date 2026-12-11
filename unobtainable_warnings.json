@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796967033,
+  "updated_at": 1796991278,
   "games": {
     "366260": {
       "revision": 2,
@@ -7322,7 +7322,8 @@
         2054660,
         3025590,
         4049170,
-        4049180
+        4049180,
+        3216600
       ],
       "name_en": "Disney",
       "apps_info": {
@@ -7440,6 +7441,11 @@
           "name": "Disney•Pixar Toy Story 3 Complete Edition",
           "achievements": 41,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4049180/8d4e4c2c303b6bca383f7d3473400236096fbca2/header.jpg?t=1794581607"
+        },
+        "3216600": {
+          "name": "KINGDOM HEARTS IV",
+          "achievements": 0,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1788158325"
         }
       }
     },
