@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796966979,
+  "updated_at": 1796967033,
   "games": {
     "366260": {
       "revision": 2,
@@ -7001,7 +7001,7 @@
       "status": "dlc_required"
     },
     "203140": {
-      "revision": 4,
+      "revision": 5,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -7228,6 +7228,14 @@
           "note_en": "",
           "note_pt": "",
           "type": "collectible"
+        },
+        "NEW_ACHIEVEMENT_3_24": {
+          "tags": [
+            "difficulty"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "difficulty"
         }
       },
       "status": "unobtainable_100"
