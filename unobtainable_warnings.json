@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1796992099,
+  "updated_at": 1797034795,
   "games": {
     "366260": {
       "revision": 2,
@@ -7255,6 +7255,194 @@
         }
       },
       "status": "mp_required"
+    },
+    "1435790": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACHIEVEMENT_FINISH_MUSEUM1": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_FINISH_MUSEUM2": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_FINISH_MUSEUM3": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_FINISH_MUSEUM4": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_ALL_TOKENS_MUSEUM": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_ALL_LEVELS_MUSEUM": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_MAP": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_ROCK": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_CRYSTALS": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_RING": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_TOMB": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_CAMERAS": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_HONEY": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_MUSHROOM": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_ALIENS": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_ALIEN_ATTACK": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_BALOONS": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_MUSEUM_RECORD_MOON": {
+          "dlc_app_id": 5325160,
+          "dlc_name": "Escape Simulator: Museum DLC",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
+      "status": "dlc_required"
     }
   },
   "tags": {
