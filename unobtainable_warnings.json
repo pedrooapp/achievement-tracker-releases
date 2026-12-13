@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797034795,
+  "updated_at": 1797126544,
   "games": {
     "366260": {
       "revision": 2,
@@ -61,61 +61,10 @@
       }
     },
     "1172620": {
-      "revision": 18,
-      "status": "partial_broken",
+      "revision": 19,
       "summary_en": "One or more achievements can't be unlocked, so 100% isn't possible right now.",
       "summary_pt": "Uma ou mais conquistas não podem ser desbloqueadas, então o 100% não é possível no momento.",
-      "achievements": {
-        "257": {
-          "type": "partial_broken",
-          "tags": [],
-          "note_en": "",
-          "note_pt": "",
-          "obtainability": "possibly_obtainable"
-        },
-        "260": {
-          "obtainability": "possibly_obtainable",
-          "tags": [],
-          "note_en": "",
-          "note_pt": "",
-          "type": "partial_broken"
-        },
-        "259": {
-          "obtainability": "possibly_obtainable",
-          "tags": [],
-          "note_en": "",
-          "note_pt": "",
-          "type": "partial_broken"
-        },
-        "258": {
-          "obtainability": "possibly_obtainable",
-          "tags": [],
-          "note_en": "",
-          "note_pt": "",
-          "type": "partial_broken"
-        },
-        "285": {
-          "obtainability": "possibly_obtainable",
-          "tags": [],
-          "note_en": "",
-          "note_pt": "",
-          "type": "partial_broken"
-        },
-        "291": {
-          "obtainability": "possibly_obtainable",
-          "tags": [],
-          "note_en": "",
-          "note_pt": "",
-          "type": "partial_broken"
-        },
-        "296": {
-          "obtainability": "possibly_obtainable",
-          "tags": [],
-          "note_en": "",
-          "note_pt": "",
-          "type": "partial_broken"
-        }
-      }
+      "achievements": {}
     },
     "435790": {
       "revision": 3,
