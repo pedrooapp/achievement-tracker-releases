@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797126544,
+  "updated_at": 1797162651,
   "games": {
     "366260": {
       "revision": 2,
@@ -8598,6 +8598,40 @@
           "name": "Spyro™: A Realm Beyond",
           "achievements": 0,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/d2cee0772014e74c490a964cb2f22c1012adf9a2/header.jpg?t=1796963641"
+        }
+      }
+    },
+    "32": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 32,
+      "app_ids": [
+        3590,
+        1262240,
+        1922560,
+        3654560
+      ],
+      "name_en": "Plants vs. Zombies",
+      "apps_info": {
+        "3590": {
+          "name": "Plants vs. Zombies GOTY Edition",
+          "achievements": 21,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3590/header.jpg?t=1777394124"
+        },
+        "1262240": {
+          "name": "Plants vs. Zombies: Battle for Neighborville™",
+          "achievements": 50,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262240/header.jpg?t=1779987594"
+        },
+        "1922560": {
+          "name": "Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition",
+          "achievements": 63,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1922560/header.jpg?t=1772707471"
+        },
+        "3654560": {
+          "name": "Plants vs. Zombies™: Replanted",
+          "achievements": 37,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3654560/2a3015b525e5d4da6d2c1a517d0a8c1504b1eee8/header.jpg?t=1763401327"
         }
       }
     }
