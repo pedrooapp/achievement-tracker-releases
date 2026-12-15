@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797162651,
+  "updated_at": 1797373699,
   "games": {
     "366260": {
       "revision": 2,
@@ -7392,6 +7392,28 @@
         }
       },
       "status": "dlc_required"
+    },
+    "581610": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_THEEND": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "ACH_SECRET": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        }
+      },
+      "status": "unobtainable_100"
     }
   },
   "tags": {
