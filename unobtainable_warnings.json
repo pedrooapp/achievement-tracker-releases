@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797373699,
+  "updated_at": 1797461713,
   "games": {
     "366260": {
       "revision": 2,
@@ -7414,6 +7414,46 @@
         }
       },
       "status": "unobtainable_100"
+    },
+    "477160": {
+      "revision": 2,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {},
+      "achievement_groups": {
+        "Achievement1209": {
+          "group_name": "Museum",
+          "group_type": "update"
+        },
+        "Achievement1210": {
+          "group_name": "Museum",
+          "group_type": "update"
+        },
+        "Achievement1211": {
+          "group_name": "Museum",
+          "group_type": "update"
+        },
+        "Achievement1212": {
+          "group_name": "Museum",
+          "group_type": "update"
+        },
+        "Achievement1205": {
+          "group_name": "Dockyard",
+          "group_type": "update"
+        },
+        "Achievement1206": {
+          "group_name": "Dockyard",
+          "group_type": "update"
+        },
+        "Achievement1207": {
+          "group_name": "Dockyard",
+          "group_type": "update"
+        },
+        "Achievement1208": {
+          "group_name": "Dockyard",
+          "group_type": "update"
+        }
+      }
     }
   },
   "tags": {
