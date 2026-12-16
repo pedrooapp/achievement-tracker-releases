@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797462182,
+  "updated_at": 1797462253,
   "games": {
     "366260": {
       "revision": 2,
@@ -7584,7 +7584,7 @@
       }
     },
     "2950340": {
-      "revision": 1,
+      "revision": 3,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -7731,6 +7731,198 @@
         },
         "Complete_Ghostly_Treasure": {
           "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Albus_Percival": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Off_The_Beaten_Track": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Attempt_To_Resist": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Did_Santa_Eat": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Accordion_To_Grawp": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Hes_Back": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Phoenix_Rising": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Chair_Ismatic": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_The_Slug_Club": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Weasleys_Woes": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Sectumsempra": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_A_Riddle_Revealed": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Dumbledores_Demise": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Half_Blood_Prince": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Cake_Or_Death": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_A_Wise_Disguise": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Shedding_Skin": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Soul_Searching": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Three_Brothers": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Here_Lies": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_To_Be_Continued": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Thats_Unfortunate": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Undesirable": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_You_And_Whose": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Wit_Beyond": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Kick_The_Bucket": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Voldemorts_Demise": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_All_Was_Well": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Collectors_Dream": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_But_I_Am_The": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Hogwarts_Changed": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Halfway_There": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Avid_Reader": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Lessons_Learned": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_We_Are_The_DA": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Weasley_Does_It": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_O_Children": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Knuts_And_Vaults": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_What_If": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Tall_Order": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_A_Minifigs_Best": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Witch": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Pyjama_Drama": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Dish_Best_Served": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Not_Fun_Guys": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Dark_Times_Ahead": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Lighten_Up": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
+          "group_type": "update"
+        },
+        "Complete_Sirius_Family": {
+          "group_name": "LEGO® Harry Potter™ (Years 5-7)",
           "group_type": "update"
         }
       }
