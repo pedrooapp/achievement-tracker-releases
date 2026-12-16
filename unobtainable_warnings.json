@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797464766,
+  "updated_at": 1797464849,
   "games": {
     "366260": {
       "revision": 2,
@@ -8140,11 +8140,18 @@
       "status": "partial_broken"
     },
     "334230": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
         "ShootYourself": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "Send an e-mail to support@townofsalem.io, In that message, provide screenshots that serve as proof that you should have said achievement",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "Make2TownTargetVeteran": {
           "obtainability": "possibly_obtainable",
           "tags": [],
           "note_en": "Send an e-mail to support@townofsalem.io, In that message, provide screenshots that serve as proof that you should have said achievement",
