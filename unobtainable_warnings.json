@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797461872,
+  "updated_at": 1797461891,
   "games": {
     "366260": {
       "revision": 2,
@@ -7416,7 +7416,7 @@
       "status": "unobtainable_100"
     },
     "477160": {
-      "revision": 4,
+      "revision": 6,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -7483,6 +7483,38 @@
         },
         "Achievement1200": {
           "group_name": "Port",
+          "group_type": "update"
+        },
+        "Achievement1193": {
+          "group_name": "Copper World",
+          "group_type": "update"
+        },
+        "Achievement1194": {
+          "group_name": "Copper World",
+          "group_type": "update"
+        },
+        "Achievement1195": {
+          "group_name": "Copper World",
+          "group_type": "update"
+        },
+        "Achievement1196": {
+          "group_name": "Copper World",
+          "group_type": "update"
+        },
+        "Achievement1189": {
+          "group_name": "Miniature",
+          "group_type": "update"
+        },
+        "Achievement1190": {
+          "group_name": "Miniature",
+          "group_type": "update"
+        },
+        "Achievement1191": {
+          "group_name": "Miniature",
+          "group_type": "update"
+        },
+        "Achievement1192": {
+          "group_name": "Miniature",
           "group_type": "update"
         }
       }
