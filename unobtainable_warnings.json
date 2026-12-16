@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797461908,
+  "updated_at": 1797461984,
   "games": {
     "366260": {
       "revision": 2,
@@ -7416,7 +7416,7 @@
       "status": "unobtainable_100"
     },
     "477160": {
-      "revision": 8,
+      "revision": 9,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -7547,6 +7547,22 @@
         },
         "Achievement1184": {
           "group_name": "Red Rock",
+          "group_type": "update"
+        },
+        "Achievement1173": {
+          "group_name": "Laboratory",
+          "group_type": "update"
+        },
+        "Achievement1174": {
+          "group_name": "Laboratory",
+          "group_type": "update"
+        },
+        "Achievement1175": {
+          "group_name": "Laboratory",
+          "group_type": "update"
+        },
+        "Achievement1176": {
+          "group_name": "Laboratory",
           "group_type": "update"
         }
       }
