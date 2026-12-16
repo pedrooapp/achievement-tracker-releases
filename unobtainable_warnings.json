@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797464374,
+  "updated_at": 1797464766,
   "games": {
     "366260": {
       "revision": 2,
@@ -8133,6 +8133,21 @@
           "obtainability": "broken_but_obtainable",
           "tags": [],
           "note_en": "download_depot 622630 622631 8929476991195533289",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
+    },
+    "334230": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ShootYourself": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "Send an e-mail to support@townofsalem.io, In that message, provide screenshots that serve as proof that you should have said achievement",
           "note_pt": "",
           "type": "partial_broken"
         }
