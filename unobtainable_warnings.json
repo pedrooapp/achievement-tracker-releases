@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797462772,
+  "updated_at": 1797462815,
   "games": {
     "366260": {
       "revision": 2,
@@ -7966,6 +7966,23 @@
           "type": "partial_broken"
         },
         "PVK2_DIE_FROM_DEVELOPER": {
+          "obtainability": "possibly_obtainable",
+          "tags": [
+            "developer_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
+    },
+    "3416640": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_PHOENIX_PARTY": {
           "obtainability": "possibly_obtainable",
           "tags": [
             "developer_required"
