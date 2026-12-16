@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797462815,
+  "updated_at": 1797463251,
   "games": {
     "366260": {
       "revision": 2,
@@ -7983,6 +7983,23 @@
       "summary_pt": "",
       "achievements": {
         "ACH_PHOENIX_PARTY": {
+          "obtainability": "possibly_obtainable",
+          "tags": [
+            "developer_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
+    },
+    "42120": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "348": {
           "obtainability": "possibly_obtainable",
           "tags": [
             "developer_required"
