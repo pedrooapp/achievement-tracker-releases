@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797461713,
+  "updated_at": 1797461859,
   "games": {
     "366260": {
       "revision": 2,
@@ -7416,7 +7416,7 @@
       "status": "unobtainable_100"
     },
     "477160": {
-      "revision": 2,
+      "revision": 3,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -7451,6 +7451,22 @@
         },
         "Achievement1208": {
           "group_name": "Dockyard",
+          "group_type": "update"
+        },
+        "Achievement1201": {
+          "group_name": "Underwater",
+          "group_type": "update"
+        },
+        "Achievement1203": {
+          "group_name": "Underwater",
+          "group_type": "update"
+        },
+        "Achievement1204": {
+          "group_name": "Underwater",
+          "group_type": "update"
+        },
+        "Achievement1202": {
+          "group_name": "Underwater",
           "group_type": "update"
         }
       }
