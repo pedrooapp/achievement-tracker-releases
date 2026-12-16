@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797464849,
+  "updated_at": 1797465069,
   "games": {
     "366260": {
       "revision": 2,
@@ -8155,6 +8155,28 @@
           "obtainability": "possibly_obtainable",
           "tags": [],
           "note_en": "Send an e-mail to support@townofsalem.io, In that message, provide screenshots that serve as proof that you should have said achievement",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
+    },
+    "1328350": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "skill_endless1": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1328350 1328351 1401984839357407277",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "skill_endless2": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1328350 1328351 1401984839357407277",
           "note_pt": "",
           "type": "partial_broken"
         }
