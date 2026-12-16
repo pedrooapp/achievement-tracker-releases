@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797464342,
+  "updated_at": 1797464356,
   "games": {
     "366260": {
       "revision": 2,
@@ -8097,7 +8097,7 @@
       "status": "servers_shutdown"
     },
     "622630": {
-      "revision": 3,
+      "revision": 4,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -8119,6 +8119,13 @@
           "obtainability": "broken_but_obtainable",
           "tags": [],
           "note_en": "download_depot 622630 622631 2781997622424603536",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "NINTH_ANNIVERSARY": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 622630 622631 5212746748019149573",
           "note_pt": "",
           "type": "partial_broken"
         }
