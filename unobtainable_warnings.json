@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797461984,
+  "updated_at": 1797461998,
   "games": {
     "366260": {
       "revision": 2,
@@ -7416,7 +7416,7 @@
       "status": "unobtainable_100"
     },
     "477160": {
-      "revision": 9,
+      "revision": 10,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -7563,6 +7563,22 @@
         },
         "Achievement1176": {
           "group_name": "Laboratory",
+          "group_type": "update"
+        },
+        "Achievement1177": {
+          "group_name": "Lumber",
+          "group_type": "update"
+        },
+        "Achievement1178": {
+          "group_name": "Lumber",
+          "group_type": "update"
+        },
+        "Achievement1179": {
+          "group_name": "Lumber",
+          "group_type": "update"
+        },
+        "Achievement1180": {
+          "group_name": "Lumber",
           "group_type": "update"
         }
       }
