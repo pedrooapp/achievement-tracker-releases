@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797461998,
+  "updated_at": 1797462182,
   "games": {
     "366260": {
       "revision": 2,
@@ -7579,6 +7579,158 @@
         },
         "Achievement1180": {
           "group_name": "Lumber",
+          "group_type": "update"
+        }
+      }
+    },
+    "2950340": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {},
+      "achievement_groups": {
+        "Complete_Junior": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Senior": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Prefect": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Head_Boy": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Teachers_Pet": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Story_Complete": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Crest_Collector": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Crest_Fanatic": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Ultra_Collector": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Ultimate_Collector": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Power_Up": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Bonus_Level_Yours": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Student_Rescue": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Stud_Magnet": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Youre_The_Best": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Dark_Wizards": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Quidditch_Team": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Back_In_Time": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Building_Blocks": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Good_Dog": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Wonderful_Weasleys": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Quirrell_Quandary": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Multiplier": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Arachnophobic": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Chilled_Out": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Boo": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Animagus": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Defeating_The_Object": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Watch_Out": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Solid_Snape": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Role_Reversal": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Quiet_Please": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Muggle_Trouble": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Lumos_Solem": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Quick_Quidditch": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
+          "group_type": "update"
+        },
+        "Complete_Ghostly_Treasure": {
+          "group_name": "LEGO® Harry Potter™ (Years 1-4)",
           "group_type": "update"
         }
       }
