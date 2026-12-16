@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797464356,
+  "updated_at": 1797464374,
   "games": {
     "366260": {
       "revision": 2,
@@ -8097,7 +8097,7 @@
       "status": "servers_shutdown"
     },
     "622630": {
-      "revision": 4,
+      "revision": 5,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -8126,6 +8126,13 @@
           "obtainability": "broken_but_obtainable",
           "tags": [],
           "note_en": "download_depot 622630 622631 5212746748019149573",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "NIGHTMARE_RUN": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 622630 622631 8929476991195533289",
           "note_pt": "",
           "type": "partial_broken"
         }
