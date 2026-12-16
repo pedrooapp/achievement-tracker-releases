@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797461859,
+  "updated_at": 1797461872,
   "games": {
     "366260": {
       "revision": 2,
@@ -7416,7 +7416,7 @@
       "status": "unobtainable_100"
     },
     "477160": {
-      "revision": 3,
+      "revision": 4,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -7467,6 +7467,22 @@
         },
         "Achievement1202": {
           "group_name": "Underwater",
+          "group_type": "update"
+        },
+        "Achievement1197": {
+          "group_name": "Port",
+          "group_type": "update"
+        },
+        "Achievement1198": {
+          "group_name": "Port",
+          "group_type": "update"
+        },
+        "Achievement1199": {
+          "group_name": "Port",
+          "group_type": "update"
+        },
+        "Achievement1200": {
+          "group_name": "Port",
           "group_type": "update"
         }
       }
