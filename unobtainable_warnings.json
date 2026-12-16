@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797462515,
+  "updated_at": 1797462772,
   "games": {
     "366260": {
       "revision": 2,
@@ -7935,6 +7935,41 @@
         "geometry.ach.creator02": {
           "obtainability": "possibly_obtainable",
           "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
+    },
+    "17570": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "PVK2_KILL_DEVELOPER_1X": {
+          "obtainability": "possibly_obtainable",
+          "tags": [
+            "developer_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "PVK2_KILL_DEVELOPER_10X": {
+          "obtainability": "possibly_obtainable",
+          "tags": [
+            "developer_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "PVK2_DIE_FROM_DEVELOPER": {
+          "obtainability": "possibly_obtainable",
+          "tags": [
+            "developer_required"
+          ],
           "note_en": "",
           "note_pt": "",
           "type": "partial_broken"
