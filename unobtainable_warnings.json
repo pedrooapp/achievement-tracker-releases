@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797463435,
+  "updated_at": 1797464004,
   "games": {
     "366260": {
       "revision": 2,
@@ -8095,6 +8095,21 @@
         "scope": null
       },
       "status": "servers_shutdown"
+    },
+    "622630": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "THE_BELIEVERS": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 622630 622631 2540543271019586130",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
     }
   },
   "tags": {
