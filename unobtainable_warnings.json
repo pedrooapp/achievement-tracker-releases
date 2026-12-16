@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797461891,
+  "updated_at": 1797461908,
   "games": {
     "366260": {
       "revision": 2,
@@ -7416,7 +7416,7 @@
       "status": "unobtainable_100"
     },
     "477160": {
-      "revision": 6,
+      "revision": 8,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -7515,6 +7515,38 @@
         },
         "Achievement1192": {
           "group_name": "Miniature",
+          "group_type": "update"
+        },
+        "Achievement1185": {
+          "group_name": "Tower",
+          "group_type": "update"
+        },
+        "Achievement1186": {
+          "group_name": "Tower",
+          "group_type": "update"
+        },
+        "Achievement1187": {
+          "group_name": "Tower",
+          "group_type": "update"
+        },
+        "Achievement1188": {
+          "group_name": "Tower",
+          "group_type": "update"
+        },
+        "Achievement1181": {
+          "group_name": "Red Rock",
+          "group_type": "update"
+        },
+        "Achievement1182": {
+          "group_name": "Red Rock",
+          "group_type": "update"
+        },
+        "Achievement1183": {
+          "group_name": "Red Rock",
+          "group_type": "update"
+        },
+        "Achievement1184": {
+          "group_name": "Red Rock",
           "group_type": "update"
         }
       }
