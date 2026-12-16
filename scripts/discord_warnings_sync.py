@@ -158,6 +158,7 @@ Targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all`.
 `!cleartags <appid> <targets>` (or `apiname=…`): removes every tag from those achievements, with their date / DLC (obtainability and note stay)
 `!ach <appid> <targets> date=YYYY-MM-DD [frequency=once|yearly]`: date_sensitive — the day it can be unlocked, once or every year (adds the tag; `date=none` removes the date)
 `!ach <appid> <targets> dlc_app_id=<DLC AppID>`: dlc_required — which DLC the achievements need; the name comes from Steam, which must list it as a DLC of this game (adds the tag; `dlc_app_id=none` removes it)
+`!ach <appid> <targets> group="Ice Level" [group_type=base|dlc|update] [group_order=N]`: puts the achievements in a named block of the list in the app (like SteamHunters' Base Game / DLC / Title Update sections; `group=none` sends them back to the base game; it never counts as a warning)
 `!shutdown <appid> <YYYY-MM-DD|now|remove> [scope=text] [achievements=none|all|ACH_1;ACH_2]` + lines `en:` / `pt:` (shutdown summary)
 `!removeshutdown <appid>`
 `!remove <appid>` · `!remove <appid> <targets>` · `!show <appid>` · `!help`
@@ -191,6 +192,8 @@ class Command:
 LIST_KEYS = ("apiname", "target", "shutdown_ach", "achievements")
 KNOWN_KEYS = LIST_KEYS + (
     "obtainability", "tags", "add", "del", "remove", "date", "frequency", "dlc_app_id", "dlc_name", "scope", "shutdown", "en", "pt", "breaks100",
+    # grupos/quebras da lista de conquistas
+    "group", "group_name", "group_type", "group_order",
     # !set
     "tag", "apps", "cover", "color", "order", *SET_TEXT_KEYS,
     # !badge
@@ -537,6 +540,65 @@ def _game(games: dict, app_id: str) -> dict:
     return game
 
 
+GROUP_TYPES = ("base", "dlc", "update")
+GROUP_NAME_MAX = 60
+
+
+def _apply_group(game: dict, apis: list[str], options: dict) -> bool:
+    """`group=` / `group_type=` / `group_order=`: grupo (quebra) de cada conquista na lista do app.
+
+    Fica em `game["achievement_groups"]`, separado das marcações: agrupar nunca é um aviso.
+    Devolve True se mexeu em alguma coisa."""
+    keys = ("group", "group_name", "group_type", "group_order")
+    if not any(k in options for k in keys):
+        return False
+    raw_name = options.get("group", options.get("group_name"))
+    name = None
+    if raw_name is not None:
+        name = " ".join(raw_name.replace('"', "'").replace("|", "/").split())
+        if name.lower() in ("none", "clear", "-", ""):
+            groups = game.get("achievement_groups", {})
+            for api in apis:
+                groups.pop(api, None)
+            if not groups:
+                game.pop("achievement_groups", None)
+            return True
+        if len(name) > GROUP_NAME_MAX:
+            raise CommandError(f"`group=`: at most {GROUP_NAME_MAX} characters.")
+    kind = None
+    if "group_type" in options:
+        kind = options["group_type"].strip().lower()
+        if kind not in GROUP_TYPES:
+            raise CommandError("`group_type=` must be `base`, `dlc` or `update`.")
+    order = None
+    if "group_order" in options:
+        raw = options["group_order"].strip()
+        if raw.lower() in ("none", "clear", "-", ""):
+            order = 0
+        elif not raw.isdigit() or int(raw) > 9999:
+            raise CommandError("`group_order=` is a whole number from 0 to 9999 (lower comes first).")
+        else:
+            order = int(raw)
+    groups = game.get("achievement_groups", {})
+    updated = {api: dict(groups.get(api) or {}) for api in apis}
+    for api, g in updated.items():
+        if name is None and not g.get("group_name"):
+            raise CommandError('Give the group a name first: `group="Ice Level"`.')
+        if name is not None:
+            g["group_name"] = name
+            g.setdefault("group_type", "update")
+        if kind is not None:
+            g["group_type"] = kind
+        if order is not None:
+            if order:
+                g["group_order"] = order
+            else:
+                g.pop("group_order", None)
+    groups.update(updated)  # só grava depois de validar todas as conquistas
+    game["achievement_groups"] = groups
+    return True
+
+
 def _is_empty_mark(mark: dict) -> bool:
     return not (mark.get("obtainability") or mark.get("tags") or mark.get("note_en") or mark.get("note_pt") or mark.get("available_date"))
 
@@ -690,6 +752,7 @@ def is_empty_game(game: dict) -> bool:
         game.get("shutdown_info")
         or game.get("all_achievements")
         or game.get("achievements")
+        or game.get("achievement_groups")
         or game.get("summary_en")
         or game.get("summary_pt")
     )
@@ -769,6 +832,7 @@ def _apply(feed: dict, cmd: Command, now: int) -> str | None:
                 _apply_mark(feed, mark, cmd, kind)
                 if _is_empty_mark(mark):
                     del game["achievements"][api]
+            _apply_group(game, targets, cmd.options)
             if link is not None:
                 info = game.get("shutdown_info")
                 if not info:

@@ -858,5 +858,33 @@ class Badges(unittest.TestCase):
             self.assertEqual(fake.reactions, [("1", "✅"), ("2", "⛔"), ("3", "✅"), ("4", "⛔")])
 
 
+class Groups(unittest.TestCase):
+    def test_group_assign_and_remove(self):
+        feed = {"games": {}, "tags": {}}
+        run(feed, '!ach 100 apiname=Ice Cold;Snow Day group="Ice Level" group_type=update group_order=2')
+        g = lambda: feed["games"]["100"]
+        self.assertEqual(g()["achievement_groups"]["Ice Cold"], {"group_name": "Ice Level", "group_type": "update", "group_order": 2})
+        self.assertEqual(g()["achievements"], {}, "agrupar não cria marcação de aviso")
+        # Só o tipo/ordem muda o grupo existente.
+        run(feed, "!ach 100 apiname=Ice Cold group_type=dlc")
+        self.assertEqual(g()["achievement_groups"]["Ice Cold"]["group_type"], "dlc")
+        run(feed, "!ach 100 apiname=Snow Day group=none")
+        self.assertNotIn("Snow Day", g()["achievement_groups"])
+        run(feed, "!ach 100 apiname=Ice Cold group=none")
+        # Sem mais nada marcado, o jogo sai do feed.
+        self.assertNotIn("100", feed["games"])
+
+    def test_group_errors_and_mixed_with_tags(self):
+        feed = {"games": {}, "tags": {}}
+        with self.assertRaises(sync.CommandError):
+            run(feed, "!ach 100 apiname=A group_type=weird group=X")
+        with self.assertRaises(sync.CommandError):
+            run(feed, "!ach 100 apiname=A group_order=3")
+        run(feed, '!ach 100 apiname=A add=mp_required group="Co-op"')
+        g = feed["games"]["100"]
+        self.assertEqual(g["achievements"]["A"]["tags"], ["mp_required"])
+        self.assertEqual(g["achievement_groups"]["A"]["group_name"], "Co-op")
+
+
 if __name__ == "__main__":
     unittest.main()
