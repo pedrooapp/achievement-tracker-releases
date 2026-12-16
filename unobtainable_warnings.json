@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797462253,
+  "updated_at": 1797462515,
   "games": {
     "366260": {
       "revision": 2,
@@ -7926,6 +7926,21 @@
           "group_type": "update"
         }
       }
+    },
+    "322170": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "geometry.ach.creator02": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
     }
   },
   "tags": {
