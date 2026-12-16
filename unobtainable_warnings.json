@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797463395,
+  "updated_at": 1797463435,
   "games": {
     "366260": {
       "revision": 2,
@@ -8044,6 +8044,57 @@
         }
       },
       "status": "partial_broken"
+    },
+    "1926980": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {},
+      "shutdown_info": {
+        "achievement_scope": "specific",
+        "target_achievements": [
+          "T_GE_EMOTE_GAX_BUFF_1",
+          "T_GE_OBJECT_CATCH_1",
+          "T_GE_PARRY_PROJECTILE_1",
+          "T_CREATOR_TIP_1",
+          "T_HYPE_MAX_1",
+          "T_GE_FINISH_DIVE_1",
+          "T_GE_FINISH_FIRST_1",
+          "T_GE_PUSH_OOB_1",
+          "T_GE_ENVIRONMENT_KILL_1",
+          "T_GE_REVIVE_PLAYER_1",
+          "T_GE_SWITCH_ACTIVATE_DIVE_1",
+          "T_GE_EMOTE_FINISH_1",
+          "T_GE_DOUBLE_GM_1",
+          "T_DNGN_PUBLISH_1",
+          "T_DNGN_TIP_RECEIVE_1",
+          "T_GOLD_TROPHY_1",
+          "T_SWD_UPGRD_MAX",
+          "T_HMMR_UPGRD_MAX",
+          "T_GNTLTS_UPGRD_MAX",
+          "T_GAX_UPGRD_MAX",
+          "T_XBOW_UPGRD_MAX",
+          "T_BMB_LNCH_UPGRD_MAX",
+          "T_FLINT_UPGRD_MAX",
+          "T_BLNDBSS_UPGRD_MAX",
+          "T_GE_REVIVE_ALLY_TEAM_1",
+          "T_PLAY_DISCOVERY_3",
+          "T_ALL_STARS_EACH_CMPGN",
+          "T_RTS_COMPLETE",
+          "T_LB_TOP_TEN_1",
+          "ACH_UNLOCK_ALL_ACHIEVEMENTS"
+        ],
+        "summary_en": "",
+        "summary_pt": "",
+        "scope": null,
+        "is_shutdown": true,
+        "shutdown_date": null
+      },
+      "shutdown": {
+        "date": null,
+        "scope": null
+      },
+      "status": "servers_shutdown"
     }
   },
   "tags": {
