@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797514727,
+  "updated_at": 1797518476,
   "games": {
     "366260": {
       "revision": 2,
@@ -7416,7 +7416,7 @@
       "status": "unobtainable_100"
     },
     "477160": {
-      "revision": 10,
+      "revision": 11,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -7579,6 +7579,22 @@
         },
         "Achievement1180": {
           "group_name": "Lumber",
+          "group_type": "update"
+        },
+        "Achievement1213": {
+          "group_name": "Hike",
+          "group_type": "update"
+        },
+        "Achievement1214": {
+          "group_name": "Hike",
+          "group_type": "update"
+        },
+        "Achievement1215": {
+          "group_name": "Hike",
+          "group_type": "update"
+        },
+        "Achievement1216": {
+          "group_name": "Hike",
           "group_type": "update"
         }
       }
