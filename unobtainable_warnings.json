@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797514422,
+  "updated_at": 1797514727,
   "games": {
     "366260": {
       "revision": 2,
@@ -8190,10 +8190,19 @@
       "status": "partial_broken"
     },
     "1570330": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
-      "achievements": {},
+      "achievements": {
+        "NEW_ACHIEVEMENT_1_21": {
+          "tags": [
+            "app_purchase"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "app_purchase"
+        }
+      },
       "achievement_groups": {
         "PH_WIN_OUTLAW": {
           "group_name": "Prop Hunt",
@@ -8227,7 +8236,8 @@
           "group_name": "Prop Hunt",
           "group_type": "update"
         }
-      }
+      },
+      "status": "app_purchase"
     }
   },
   "tags": {
