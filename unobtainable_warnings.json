@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797514153,
+  "updated_at": 1797514422,
   "games": {
     "366260": {
       "revision": 2,
@@ -8258,6 +8258,11 @@
     },
     "difficulty": {
       "label_en": "Difficulty",
+      "label_pt": "",
+      "breaks_100": false
+    },
+    "app_purchase": {
+      "label_en": "In-App Purchase",
       "label_pt": "",
       "breaks_100": false
     }
