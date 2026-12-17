@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797513498,
+  "updated_at": 1797513586,
   "games": {
     "366260": {
       "revision": 2,
@@ -8097,7 +8097,7 @@
       "status": "servers_shutdown"
     },
     "622630": {
-      "revision": 7,
+      "revision": 8,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -8137,12 +8137,10 @@
           "type": "partial_broken"
         },
         "WINTER_ABYSS": {
-          "tags": [
-            "unavailable"
-          ],
+          "tags": [],
           "note_en": "download_depot 622630 622631 6903447245733343780",
           "note_pt": "",
-          "type": "unavailable"
+          "type": ""
         }
       },
       "status": "partial_broken"
