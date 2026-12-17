@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797513586,
+  "updated_at": 1797514153,
   "games": {
     "366260": {
       "revision": 2,
@@ -8188,6 +8188,46 @@
         }
       },
       "status": "partial_broken"
+    },
+    "1570330": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {},
+      "achievement_groups": {
+        "PH_WIN_OUTLAW": {
+          "group_name": "Prop Hunt",
+          "group_type": "update"
+        },
+        "PH_WIN_SHERIFF": {
+          "group_name": "Prop Hunt",
+          "group_type": "update"
+        },
+        "PH_NO_HIT": {
+          "group_name": "Prop Hunt",
+          "group_type": "update"
+        },
+        "PH_NO_WRONG_SHOT": {
+          "group_name": "Prop Hunt",
+          "group_type": "update"
+        },
+        "PH_FIND_3": {
+          "group_name": "Prop Hunt",
+          "group_type": "update"
+        },
+        "PH_FIVE_PROPS": {
+          "group_name": "Prop Hunt",
+          "group_type": "update"
+        },
+        "PH_WINS_25": {
+          "group_name": "Prop Hunt",
+          "group_type": "update"
+        },
+        "PH_FIND_50": {
+          "group_name": "Prop Hunt",
+          "group_type": "update"
+        }
+      }
     }
   },
   "tags": {
