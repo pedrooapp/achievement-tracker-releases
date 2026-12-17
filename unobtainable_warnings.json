@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797542373,
+  "updated_at": 1797542412,
   "games": {
     "366260": {
       "revision": 2,
@@ -24583,6 +24583,23 @@
         }
       },
       "status": "unobtainable_100"
+    },
+    "250420": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_DEV": {
+          "obtainability": "possibly_obtainable",
+          "tags": [
+            "developer_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
     }
   },
   "tags": {
