@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797541800,
+  "updated_at": 1797542003,
   "games": {
     "366260": {
       "revision": 2,
@@ -10489,6 +10489,1071 @@
         }
       },
       "status": "app_purchase"
+    },
+    "447880": {
+      "revision": 3,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "NEW_ACHIEVEMENT_1_20": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_21": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_22": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_23": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_24": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_25": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_26": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_27": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_28": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_29": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_30": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_1_31": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_0": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_1": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_2": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_3": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_4": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_5": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_6": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_7": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_8": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_9": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_10": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_11": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_12": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_13": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_14": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_15": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_16": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_17": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_18": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_19": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_20": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_21": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_22": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_23": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_24": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_25": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_26": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_27": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_28": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_29": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_30": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_2_31": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_0": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_1": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_2": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_3": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_4": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_5": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_6": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_7": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_8": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_9": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_10": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_11": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_12": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_13": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_14": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_15": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_16": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_17": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_18": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_19": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_20": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_21": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_22": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_23": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_24": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_25": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_26": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_27": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_28": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_29": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_30": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_3_31": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_0": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_1": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_2": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_3": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_4": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_5": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_6": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_7": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_8": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_9": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_10": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_11": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_12": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_13": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_14": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_15": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_16": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_17": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_18": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_19": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_20": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_21": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_22": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_23": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_24": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_25": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_26": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_27": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_28": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_29": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_30": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_4_31": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_0": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_1": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_2": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_3": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_4": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_5": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_6": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_7": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_8": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_9": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_10": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_11": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_12": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_13": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_14": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_15": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_16": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_17": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_18": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_19": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_20": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_21": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_22": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_23": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_24": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_25": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_26": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_27": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_28": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_29": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_30": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_5_31": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_0": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_1": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_2": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_3": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_4": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_5": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_6": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_7": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_8": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_9": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        },
+        "NEW_ACHIEVEMENT_6_10": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
+        }
+      },
+      "status": "unobtainable_100"
     }
   },
   "tags": {
