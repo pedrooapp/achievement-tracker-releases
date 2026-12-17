@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797542412,
+  "updated_at": 1797551956,
   "games": {
     "366260": {
       "revision": 2,
@@ -8779,7 +8779,7 @@
       "status": "storyline"
     },
     "1583230": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -8902,6 +8902,14 @@
           "note_en": "",
           "note_pt": "",
           "type": "dlc_required"
+        },
+        "ACH_STANS_STUFF": {
+          "tags": [
+            "missable"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "missable"
         }
       },
       "status": "dlc_required"
