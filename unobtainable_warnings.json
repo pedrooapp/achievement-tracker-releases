@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797518476,
+  "updated_at": 1797521103,
   "games": {
     "366260": {
       "revision": 2,
@@ -7416,7 +7416,7 @@
       "status": "unobtainable_100"
     },
     "477160": {
-      "revision": 11,
+      "revision": 12,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -7595,6 +7595,22 @@
         },
         "Achievement1216": {
           "group_name": "Hike",
+          "group_type": "update"
+        },
+        "Achievement1221": {
+          "group_name": "Test Chamber",
+          "group_type": "update"
+        },
+        "Achievement1222": {
+          "group_name": "Test Chamber",
+          "group_type": "update"
+        },
+        "Achievement1223": {
+          "group_name": "Test Chamber",
+          "group_type": "update"
+        },
+        "Achievement1224": {
+          "group_name": "Test Chamber",
           "group_type": "update"
         }
       }
