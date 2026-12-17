@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797465069,
+  "updated_at": 1797465910,
   "games": {
     "366260": {
       "revision": 2,
@@ -9422,6 +9422,34 @@
           "name": "Plants vs. Zombies™: Replanted",
           "achievements": 37,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3654560/2a3015b525e5d4da6d2c1a517d0a8c1504b1eee8/header.jpg?t=1763401327"
+        }
+      }
+    },
+    "33": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 33,
+      "app_ids": [
+        311730,
+        838380,
+        4144680
+      ],
+      "name_en": "Dead or Alive",
+      "apps_info": {
+        "311730": {
+          "name": "DEAD OR ALIVE 5 Last Round: Core Fighters",
+          "achievements": 45,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311730/header.jpg?t=1782365769"
+        },
+        "838380": {
+          "name": "DEAD OR ALIVE 6",
+          "achievements": 36,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/838380/header.jpg?t=1781139571"
+        },
+        "4144680": {
+          "name": "DEAD OR ALIVE 6 Last Round",
+          "achievements": 37,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4144680/e94fe79e24de4c1488f1967f13144c6df66b5b51/header.jpg?t=1796865898"
         }
       }
     }
