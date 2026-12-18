@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797562239,
+  "updated_at": 1797562331,
   "games": {
     "366260": {
       "revision": 2,
@@ -24610,7 +24610,7 @@
       "status": "partial_broken"
     },
     "897330": {
-      "revision": 3,
+      "revision": 4,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -24866,6 +24866,58 @@
         "ACHIEVEMENT_Book3": {
           "group_name": "Book 3",
           "group_type": "base"
+        },
+        "ACHIEVEMENT_89_01": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_02": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_03": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_04": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_05": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_06": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_07": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_08": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_09": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_10": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_11": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_89_12": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_SkysteadRanch2": {
+          "group_name": "Skystead Ranch",
+          "group_type": "update"
         }
       }
     }
