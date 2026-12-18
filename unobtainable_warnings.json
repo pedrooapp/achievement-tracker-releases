@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797619401,
+  "updated_at": 1797619965,
   "games": {
     "366260": {
       "revision": 2,
@@ -56844,6 +56844,27 @@
         }
       },
       "status": "dlc_required"
+    },
+    "273110": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {},
+      "shutdown_info": {
+        "achievement_scope": "all",
+        "target_achievements": [],
+        "summary_en": "",
+        "summary_pt": "",
+        "scope": null,
+        "is_shutdown": true,
+        "shutdown_date": null
+      },
+      "shutdown": {
+        "date": null,
+        "scope": null
+      },
+      "obtainability": "unobtainable",
+      "status": "servers_shutdown"
     }
   },
   "tags": {
@@ -58192,6 +58213,40 @@
           "name": "Counter-Strike Nexon",
           "achievements": 196,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/273110/header.jpg?t=1790733852"
+        }
+      }
+    },
+    "36": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 36,
+      "app_ids": [
+        627910,
+        926180,
+        3039890,
+        3237970
+      ],
+      "name_en": "Bubsy",
+      "apps_info": {
+        "627910": {
+          "name": "Bubsy: The Woolies Strike Back",
+          "achievements": 11,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627910/header.jpg?t=1687297793"
+        },
+        "926180": {
+          "name": "Bubsy: Paws on Fire!",
+          "achievements": 20,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/926180/header.jpg?t=1757438129"
+        },
+        "3039890": {
+          "name": "Bubsy in: The Purrfect Collection",
+          "achievements": 34,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3039890/373556128fc4be441dfbb126afc19fd95d2291ce/header.jpg?t=1779306843"
+        },
+        "3237970": {
+          "name": "Bubsy 4D",
+          "achievements": 21,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3237970/d0f8c0a5ea46208b50827bfd31325f68a2983b1e/header.jpg?t=1795533945"
         }
       }
     }
