@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797562947,
+  "updated_at": 1797614032,
   "games": {
     "366260": {
       "revision": 2,
@@ -9643,7 +9643,7 @@
       "status": "unobtainable_100"
     },
     "477160": {
-      "revision": 12,
+      "revision": 15,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -9838,6 +9838,38 @@
         },
         "Achievement1224": {
           "group_name": "Test Chamber",
+          "group_type": "update"
+        },
+        "Achievement1233": {
+          "group_name": "Jail",
+          "group_type": "update"
+        },
+        "Achievement1234": {
+          "group_name": "Jail",
+          "group_type": "update"
+        },
+        "Achievement1235": {
+          "group_name": "Jail",
+          "group_type": "update"
+        },
+        "Achievement1236": {
+          "group_name": "Jail",
+          "group_type": "update"
+        },
+        "Achievement1229": {
+          "group_name": "Viking",
+          "group_type": "update"
+        },
+        "Achievement1230": {
+          "group_name": "Viking",
+          "group_type": "update"
+        },
+        "Achievement1231": {
+          "group_name": "Viking",
+          "group_type": "update"
+        },
+        "Achievement1232": {
+          "group_name": "Viking",
           "group_type": "update"
         }
       }
