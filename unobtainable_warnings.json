@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797620340,
+  "updated_at": 1797629410,
   "games": {
     "366260": {
       "revision": 2,
@@ -58260,7 +58260,7 @@
       "description_pt": "Ajudou a testar o Achievement Helper na fase alpha.",
       "description_es": "Ayudó a probar Achievement Helper en su fase alpha.",
       "order": 1,
-      "image": "badge-1-b0bf04be.png",
+      "image": "badge-1-33c953d3.png",
       "steam_ids": [
         "76561198314879602",
         "76561198365519916",
@@ -58277,7 +58277,7 @@
       "description_pt": "",
       "description_es": "",
       "order": 2,
-      "image": "badge-2-4024f56c.png",
+      "image": "badge-2-b42f5b49.png",
       "steam_ids": [
         "76561198314879602",
         "76561198365519916"
