@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797562216,
+  "updated_at": 1797562239,
   "games": {
     "366260": {
       "revision": 2,
@@ -24610,7 +24610,7 @@
       "status": "partial_broken"
     },
     "897330": {
-      "revision": 2,
+      "revision": 3,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
@@ -24781,6 +24781,90 @@
         },
         "ACHIEVEMENT_Book2": {
           "group_name": "Book 2",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_1": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_2": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_3": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_4": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_5": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_6": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_7": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_8": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_9": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_10": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_11": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_12": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_13": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_14": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_15": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_16": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_17": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_18": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_19": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_2_20": {
+          "group_name": "Book 3",
+          "group_type": "base"
+        },
+        "ACHIEVEMENT_Book3": {
+          "group_name": "Book 3",
           "group_type": "base"
         }
       }
