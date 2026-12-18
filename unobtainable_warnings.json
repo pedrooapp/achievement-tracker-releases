@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797562819,
+  "updated_at": 1797562947,
   "games": {
     "366260": {
       "revision": 2,
@@ -24610,7 +24610,7 @@
       "status": "partial_broken"
     },
     "897330": {
-      "revision": 9,
+      "revision": 10,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -25527,6 +25527,216 @@
         "ACHIEVEMENT_Community2": {
           "dlc_app_id": 943420,
           "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_01": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_02": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_03": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_04": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_05": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_06": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_07": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_08": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_09": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_10": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_11": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_12": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_13": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_14": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_15": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_16": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_17": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_18": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_19": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_83_20": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_Oceania": {
+          "dlc_app_id": 3124170,
+          "dlc_name": "Coloring Pixels - Oceania Pack",
           "tags": [
             "dlc_required"
           ],
