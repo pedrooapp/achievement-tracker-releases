@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797619965,
+  "updated_at": 1797620272,
   "games": {
     "366260": {
       "revision": 2,
@@ -24642,7 +24642,7 @@
       "status": "partial_broken"
     },
     "897330": {
-      "revision": 11,
+      "revision": 12,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -55991,40 +55991,40 @@
           "group_type": "dlc"
         },
         "ACHIEVEMENT_3_01": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_02": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_03": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_04": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_05": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_06": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_Bonus": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_Community": {
           "group_name": "Community 1 Book",
           "group_type": "update"
         },
         "ACHIEVEMENT_3_07": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_7_01": {
           "group_name": "Community 1 Book",
@@ -56107,20 +56107,20 @@
           "group_type": "update"
         },
         "ACHIEVEMENT_3_08": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_09": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_10": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_11": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_32_01": {
           "group_name": "Community 3 Book",
@@ -56207,20 +56207,20 @@
           "group_type": "update"
         },
         "ACHIEVEMENT_3_12": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_13": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_14": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_15": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_44_01": {
           "group_name": "Community 4 Book",
@@ -56307,20 +56307,20 @@
           "group_type": "update"
         },
         "ACHIEVEMENT_3_16": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_17": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_18": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_19": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_58_01": {
           "group_name": "Community 5 Book",
@@ -56407,48 +56407,48 @@
           "group_type": "update"
         },
         "ACHIEVEMENT_3_20": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_21": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_22": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_23": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_24": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_25": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_26": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_27": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_28": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_29": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_30": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_72_01": {
           "group_name": "Community 6 Book",
@@ -56535,16 +56535,16 @@
           "group_type": "update"
         },
         "ACHIEVEMENT_3_31": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_32": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_33": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_86_01": {
           "group_name": "Community 7 Book",
@@ -56631,28 +56631,28 @@
           "group_type": "update"
         },
         "ACHIEVEMENT_3_34": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_35": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_36": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_37": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_38": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_39": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_102_01": {
           "group_name": "Community 8 Book",
@@ -56739,16 +56739,16 @@
           "group_type": "update"
         },
         "ACHIEVEMENT_3_40": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_41": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_42": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_114_01": {
           "group_name": "Community 9 Book",
@@ -56835,12 +56835,12 @@
           "group_type": "update"
         },
         "ACHIEVEMENT_3_43": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         },
         "ACHIEVEMENT_3_44": {
-          "group_name": "Bonus",
-          "group_type": "base"
+          "group_name": "Bonus Pack",
+          "group_type": "update"
         }
       },
       "status": "dlc_required"
