@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797562738,
+  "updated_at": 1797562777,
   "games": {
     "366260": {
       "revision": 2,
@@ -24610,7 +24610,7 @@
       "status": "partial_broken"
     },
     "897330": {
-      "revision": 7,
+      "revision": 8,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -25628,6 +25628,90 @@
         },
         "ACHIEVEMENT_SkysteadRanch2": {
           "group_name": "Skystead Ranch",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_01": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_02": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_03": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_04": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_05": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_06": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_07": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_08": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_09": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_10": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_11": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_12": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_13": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_14": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_15": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_16": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_17": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_18": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_19": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_21_20": {
+          "group_name": "Community 2 Book",
+          "group_type": "update"
+        },
+        "ACHIEVEMENT_Community2": {
+          "group_name": "Community 2 Book",
           "group_type": "update"
         }
       },
