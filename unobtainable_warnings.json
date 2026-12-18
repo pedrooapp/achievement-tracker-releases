@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797562331,
+  "updated_at": 1797562564,
   "games": {
     "366260": {
       "revision": 2,
@@ -24610,10 +24610,261 @@
       "status": "partial_broken"
     },
     "897330": {
-      "revision": 4,
+      "revision": 5,
       "summary_en": "",
       "summary_pt": "",
-      "achievements": {},
+      "achievements": {
+        "ACHIEVEMENT_22_23": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_12": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_21": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_08": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_22": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_02": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_01": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_20": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_03": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_15": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_13": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_19": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_10": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_18": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_05": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_16": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_17": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_07": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_04": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_11": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_14": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_09": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_06": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_22_24": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_Advent": {
+          "dlc_app_id": 1157732,
+          "dlc_name": "Coloring Pixels - Advent Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        }
+      },
       "achievement_groups": {
         "ACHIEVEMENT_0_1": {
           "group_name": "Book 1",
@@ -24919,7 +25170,8 @@
           "group_name": "Skystead Ranch",
           "group_type": "update"
         }
-      }
+      },
+      "status": "dlc_required"
     }
   },
   "tags": {
