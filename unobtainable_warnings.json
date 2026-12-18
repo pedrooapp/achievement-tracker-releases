@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797562777,
+  "updated_at": 1797562819,
   "games": {
     "366260": {
       "revision": 2,
@@ -24610,7 +24610,7 @@
       "status": "partial_broken"
     },
     "897330": {
-      "revision": 8,
+      "revision": 9,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -25317,6 +25317,216 @@
         "ACHIEVEMENT_RPG": {
           "dlc_app_id": 928100,
           "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_01": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_02": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_03": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_04": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_05": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_06": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_07": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_08": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_09": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_10": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_11": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_12": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_13": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_14": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_15": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_16": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_17": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_18": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_19": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_21_20": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_Community2": {
+          "dlc_app_id": 943420,
+          "dlc_name": "Coloring Pixels - Farm Pack",
           "tags": [
             "dlc_required"
           ],
