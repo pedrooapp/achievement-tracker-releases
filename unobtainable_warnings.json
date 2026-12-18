@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797562602,
+  "updated_at": 1797562738,
   "games": {
     "366260": {
       "revision": 2,
@@ -24610,7 +24610,7 @@
       "status": "partial_broken"
     },
     "897330": {
-      "revision": 6,
+      "revision": 7,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -25107,6 +25107,216 @@
         "ACHIEVEMENT_Advent2": {
           "dlc_app_id": 1352585,
           "dlc_name": "Coloring Pixels - Advent 2 Pack",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_01": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_02": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_03": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_04": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_05": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_06": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_07": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_08": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_09": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_10": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_11": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_12": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_13": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_14": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_15": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_16": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_17": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_18": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_19": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_4_20": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
+          "tags": [
+            "dlc_required"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "dlc_required"
+        },
+        "ACHIEVEMENT_RPG": {
+          "dlc_app_id": 928100,
+          "dlc_name": "Coloring Pixels - RPG Book",
           "tags": [
             "dlc_required"
           ],
