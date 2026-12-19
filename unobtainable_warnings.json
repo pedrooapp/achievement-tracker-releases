@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797690421,
+  "updated_at": 1797690489,
   "games": {
     "366260": {
       "revision": 2,
@@ -56882,6 +56882,26 @@
       },
       "shutdown": {
         "date": "2027-01-31",
+        "scope": null
+      },
+      "status": "servers_shutdown"
+    },
+    "3333850": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {},
+      "shutdown_info": {
+        "achievement_scope": "none",
+        "target_achievements": [],
+        "summary_en": "",
+        "summary_pt": "",
+        "scope": null,
+        "is_shutdown": true,
+        "shutdown_date": "2026-12-31"
+      },
+      "shutdown": {
+        "date": "2026-12-31",
         "scope": null
       },
       "status": "servers_shutdown"
