@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797690489,
+  "updated_at": 1797699507,
   "games": {
     "366260": {
       "revision": 2,
@@ -56887,13 +56887,32 @@
       "status": "servers_shutdown"
     },
     "3333850": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {},
       "shutdown_info": {
-        "achievement_scope": "none",
-        "target_achievements": [],
+        "achievement_scope": "specific",
+        "target_achievements": [
+          "ACH_MAJOR_ELIM_FACE_DEATH",
+          "ACH_MAJOR_ELIM_FALL_RAIN",
+          "ACH_MAJOR_ELIM_WRITING_OUT",
+          "ACH_ONBOARDING_FIRST_STEPS",
+          "ACH_ASCENSIONS_ECHO",
+          "ACH_ASCENSIONS_BEACONS_CALL",
+          "ACH_ASCENSIONS_UNFINISHED",
+          "ACH_WINS_WELCOME_TOWER",
+          "ACH_WINS_WATCH_BLOOM",
+          "ACH_ASCENSIONS_LIKE_HERE",
+          "ACH_ETERNAL_UNENDING",
+          "ACH_REVENGE_STILL_HERE",
+          "ACH_FIRST_BLOOD_NATURE",
+          "ACH_CHALLENGE_KING_GUIDE",
+          "ACH_RESURRECTIONS_SOUL_FIRE",
+          "ACH_DAMAGE_I_AM_WRATH",
+          "ACH_EMPOWERED_SUPERCHARGED",
+          "ACH_HEALING_WILL_NOT_BREAK"
+        ],
         "summary_en": "",
         "summary_pt": "",
         "scope": null,
