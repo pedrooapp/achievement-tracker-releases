@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797733916,
+  "updated_at": 1797734154,
   "games": {
     "366260": {
       "revision": 2,
@@ -56926,7 +56926,7 @@
       "status": "servers_shutdown"
     },
     "1158940": {
-      "revision": 2,
+      "revision": 4,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -57027,9 +57027,23 @@
           "note_en": "download_depot 1158940 1158941 2586086025222774793",
           "note_pt": "",
           "type": "partial_broken"
+        },
+        "ACH_CUSTOMIZE_CHARACTER": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_PREMADE_CREW": {
+          "obtainability": "unobtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "unobtainable_100"
         }
       },
-      "status": "partial_broken"
+      "status": "unobtainable_100"
     }
   },
   "tags": {
