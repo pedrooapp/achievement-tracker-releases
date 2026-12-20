@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797732500,
+  "updated_at": 1797733879,
   "games": {
     "366260": {
       "revision": 2,
@@ -56924,6 +56924,105 @@
         "scope": null
       },
       "status": "servers_shutdown"
+    },
+    "1158940": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_FIRST_STARTUP": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_TREASURECHEST": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_REFERENCE_CASTAWAY": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_DISCOVER_TRIDENTCLUSTER": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_DISCOVER_TROPICALCLUSTER": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_DISCOVER_TEMPLECLUSTER": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_CUSTOMIZE_SHIP": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_KILL_REVENGE": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_SINK_REVENGE": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_SWAP_TEAM": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_MATCH_MVP": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_KILL_CANNON": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_HIDDENITEM_DUCK": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
     }
   },
   "tags": {
