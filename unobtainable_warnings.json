@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797734952,
+  "updated_at": 1797763303,
   "games": {
     "366260": {
       "revision": 2,
@@ -57044,6 +57044,22 @@
         }
       },
       "status": "unobtainable_100"
+    },
+    "17710": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "WINTER_SALE_2011": {
+          "tags": [
+            "date_sensitive"
+          ],
+          "note_en": "",
+          "note_pt": "",
+          "type": "date_sensitive"
+        }
+      },
+      "status": "date_sensitive"
     }
   },
   "tags": {
