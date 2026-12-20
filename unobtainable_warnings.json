@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797733879,
+  "updated_at": 1797733916,
   "games": {
     "366260": {
       "revision": 2,
@@ -56926,7 +56926,7 @@
       "status": "servers_shutdown"
     },
     "1158940": {
-      "revision": 1,
+      "revision": 2,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -57018,6 +57018,13 @@
           "obtainability": "broken_but_obtainable",
           "tags": [],
           "note_en": "download_depot 1158940 1158941 88109428883594882",
+          "note_pt": "",
+          "type": "partial_broken"
+        },
+        "ACH_FIRST_VICTORY": {
+          "obtainability": "broken_but_obtainable",
+          "tags": [],
+          "note_en": "download_depot 1158940 1158941 2586086025222774793",
           "note_pt": "",
           "type": "partial_broken"
         }
