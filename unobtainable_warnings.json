@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797763303,
+  "updated_at": 1797778392,
   "games": {
     "366260": {
       "revision": 2,
@@ -97,7 +97,7 @@
       "status": "dlc_required"
     },
     "4000": {
-      "revision": 3,
+      "revision": 4,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -107,10 +107,11 @@
           ],
           "note_en": "",
           "note_pt": "",
-          "type": "developer_required"
+          "type": "partial_broken",
+          "obtainability": "possibly_obtainable"
         }
       },
-      "status": "developer_required"
+      "status": "partial_broken"
     },
     "3454830": {
       "revision": 1,
