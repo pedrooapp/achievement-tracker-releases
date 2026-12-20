@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797778392,
+  "updated_at": 1797809505,
   "games": {
     "366260": {
       "revision": 2,
@@ -58466,6 +58466,46 @@
           "name": "Peppa Pig: World Adventures",
           "achievements": 12,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998980/header.jpg?t=1727088285"
+        }
+      }
+    },
+    "38": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 38,
+      "app_ids": [
+        8850,
+        8870,
+        409710,
+        409720,
+        4029400
+      ],
+      "name_en": "Bioshock",
+      "apps_info": {
+        "8850": {
+          "name": "BioShock® 2",
+          "achievements": 68,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/header.jpg?t=1796926904"
+        },
+        "8870": {
+          "name": "BioShock Infinite: Legacy Edition",
+          "achievements": 83,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/86c754c2289fec5c955df422bf67df7cbb40a398/header_alt_assets_0.jpg?t=1797276202"
+        },
+        "409710": {
+          "name": "BioShock: Legacy Edition",
+          "achievements": 68,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/409710/0a2d25ee8578429d03ac00aa1b87a3546b1614e6/header_alt_assets_0.jpg?t=1797542717"
+        },
+        "409720": {
+          "name": "BioShock 2: Legacy Edition",
+          "achievements": 56,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/409720/bd07215c2bce56fe034490d795ef0ea6548b0795/header_alt_assets_0.jpg?t=1797288357"
+        },
+        "4029400": {
+          "name": "BioShock",
+          "achievements": 0,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1797288061"
         }
       }
     }
