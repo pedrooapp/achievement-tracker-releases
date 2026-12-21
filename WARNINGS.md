@@ -182,7 +182,9 @@ the Steam depot to it. Players see `Depot #id` on the achievement, with "Copy nu
   or `!depot 1158940 1158941 apiname=ACH_1;ACH_2 manifest=88109428883594882` (also from the app's Flag mode)
 - `/depot appid:367520 depot_id:367521 remove:true` or `!depot 367520 367521 remove`
 
-`api_name` replaces that depot's achievement list; `label`, `branch` and `manifest` stay when not given
+A game can have several depots, and an achievement can be in more than one. `!depot` **adds** the achievements to
+the depot (the ones already linked stay). `!depot <appid> <depot> unlink <targets>` (or `/depot … action:unlink`) takes
+only those off; `replace` swaps the whole list; `remove` takes the depot off the game. `label`, `branch` and `manifest` stay when not given
 (`manifest=none` removes it). The app's console command is `download_depot <appid> <depot> <manifest>`. In the feed:
 `games.<appid>.depots.<depot_id> = {"label": "…", "branch": "…", "manifest": "88109428883594882", "achievements": ["ACH_1"]}`
 (`manifest` is text: it doesn't fit a JavaScript number).

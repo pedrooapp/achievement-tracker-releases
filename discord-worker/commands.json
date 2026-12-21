@@ -206,7 +206,7 @@
   },
   {
     "name": "depot",
-    "description": "Link a Steam depot to achievements (or remove the link)",
+    "description": "Add achievements to a Steam depot (or unlink / remove)",
     "options": [
       {
         "type": 4,
@@ -232,9 +232,29 @@
       {
         "type": 3,
         "name": "api_name",
-        "description": "API names separated by ; (spaces OK). Replaces this depot's list",
+        "description": "API names separated by ; (spaces OK). Added to the depot",
         "required": false,
         "max_length": 1000
+      },
+      {
+        "type": 3,
+        "name": "action",
+        "description": "add (default), unlink these achievements, or replace the whole list",
+        "required": false,
+        "choices": [
+          {
+            "name": "add",
+            "value": "add"
+          },
+          {
+            "name": "unlink",
+            "value": "unlink"
+          },
+          {
+            "name": "replace",
+            "value": "replace"
+          }
+        ]
       },
       {
         "type": 3,

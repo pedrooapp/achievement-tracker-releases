@@ -343,3 +343,10 @@ test("/depot aceita a linha download_depot colada (com manifest)", () => {
   assert.throws(() => toTextCommand("depot", null, { appid: 620, depot_id: line, api_name: "A" }, {}));
   assert.throws(() => toTextCommand("depot", null, { appid: 1158940, depot_id: "1158941", manifest: "99999999999999999999", api_name: "A" }, {}));
 });
+
+test("/depot action: unlink e replace; padrão acrescenta", () => {
+  assert.equal(toTextCommand("depot", null, { appid: 620, depot_id: "5", api_name: "A;B" }, {}), "!depot 620 5 apiname=A;B");
+  assert.equal(toTextCommand("depot", null, { appid: 620, depot_id: "5", api_name: "A", action: "unlink" }, {}), "!depot 620 5 unlink apiname=A");
+  assert.equal(toTextCommand("depot", null, { appid: 620, depot_id: "5", api_name: "A", action: "replace" }, {}), "!depot 620 5 replace apiname=A");
+  assert.equal(toTextCommand("depot", null, { appid: 620, depot_id: "5", api_name: "A", action: "bogus" }, {}), "!depot 620 5 apiname=A");
+});

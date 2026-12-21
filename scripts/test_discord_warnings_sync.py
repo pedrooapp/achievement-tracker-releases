@@ -81,16 +81,35 @@ class Depots(unittest.TestCase):
         run(feed, '!depot 367520 12345 apiname=Pedro Approbato;ACH_2 label="Legacy   build" branch=legacy')
         d = feed["games"]["367520"]["depots"]["12345"]
         self.assertEqual(d, {"label": "Legacy build", "branch": "legacy", "achievements": ["Pedro Approbato", "ACH_2"]})
-        # Nova lista substitui a anterior; label/branch ficam se não vierem.
+        # Marcar outra conquista depois ACRESCENTA (as antigas continuam); label/branch ficam.
         run(feed, "!depot 367520 012345 ACH_3")
         d = feed["games"]["367520"]["depots"]["12345"]
-        self.assertEqual((d["achievements"], d["label"], d["branch"]), (["ACH_3"], "Legacy build", "legacy"))
+        self.assertEqual((d["achievements"], d["label"], d["branch"]), (["Pedro Approbato", "ACH_2", "ACH_3"], "Legacy build", "legacy"))
+        run(feed, "!depot 367520 12345 apiname=ACH_2")  # repetida: não duplica
+        self.assertEqual(feed["games"]["367520"]["depots"]["12345"]["achievements"], ["Pedro Approbato", "ACH_2", "ACH_3"])
         run(feed, "!depot 367520 999 ACH_1")
         self.assertEqual(list(feed["games"]["367520"]["depots"]), ["999", "12345"])
         run(feed, "!depot 367520 999 remove")
         run(feed, "!depot 367520 12345 remove")
         # Jogo só com depots: some quando a última sai (e não some enquanto houver depot).
         self.assertNotIn("367520", feed["games"])
+
+    def test_several_depots_and_unlink_replace(self):
+        feed = {"games": {}}
+        run(feed, "!depot 620 5 ACH_1;ACH_2")
+        run(feed, "!depot 620 7 ACH_2;ACH_3")  # outra depot do mesmo jogo; ACH_2 fica nas duas
+        deps = feed["games"]["620"]["depots"]
+        self.assertEqual((deps["5"]["achievements"], deps["7"]["achievements"]), (["ACH_1", "ACH_2"], ["ACH_2", "ACH_3"]))
+        run(feed, "!depot 620 5 unlink apiname=ACH_1")
+        self.assertEqual(feed["games"]["620"]["depots"]["5"]["achievements"], ["ACH_2"])
+        self.assertEqual(feed["games"]["620"]["depots"]["7"]["achievements"], ["ACH_2", "ACH_3"])
+        run(feed, "!depot 620 7 replace ACH_9")
+        self.assertEqual(feed["games"]["620"]["depots"]["7"]["achievements"], ["ACH_9"])
+        run(feed, "!depot 620 5 unlink ACH_2")  # última conquista sai: a depot sai
+        self.assertEqual(list(feed["games"]["620"]["depots"]), ["7"])
+        for bad in ("!depot 620 7 unlink", "!depot 620 8 unlink ACH_1", "!depot 620 7 remove ACH_1", "!depot 620 7 unlink replace ACH_1"):
+            with self.assertRaises(sync.CommandError, msg=bad):
+                run(feed, bad)
 
     def test_game_with_only_depots_is_kept(self):
         feed = {"games": {}}

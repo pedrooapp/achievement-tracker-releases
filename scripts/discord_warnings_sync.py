@@ -161,7 +161,7 @@ Targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all`.
 `!ach <appid> <targets> group="Ice Level" [group_type=base|dlc|update] [group_order=N]`: puts the achievements in a named block of the list in the app (like SteamHunters' Base Game / DLC / Title Update sections; `group=none` sends them back to the base game; it never counts as a warning)
 `!shutdown <appid> <YYYY-MM-DD|now|remove> [scope=text] [achievements=none|all|ACH_1;ACH_2]` + lines `en:` / `pt:` (shutdown summary)
 `!removeshutdown <appid>`
-`!depot download_depot <appid> <depot> <manifest> <targets> [label="…"] [branch="…"]`: links a depot to achievements (the list replaces the old one) · `!depot <appid> <depot> remove`
+`!depot download_depot <appid> <depot> <manifest> <targets> [label="…"]`: adds achievements to a depot (a game can have several) · `!depot <appid> <depot> unlink <targets>` · `!depot <appid> <depot> remove`
 `!remove <appid>` · `!remove <appid> <targets>` · `!show <appid>` · `!help`
 `!tag add <key>` + lines `en: Name` / `pt: Nome` · `!tag remove <key>` · `!tags`
 `!allowflagger <SteamID64>` · `!removeflagger <SteamID64>` · `!listflaggers`: Steam accounts that see the achievement flagging mode in the app (it only builds commands; publishing still needs this channel)
@@ -1071,26 +1071,62 @@ def _one_line(text: str, limit: int) -> str:
     return " ".join((text or "").split())[:limit].strip()
 
 
+MAX_ACHIEVEMENTS_PER_DEPOT = 500
+DEPOT_ACTIONS = ("add", "unlink", "remove", "replace")
+
+
 def _apply_depot(games: dict, cmd: Command) -> None:
-    """`!depot <appid> <depot_id> <alvos> [manifest=…] [label=…] [branch=…]` ou `!depot <appid> <depot_id> remove`.
-    Também aceita a linha do console colada: `!depot download_depot <appid> <depot> <manifest> <alvos>`."""
-    usage = 'Usage: `!depot download_depot <appid> <depot> <manifest> <ACH|ACH_1;ACH_2> [label="…"] [branch="…"]` or `!depot <appid> <depot_id> remove`'
-    if len(cmd.args) != 3:
+    """Depots de um jogo (um jogo pode ter várias; uma conquista pode estar em várias).
+
+    `!depot <appid> <depot> <alvos> [manifest=…] [label=…] [branch=…]`  ACRESCENTA as conquistas à depot
+    `!depot <appid> <depot> unlink <alvos>`                              tira só essas conquistas da depot
+    `!depot <appid> <depot> replace <alvos>`                             troca a lista inteira
+    `!depot <appid> <depot> remove`                                      tira a depot do jogo
+    Também aceita a linha do console colada: `!depot download_depot <appid> <depot> <manifest> …`."""
+    usage = (
+        'Usage: `!depot download_depot <appid> <depot> <manifest> <ACH|ACH_1;ACH_2> [label="…"]` (adds) · '
+        "`!depot <appid> <depot> unlink <ACH…>` · `!depot <appid> <depot> remove`"
+    )
+    if len(cmd.args) < 2:
         raise CommandError(usage)
+    rest = cmd.args[2:]
+    actions = [a.lower() for a in rest if a.lower() in DEPOT_ACTIONS]
+    rest = [a for a in rest if a.lower() not in DEPOT_ACTIONS]
+    if len(actions) > 1 or len(rest) > 1:
+        raise CommandError(usage)
+    action = actions[0] if actions else "add"
     app_id, depot_id = _app_id(cmd.args[0]), _depot_id(cmd.args[1])
-    if cmd.args[2].strip().lower() == "remove":
-        depots = (games.get(app_id) or {}).get("depots") or {}
-        if depot_id not in depots:
-            raise CommandError(f"Depot `{depot_id}` is not linked in `{app_id}`.")
+    depots_now = (games.get(app_id) or {}).get("depots") or {}
+
+    if action in ("remove", "unlink") and depot_id not in depots_now:
+        raise CommandError(f"Depot `{depot_id}` is not linked in `{app_id}`.")
+    if action == "remove":
+        if rest:
+            raise CommandError("`remove` takes the whole depot off the game. To take only some achievements off, use `unlink`.")
         game = games[app_id]
-        del depots[depot_id]
-        if not depots:
+        del depots_now[depot_id]
+        if not depots_now:
             game.pop("depots", None)
         _touch(game)
         return
-    targets = _targets(cmd.args[2])
+    if not rest:
+        raise CommandError(usage)
+    targets = _targets(rest[0])
     if targets == "all":
-        raise CommandError("List the achievements this depot is for (several with `;`).")
+        raise CommandError("List the achievements (several with `;`).")
+
+    if action == "unlink":
+        game = games[app_id]
+        entry = depots_now[depot_id]
+        drop = set(targets)
+        entry["achievements"] = [a for a in entry.get("achievements", []) if a not in drop]
+        if not entry["achievements"]:
+            del depots_now[depot_id]
+            if not depots_now:
+                game.pop("depots", None)
+        _touch(game)
+        return
+
     game = _game(games, app_id)
     depots = game.setdefault("depots", {})
     if depot_id not in depots and len(depots) >= MAX_DEPOTS_PER_GAME:
@@ -1100,10 +1136,17 @@ def _apply_depot(games: dict, cmd: Command) -> None:
         manifest = _manifest_id(cmd.options["manifest"]) if cmd.options["manifest"].strip() not in ("", "none") else ""
     else:
         manifest = current.get("manifest", "")
+    # Padrão: acrescenta (as conquistas que já estavam na depot continuam). `replace` troca a lista.
+    achievements = [] if action == "replace" else list(current.get("achievements", []))
+    for a in targets:
+        if a not in achievements:
+            achievements.append(a)
+    if len(achievements) > MAX_ACHIEVEMENTS_PER_DEPOT:
+        raise CommandError(f"A depot can have at most {MAX_ACHIEVEMENTS_PER_DEPOT} achievements.")
     entry = {
         "label": _one_line(cmd.options["label"], DEPOT_LABEL_MAX) if "label" in cmd.options else current.get("label", ""),
         "branch": _one_line(cmd.options["branch"], DEPOT_BRANCH_MAX) if "branch" in cmd.options else current.get("branch", ""),
-        "achievements": targets,
+        "achievements": achievements,
     }
     if manifest:
         entry["manifest"] = manifest

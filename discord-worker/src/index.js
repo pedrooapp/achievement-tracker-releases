@@ -423,7 +423,9 @@ export function toTextCommand(name, sub, values, feed, resolved) {
       const ref = depotRefOf(values.appid, values.depot_id, values.manifest);
       const head = `!depot ${ref.app} ${ref.depot}`;
       if (values.remove === true) return `${head} remove`;
-      const out = [head, `apiname=${targetsOf(values.api_name, "api_name")}`];
+      // Padrão: acrescenta à depot. `action:unlink` tira só essas; `action:replace` troca a lista.
+      const action = ["unlink", "replace"].includes(clean(values.action)) ? ` ${clean(values.action)}` : "";
+      const out = [head + action, `apiname=${targetsOf(values.api_name, "api_name")}`];
       if (ref.manifest) out.push(`manifest=${ref.manifest}`);
       if (clean(values.label)) out.push(quoteOpt("label", clean(values.label).replace(/\|/g, "/").slice(0, 60)));
       if (clean(values.branch)) out.push(quoteOpt("branch", clean(values.branch).replace(/\|/g, "/").slice(0, 40)));
@@ -457,7 +459,7 @@ const HELP = [
   "`/ach` mark achievements: `obtainability` (unobtainable · possibly_obtainable · broken_but_obtainable · none), `add_tags` / `remove_tags`, `date` + `frequency` (date_sensitive: the day it unlocks; once · yearly), `dlc_app_id` (dlc_required), note",
   "`/shutdown` servers shutting down on a date (`YYYY-MM-DD`) or already off (`now`); `achievements`: none · all · `ACH_1;ACH_2` · `/removeshutdown` takes it off",
   "`/remove` a game or achievements · `/show` what's published · `/tag add|remove|list` names for your tags",
-  "`/depot` link a depot (`depot_id` takes the pasted `download_depot …` line; `api_name` replaces its list) · `remove:true` unlinks",
+  "`/depot` add achievements to a depot (paste the `download_depot …` line in `depot_id`) · `action:unlink` · `remove:true`",
   "`/apply command:` paste a text command (`!ach …`, `!shutdown …`, e.g. from the app's Flag mode).",
   "`/allowflagger` · `/removeflagger` · `/listflaggers`: Steam accounts (SteamID64) that see the app's flagging mode (it only builds commands).",
   "`/set create|edit|addgames|removegames|refresh|delete|list|show`: Official Sets, numbered in creation order. Fields: `tag` (franchise · developer · others), `apps` (AppIDs), names/descriptions en/pt/es, `cover` (AppID; `none` = random), `color`, `order`. `edit` changes only what you pass; `refresh` re-reads Steam.",
