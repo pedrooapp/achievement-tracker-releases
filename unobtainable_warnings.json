@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797887190,
+  "updated_at": 1797887468,
   "games": {
     "366260": {
       "revision": 2,
@@ -57095,6 +57095,21 @@
         }
       },
       "status": "date_sensitive"
+    },
+    "438740": {
+      "revision": 1,
+      "summary_en": "",
+      "summary_pt": "",
+      "achievements": {
+        "ACH_KILLER_FRANCHISE": {
+          "obtainability": "possibly_obtainable",
+          "tags": [],
+          "note_en": "",
+          "note_pt": "",
+          "type": "partial_broken"
+        }
+      },
+      "status": "partial_broken"
     }
   },
   "tags": {
