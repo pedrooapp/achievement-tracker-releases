@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797871053,
+  "updated_at": 1797871168,
   "games": {
     "366260": {
       "revision": 2,
@@ -10389,7 +10389,7 @@
       "status": "servers_shutdown"
     },
     "622630": {
-      "revision": 9,
+      "revision": 10,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -10436,7 +10436,17 @@
           "obtainability": "broken_but_obtainable"
         }
       },
-      "status": "partial_broken"
+      "status": "partial_broken",
+      "depots": {
+        "622631": {
+          "label": "",
+          "branch": "",
+          "achievements": [
+            "WINTER_ABYSS"
+          ],
+          "manifest": "6903447245733343780"
+        }
+      }
     },
     "334230": {
       "revision": 2,
