@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797809505,
+  "updated_at": 1797867579,
   "games": {
     "366260": {
       "revision": 2,
@@ -56927,7 +56927,7 @@
       "status": "servers_shutdown"
     },
     "1158940": {
-      "revision": 4,
+      "revision": 5,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
