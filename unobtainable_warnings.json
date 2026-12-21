@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797873151,
+  "updated_at": 1797876049,
   "games": {
     "366260": {
       "revision": 2,
@@ -56938,7 +56938,7 @@
       "status": "servers_shutdown"
     },
     "1158940": {
-      "revision": 9,
+      "revision": 10,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -57061,9 +57061,22 @@
           "label": "",
           "branch": "",
           "achievements": [
-            "ACH_FIRST_VICTORY"
+            "ACH_FIRST_VICTORY",
+            "ACH_FIRST_STARTUP",
+            "ACH_TREASURECHEST",
+            "ACH_REFERENCE_CASTAWAY",
+            "ACH_DISCOVER_TRIDENTCLUSTER",
+            "ACH_DISCOVER_TROPICALCLUSTER",
+            "ACH_DISCOVER_TEMPLECLUSTER",
+            "ACH_CUSTOMIZE_SHIP",
+            "ACH_KILL_REVENGE",
+            "ACH_SINK_REVENGE",
+            "ACH_SWAP_TEAM",
+            "ACH_MATCH_MVP",
+            "ACH_KILL_CANNON",
+            "ACH_HIDDENITEM_DUCK"
           ],
-          "manifest": "2586086025222774793"
+          "manifest": "88109428883594882"
         }
       }
     },
