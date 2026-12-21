@@ -173,15 +173,19 @@ gets a new file name, so the old picture never lingers in caches; the old file i
 
 When an achievement needs a specific build (for example an older version where it still unlocks), admins link
 the Steam depot to it. Players see `Depot #id` on the achievement, with "Copy number", "Copy console command"
-(`download_depot <appid> <depot>`, which they paste into Steam themselves), "Open in Steam" / "Install game" and
+(`download_depot <appid> <depot> <manifest>`, which they paste into Steam themselves), "Open in Steam" / "Install game" and
 "Open Steam console". The app never downloads or installs anything; Steam decides ownership and eligibility.
 
-- `/depot appid:367520 depot_id:367521 api_name:ACH_1;ACH_2 label:Legacy build branch:legacy`
-- `!depot 367520 367521 apiname=ACH_1;ACH_2 label="Legacy build" branch=legacy` (also from the app's Flag mode)
+- `/depot appid:1158940 depot_id:download_depot 1158940 1158941 88109428883594882 api_name:ACH_1;ACH_2 label:Legacy build`
+  (paste the whole `download_depot` line from SteamDB into `depot_id`, or give `depot_id` and `manifest` apart)
+- `!depot download_depot 1158940 1158941 88109428883594882 apiname=ACH_1;ACH_2 label="Legacy build" branch=legacy`
+  or `!depot 1158940 1158941 apiname=ACH_1;ACH_2 manifest=88109428883594882` (also from the app's Flag mode)
 - `/depot appid:367520 depot_id:367521 remove:true` or `!depot 367520 367521 remove`
 
-`api_name` replaces that depot's achievement list; `label` and `branch` stay when not given. In the feed:
-`games.<appid>.depots.<depot_id> = {"label": "…", "branch": "…", "achievements": ["ACH_1", "ACH_2"]}`.
+`api_name` replaces that depot's achievement list; `label`, `branch` and `manifest` stay when not given
+(`manifest=none` removes it). The app's console command is `download_depot <appid> <depot> <manifest>`. In the feed:
+`games.<appid>.depots.<depot_id> = {"label": "…", "branch": "…", "manifest": "88109428883594882", "achievements": ["ACH_1"]}`
+(`manifest` is text: it doesn't fit a JavaScript number).
 
 ## In-app flagging mode (allowed flaggers)
 

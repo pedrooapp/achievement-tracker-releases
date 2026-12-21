@@ -202,6 +202,27 @@ export function depotIdOf(v) {
   return String(Number(id));
 }
 
+/** Manifest (`download_depot <app> <depot> <manifest>`): 1–20 dígitos, cabe em u64. Fica como texto. */
+export function manifestIdOf(v) {
+  const id = clean(v);
+  if (!/^\d{1,20}$/.test(id) || BigInt(id) <= 0n || BigInt(id) > 18446744073709551615n) throw new UserError("`manifest` must be the manifest number (digits only).");
+  return BigInt(id).toString();
+}
+
+/**
+ * `depot_id` do /depot: o número, ou a linha do console colada inteira
+ * (`download_depot <appid> <depot> [manifest]`) → { app, depot, manifest }.
+ */
+export function depotRefOf(appid, depotField, manifestField) {
+  const app = appIdOf(appid);
+  const raw = clean(depotField);
+  const m = raw.match(/^download_depot\s+(\d+)\s+(\d+)(?:\s+(\d+))?$/i);
+  if (m && String(Number(m[1])) !== String(app)) throw new UserError(`The pasted line is for AppID ${m[1]}, not ${app}.`);
+  const depot = depotIdOf(m ? m[2] : raw);
+  const manifestRaw = clean(manifestField) || (m && m[3]) || "";
+  return { app, depot, manifest: manifestRaw ? manifestIdOf(manifestRaw) : "" };
+}
+
 /** Texto colado no /apply (ex.: o comando do Flag mode do app) → o mesmo comando, validado. */
 export function applyTextOf(v) {
   // Uma linha só (opção de texto do Discord); notas vão em `| en="…" | pt="…"`.
@@ -399,9 +420,11 @@ export function toTextCommand(name, sub, values, feed, resolved) {
       return clean(values.api_name) ? `!remove ${app} apiname=${targetsOf(values.api_name, "api_name")}` : `!remove ${app}`;
     }
     case "depot": {
-      const head = `!depot ${appIdOf(values.appid)} ${depotIdOf(values.depot_id)}`;
+      const ref = depotRefOf(values.appid, values.depot_id, values.manifest);
+      const head = `!depot ${ref.app} ${ref.depot}`;
       if (values.remove === true) return `${head} remove`;
       const out = [head, `apiname=${targetsOf(values.api_name, "api_name")}`];
+      if (ref.manifest) out.push(`manifest=${ref.manifest}`);
       if (clean(values.label)) out.push(quoteOpt("label", clean(values.label).replace(/\|/g, "/").slice(0, 60)));
       if (clean(values.branch)) out.push(quoteOpt("branch", clean(values.branch).replace(/\|/g, "/").slice(0, 40)));
       return out.join(" ");
@@ -434,7 +457,7 @@ const HELP = [
   "`/ach` mark achievements: `obtainability` (unobtainable · possibly_obtainable · broken_but_obtainable · none), `add_tags` / `remove_tags`, `date` + `frequency` (date_sensitive: the day it unlocks; once · yearly), `dlc_app_id` (dlc_required), note",
   "`/shutdown` servers shutting down on a date (`YYYY-MM-DD`) or already off (`now`); `achievements`: none · all · `ACH_1;ACH_2` · `/removeshutdown` takes it off",
   "`/remove` a game or achievements · `/show` what's published · `/tag add|remove|list` names for your tags",
-  "`/depot` link a depot to achievements (`api_name` replaces its list; `label`, `branch`) · `remove:true` unlinks",
+  "`/depot` link a depot (`depot_id` takes the pasted `download_depot …` line; `api_name` replaces its list) · `remove:true` unlinks",
   "`/apply command:` paste a text command (`!ach …`, `!shutdown …`, e.g. from the app's Flag mode).",
   "`/allowflagger` · `/removeflagger` · `/listflaggers`: Steam accounts (SteamID64) that see the app's flagging mode (it only builds commands).",
   "`/set create|edit|addgames|removegames|refresh|delete|list|show`: Official Sets, numbered in creation order. Fields: `tag` (franchise · developer · others), `apps` (AppIDs), names/descriptions en/pt/es, `cover` (AppID; `none` = random), `color`, `order`. `edit` changes only what you pass; `refresh` re-reads Steam.",

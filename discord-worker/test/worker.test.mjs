@@ -328,3 +328,18 @@ test("/depot vira !depot (vincular e remover) e valida o número", () => {
   // Texto do Flag mode colado no /apply.
   assert.equal(toTextCommand("apply", null, { command: "!depot 620 5 apiname=A label=x" }, {}), "!depot 620 5 apiname=A label=x");
 });
+
+test("/depot aceita a linha download_depot colada (com manifest)", () => {
+  const line = "download_depot 1158940 1158941 88109428883594882";
+  assert.equal(
+    toTextCommand("depot", null, { appid: 1158940, depot_id: line, api_name: "ACH_1" }, {}),
+    "!depot 1158940 1158941 apiname=ACH_1 manifest=88109428883594882",
+  );
+  assert.equal(
+    toTextCommand("depot", null, { appid: 1158940, depot_id: "1158941", manifest: "88109428883594882", api_name: "ACH_1" }, {}),
+    "!depot 1158940 1158941 apiname=ACH_1 manifest=88109428883594882",
+  );
+  assert.equal(toTextCommand("depot", null, { appid: 1158940, depot_id: line, remove: true }, {}), "!depot 1158940 1158941 remove");
+  assert.throws(() => toTextCommand("depot", null, { appid: 620, depot_id: line, api_name: "A" }, {}));
+  assert.throws(() => toTextCommand("depot", null, { appid: 1158940, depot_id: "1158941", manifest: "99999999999999999999", api_name: "A" }, {}));
+});

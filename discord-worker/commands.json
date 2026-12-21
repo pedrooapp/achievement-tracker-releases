@@ -218,9 +218,16 @@
       {
         "type": 3,
         "name": "depot_id",
-        "description": "Depot number (digits only)",
+        "description": "Depot number, or paste the whole line: download_depot <appid> <depot> <manifest>",
         "required": true,
-        "max_length": 10
+        "max_length": 80
+      },
+      {
+        "type": 3,
+        "name": "manifest",
+        "description": "Manifest number (optional; read from the pasted line)",
+        "required": false,
+        "max_length": 20
       },
       {
         "type": 3,

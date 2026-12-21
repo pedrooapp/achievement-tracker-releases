@@ -109,6 +109,26 @@ class Depots(unittest.TestCase):
     def test_help_mentions_depot(self):
         self.assertIn("!depot", sync.HELP)
 
+    def test_pasted_console_line_keeps_manifest(self):
+        feed = {"games": {}}
+        sync.apply_command(feed, sync.parse_command("!depot download_depot 1158940 1158941 88109428883594882 ACH_1;ACH_2 label=Old"), 1)
+        d = feed["games"]["1158940"]["depots"]["1158941"]
+        self.assertEqual(d["manifest"], "88109428883594882")
+        self.assertEqual(d["achievements"], ["ACH_1", "ACH_2"])
+        # Atualizar sem manifest mantém o anterior; manifest=none tira.
+        sync.apply_command(feed, sync.parse_command("!depot 1158940 1158941 apiname=ACH_3"), 2)
+        self.assertEqual(feed["games"]["1158940"]["depots"]["1158941"]["manifest"], "88109428883594882")
+        sync.apply_command(feed, sync.parse_command("!depot 1158940 1158941 apiname=ACH_3 manifest=none"), 3)
+        self.assertNotIn("manifest", feed["games"]["1158940"]["depots"]["1158941"])
+        sync.apply_command(feed, sync.parse_command("!depot download_depot 1158940 1158941 88109428883594882 remove"), 4)
+        self.assertNotIn("1158940", feed["games"])
+
+    def test_bad_manifest(self):
+        with self.assertRaises(sync.CommandError):
+            sync.apply_command({"games": {}}, sync.parse_command("!depot 1158940 1158941 ACH_1 manifest=12a"), 1)
+        with self.assertRaises(sync.CommandError):
+            sync.apply_command({"games": {}}, sync.parse_command("!depot 1158940 1158941 ACH_1 manifest=99999999999999999999"), 1)
+
 
 class Obtainability(unittest.TestCase):
     def test_ach_obtainability_and_tags(self):

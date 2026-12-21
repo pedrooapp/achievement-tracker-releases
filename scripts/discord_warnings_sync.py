@@ -161,7 +161,7 @@ Targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all`.
 `!ach <appid> <targets> group="Ice Level" [group_type=base|dlc|update] [group_order=N]`: puts the achievements in a named block of the list in the app (like SteamHunters' Base Game / DLC / Title Update sections; `group=none` sends them back to the base game; it never counts as a warning)
 `!shutdown <appid> <YYYY-MM-DD|now|remove> [scope=text] [achievements=none|all|ACH_1;ACH_2]` + lines `en:` / `pt:` (shutdown summary)
 `!removeshutdown <appid>`
-`!depot <appid> <depot_id> <targets> [label="Legacy build"] [branch="legacy"]` (or `apiname=…`): links a Steam depot to those achievements (the list replaces the previous one for that depot; the app shows `Depot #id` with copy / open Steam) · `!depot <appid> <depot_id> remove`
+`!depot download_depot <appid> <depot> <manifest> <targets> [label="…"] [branch="…"]`: links a depot to achievements (the list replaces the old one) · `!depot <appid> <depot> remove`
 `!remove <appid>` · `!remove <appid> <targets>` · `!show <appid>` · `!help`
 `!tag add <key>` + lines `en: Name` / `pt: Nome` · `!tag remove <key>` · `!tags`
 `!allowflagger <SteamID64>` · `!removeflagger <SteamID64>` · `!listflaggers`: Steam accounts that see the achievement flagging mode in the app (it only builds commands; publishing still needs this channel)
@@ -200,7 +200,7 @@ KNOWN_KEYS = LIST_KEYS + (
     # !badge
     "image_url", "steam_id",
     # !depot
-    "label", "branch",
+    "label", "branch", "manifest",
 )
 _KEY_RE = re.compile(r"(?:^|(?<=\s))(" + "|".join(KNOWN_KEYS) + r")=", re.I)
 # Nomes alternativos dos comandos.
@@ -298,6 +298,11 @@ def parse_command(content: str) -> Command | None:
         options["achievements"] = options.pop("shutdown_ach")
     if name in ("ach", "remove") and target is not None and args:
         args.insert(1, target)  # !ach <appid> <alvos> [obtenção]
+    if name == "depot" and args and args[0].lower() == "download_depot":
+        # Linha do console da Steam colada inteira: `download_depot <appid> <depot> [manifest]`.
+        args = args[1:]
+        if len(args) >= 3 and args[2].isdigit():
+            options.setdefault("manifest", args.pop(2))
     if name == "depot" and target is not None and len(args) >= 2:
         args.insert(2, target)  # !depot <appid> <depot_id> <alvos>
     if name == "shutdown" and len(args) == 1 and options.get("date"):
@@ -1053,13 +1058,23 @@ def _depot_id(text: str) -> str:
     return str(int(t))
 
 
+def _manifest_id(text: str) -> str:
+    """Manifest da depot (`download_depot <app> <depot> <manifest>`): 1 a 20 dígitos, cabe em u64.
+    Guardado como texto (número grande demais para JavaScript)."""
+    t = (text or "").strip()
+    if not re.fullmatch(r"\d{1,20}", t) or not 0 < int(t) <= 18_446_744_073_709_551_615:
+        raise CommandError(f"`{t}` is not a valid manifest number (digits only).")
+    return str(int(t))
+
+
 def _one_line(text: str, limit: int) -> str:
     return " ".join((text or "").split())[:limit].strip()
 
 
 def _apply_depot(games: dict, cmd: Command) -> None:
-    """`!depot <appid> <depot_id> <alvos> [label=…] [branch=…]` ou `!depot <appid> <depot_id> remove`."""
-    usage = 'Usage: `!depot <appid> <depot_id> <ACH|ACH_1;ACH_2> [label="…"] [branch="…"]` or `!depot <appid> <depot_id> remove`'
+    """`!depot <appid> <depot_id> <alvos> [manifest=…] [label=…] [branch=…]` ou `!depot <appid> <depot_id> remove`.
+    Também aceita a linha do console colada: `!depot download_depot <appid> <depot> <manifest> <alvos>`."""
+    usage = 'Usage: `!depot download_depot <appid> <depot> <manifest> <ACH|ACH_1;ACH_2> [label="…"] [branch="…"]` or `!depot <appid> <depot_id> remove`'
     if len(cmd.args) != 3:
         raise CommandError(usage)
     app_id, depot_id = _app_id(cmd.args[0]), _depot_id(cmd.args[1])
@@ -1081,11 +1096,17 @@ def _apply_depot(games: dict, cmd: Command) -> None:
     if depot_id not in depots and len(depots) >= MAX_DEPOTS_PER_GAME:
         raise CommandError(f"`{app_id}` already has {MAX_DEPOTS_PER_GAME} depots linked.")
     current = depots.get(depot_id, {})
+    if "manifest" in cmd.options:
+        manifest = _manifest_id(cmd.options["manifest"]) if cmd.options["manifest"].strip() not in ("", "none") else ""
+    else:
+        manifest = current.get("manifest", "")
     entry = {
         "label": _one_line(cmd.options["label"], DEPOT_LABEL_MAX) if "label" in cmd.options else current.get("label", ""),
         "branch": _one_line(cmd.options["branch"], DEPOT_BRANCH_MAX) if "branch" in cmd.options else current.get("branch", ""),
         "achievements": targets,
     }
+    if manifest:
+        entry["manifest"] = manifest
     depots[depot_id] = entry
     # Ordem fixa (por número): o arquivo só muda quando o conteúdo muda.
     game["depots"] = {k: depots[k] for k in sorted(depots, key=int)}
