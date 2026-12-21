@@ -315,3 +315,16 @@ test("/badge: só admins; /help cabe numa mensagem e cita /badge", async () => {
   assert.match(help, /\/badge create/);
   assert.match(help, /the app picks them up/, "a última linha da ajuda não pode ser cortada");
 });
+
+test("/depot vira !depot (vincular e remover) e valida o número", () => {
+  assert.equal(
+    toTextCommand("depot", null, { appid: 367520, depot_id: "012345", api_name: "Pedro Approbato ; ACH_2", label: "Legacy | build", branch: "legacy" }, {}),
+    '!depot 367520 12345 apiname=Pedro Approbato;ACH_2 label="Legacy / build" branch=legacy',
+  );
+  assert.equal(toTextCommand("depot", null, { appid: 620, depot_id: "5", remove: true }, {}), "!depot 620 5 remove");
+  assert.throws(() => toTextCommand("depot", null, { appid: 620, depot_id: "0", api_name: "A" }, {}));
+  assert.throws(() => toTextCommand("depot", null, { appid: 620, depot_id: "12a", api_name: "A" }, {}));
+  assert.throws(() => toTextCommand("depot", null, { appid: 620, depot_id: "5" }, {}));
+  // Texto do Flag mode colado no /apply.
+  assert.equal(toTextCommand("apply", null, { command: "!depot 620 5 apiname=A label=x" }, {}), "!depot 620 5 apiname=A label=x");
+});

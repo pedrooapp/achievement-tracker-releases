@@ -169,6 +169,20 @@ The app builds the image address from `image` (a plain file name, never a path o
 `https://raw.githubusercontent.com/pedrooapp/achievement-tracker-releases/main/badges/<image>`. A new image
 gets a new file name, so the old picture never lingers in caches; the old file is deleted.
 
+## Depots linked to achievements (admins only)
+
+When an achievement needs a specific build (for example an older version where it still unlocks), admins link
+the Steam depot to it. Players see `Depot #id` on the achievement, with "Copy number", "Copy console command"
+(`download_depot <appid> <depot>`, which they paste into Steam themselves), "Open in Steam" / "Install game" and
+"Open Steam console". The app never downloads or installs anything; Steam decides ownership and eligibility.
+
+- `/depot appid:367520 depot_id:367521 api_name:ACH_1;ACH_2 label:Legacy build branch:legacy`
+- `!depot 367520 367521 apiname=ACH_1;ACH_2 label="Legacy build" branch=legacy` (also from the app's Flag mode)
+- `/depot appid:367520 depot_id:367521 remove:true` or `!depot 367520 367521 remove`
+
+`api_name` replaces that depot's achievement list; `label` and `branch` stay when not given. In the feed:
+`games.<appid>.depots.<depot_id> = {"label": "…", "branch": "…", "achievements": ["ACH_1", "ACH_2"]}`.
+
 ## In-app flagging mode (allowed flaggers)
 
 Admins choose which Steam accounts see the flagging mode in the app's game details (select achievements by

@@ -205,6 +205,53 @@
     ]
   },
   {
+    "name": "depot",
+    "description": "Link a Steam depot to achievements (or remove the link)",
+    "options": [
+      {
+        "type": 4,
+        "name": "appid",
+        "description": "Steam AppID",
+        "required": true,
+        "min_value": 1
+      },
+      {
+        "type": 3,
+        "name": "depot_id",
+        "description": "Depot number (digits only)",
+        "required": true,
+        "max_length": 10
+      },
+      {
+        "type": 3,
+        "name": "api_name",
+        "description": "API names separated by ; (spaces OK). Replaces this depot's list",
+        "required": false,
+        "max_length": 1000
+      },
+      {
+        "type": 3,
+        "name": "label",
+        "description": "Optional name, e.g. Legacy build",
+        "required": false,
+        "max_length": 60
+      },
+      {
+        "type": 3,
+        "name": "branch",
+        "description": "Optional branch hint (info only)",
+        "required": false,
+        "max_length": 40
+      },
+      {
+        "type": 5,
+        "name": "remove",
+        "description": "Unlink this depot from the game",
+        "required": false
+      }
+    ]
+  },
+  {
     "name": "show",
     "description": "Show what is published for a game",
     "options": [

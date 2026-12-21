@@ -192,8 +192,15 @@ export function steamId64Of(v) {
 const APPLY_COMMANDS = [
   "ach", "setwarning", "clearwarning", "fix", "fixed", "cleartags", "clear_tags", "notags",
   "shutdown", "setshutdown", "removeshutdown", "remove", "tag",
-  "allowflagger", "addflagger", "removeflagger", "delflagger", "set", "badge",
+  "allowflagger", "addflagger", "removeflagger", "delflagger", "set", "badge", "depot",
 ];
+
+/** Número de depot: só dígitos, 1..4294967295. */
+export function depotIdOf(v) {
+  const id = clean(v);
+  if (!/^\d{1,10}$/.test(id) || Number(id) <= 0 || Number(id) > 4294967295) throw new UserError("`depot_id` must be the depot number (digits only).");
+  return String(Number(id));
+}
 
 /** Texto colado no /apply (ex.: o comando do Flag mode do app) → o mesmo comando, validado. */
 export function applyTextOf(v) {
@@ -391,6 +398,14 @@ export function toTextCommand(name, sub, values, feed, resolved) {
       const app = appIdOf(values.appid);
       return clean(values.api_name) ? `!remove ${app} apiname=${targetsOf(values.api_name, "api_name")}` : `!remove ${app}`;
     }
+    case "depot": {
+      const head = `!depot ${appIdOf(values.appid)} ${depotIdOf(values.depot_id)}`;
+      if (values.remove === true) return `${head} remove`;
+      const out = [head, `apiname=${targetsOf(values.api_name, "api_name")}`];
+      if (clean(values.label)) out.push(quoteOpt("label", clean(values.label).replace(/\|/g, "/").slice(0, 60)));
+      if (clean(values.branch)) out.push(quoteOpt("branch", clean(values.branch).replace(/\|/g, "/").slice(0, 40)));
+      return out.join(" ");
+    }
     case "apply":
       return applyTextOf(values.command);
     case "set":
@@ -419,10 +434,11 @@ const HELP = [
   "`/ach` mark achievements: `obtainability` (unobtainable · possibly_obtainable · broken_but_obtainable · none), `add_tags` / `remove_tags`, `date` + `frequency` (date_sensitive: the day it unlocks; once · yearly), `dlc_app_id` (dlc_required), note",
   "`/shutdown` servers shutting down on a date (`YYYY-MM-DD`) or already off (`now`); `achievements`: none · all · `ACH_1;ACH_2` · `/removeshutdown` takes it off",
   "`/remove` a game or achievements · `/show` what's published · `/tag add|remove|list` names for your tags",
-  "`/apply command:` paste a text command (`!ach …`, `!shutdown …`, e.g. from the app's Flag mode); it is published like a slash command.",
+  "`/depot` link a depot to achievements (`api_name` replaces its list; `label`, `branch`) · `remove:true` unlinks",
+  "`/apply command:` paste a text command (`!ach …`, `!shutdown …`, e.g. from the app's Flag mode).",
   "`/allowflagger` · `/removeflagger` · `/listflaggers`: Steam accounts (SteamID64) that see the app's flagging mode (it only builds commands).",
-  "`/set create|edit|addgames|removegames|refresh|delete|list|show`: Official Sets, numbered in creation order. Fields: `tag` (franchise · developer · others), `apps` (AppIDs, comma-separated), names/descriptions en/pt/es, `cover` (AppID; `none` = random), `color`, `order`. `edit` changes only what you pass; `refresh` re-reads Steam names and achievement counts.",
-  "`/badge create|edit|give|remove|delete|list|show`: Profile badges, numbered in creation order. `create`: `name_en` (+ pt/es, descriptions) and the `image` attached (png · webp · jpg · gif, 256 KB max). `give` / `remove`: badge `id` + player `steam_id`. `edit` changes only what you pass.",
+  "`/set create|edit|addgames|removegames|refresh|delete|list|show`: Official Sets, numbered in creation order. Fields: `tag` (franchise · developer · others), `apps` (AppIDs), names/descriptions en/pt/es, `cover` (AppID; `none` = random), `color`, `order`. `edit` changes only what you pass; `refresh` re-reads Steam.",
+  "`/badge create|edit|give|remove|delete|list|show`: Profile badges, numbered in creation order. `create`: `name_en` (+ pt/es, descriptions) and the `image` attached (png · webp · jpg · gif, 256 KB max). `give` / `remove`: badge `id` + player `steam_id`.",
   `Built-in tags: ${BUILTIN_TAGS.join(", ")} (new keys work too)`,
   "Notified: obtainability → players without that achievement · `none` / removing a mark or shutdown → the same players (can unlock now) · `date` → players without it, that day · shutdown → players below 100% · tags → nobody.",
   "Changes are published in about 1 minute (✅ on the message, or ❌ with the reason); the app picks them up within ~15 seconds after that.",

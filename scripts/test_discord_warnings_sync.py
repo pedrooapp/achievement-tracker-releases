@@ -75,6 +75,41 @@ class SpacesInApiNames(unittest.TestCase):
             run({"games": {}}, "!ach 5 apiname=Bad=Name unobtainable")
 
 
+class Depots(unittest.TestCase):
+    def test_link_update_and_remove(self):
+        feed = {"games": {}}
+        run(feed, '!depot 367520 12345 apiname=Pedro Approbato;ACH_2 label="Legacy   build" branch=legacy')
+        d = feed["games"]["367520"]["depots"]["12345"]
+        self.assertEqual(d, {"label": "Legacy build", "branch": "legacy", "achievements": ["Pedro Approbato", "ACH_2"]})
+        # Nova lista substitui a anterior; label/branch ficam se não vierem.
+        run(feed, "!depot 367520 012345 ACH_3")
+        d = feed["games"]["367520"]["depots"]["12345"]
+        self.assertEqual((d["achievements"], d["label"], d["branch"]), (["ACH_3"], "Legacy build", "legacy"))
+        run(feed, "!depot 367520 999 ACH_1")
+        self.assertEqual(list(feed["games"]["367520"]["depots"]), ["999", "12345"])
+        run(feed, "!depot 367520 999 remove")
+        run(feed, "!depot 367520 12345 remove")
+        # Jogo só com depots: some quando a última sai (e não some enquanto houver depot).
+        self.assertNotIn("367520", feed["games"])
+
+    def test_game_with_only_depots_is_kept(self):
+        feed = {"games": {}}
+        run(feed, "!depot 620 5 ACH_1")
+        run(feed, "!help")
+        self.assertIn("620", feed["games"])
+        self.assertFalse(sync.is_empty_game(feed["games"]["620"]))
+
+    def test_invalid(self):
+        feed = {"games": {}}
+        for bad in ("!depot 620 0 ACH_1", "!depot 620 abc ACH_1", "!depot 620 99999999999 ACH_1", "!depot 620 5 all", "!depot 620 5", "!depot 620 5 remove"):
+            with self.assertRaises(sync.CommandError, msg=bad):
+                run(feed, bad)
+        self.assertEqual(feed["games"], {})
+
+    def test_help_mentions_depot(self):
+        self.assertIn("!depot", sync.HELP)
+
+
 class Obtainability(unittest.TestCase):
     def test_ach_obtainability_and_tags(self):
         feed = {"games": {}}

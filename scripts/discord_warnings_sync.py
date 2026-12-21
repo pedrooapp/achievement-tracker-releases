@@ -161,6 +161,7 @@ Targets: one API name, several with `;` (`ACH_1;ACH_2`) or `all`.
 `!ach <appid> <targets> group="Ice Level" [group_type=base|dlc|update] [group_order=N]`: puts the achievements in a named block of the list in the app (like SteamHunters' Base Game / DLC / Title Update sections; `group=none` sends them back to the base game; it never counts as a warning)
 `!shutdown <appid> <YYYY-MM-DD|now|remove> [scope=text] [achievements=none|all|ACH_1;ACH_2]` + lines `en:` / `pt:` (shutdown summary)
 `!removeshutdown <appid>`
+`!depot <appid> <depot_id> <targets> [label="Legacy build"] [branch="legacy"]` (or `apiname=…`): links a Steam depot to those achievements (the list replaces the previous one for that depot; the app shows `Depot #id` with copy / open Steam) · `!depot <appid> <depot_id> remove`
 `!remove <appid>` · `!remove <appid> <targets>` · `!show <appid>` · `!help`
 `!tag add <key>` + lines `en: Name` / `pt: Nome` · `!tag remove <key>` · `!tags`
 `!allowflagger <SteamID64>` · `!removeflagger <SteamID64>` · `!listflaggers`: Steam accounts that see the achievement flagging mode in the app (it only builds commands; publishing still needs this channel)
@@ -198,6 +199,8 @@ KNOWN_KEYS = LIST_KEYS + (
     "tag", "apps", "cover", "color", "order", *SET_TEXT_KEYS,
     # !badge
     "image_url", "steam_id",
+    # !depot
+    "label", "branch",
 )
 _KEY_RE = re.compile(r"(?:^|(?<=\s))(" + "|".join(KNOWN_KEYS) + r")=", re.I)
 # Nomes alternativos dos comandos.
@@ -295,6 +298,8 @@ def parse_command(content: str) -> Command | None:
         options["achievements"] = options.pop("shutdown_ach")
     if name in ("ach", "remove") and target is not None and args:
         args.insert(1, target)  # !ach <appid> <alvos> [obtenção]
+    if name == "depot" and target is not None and len(args) >= 2:
+        args.insert(2, target)  # !depot <appid> <depot_id> <alvos>
     if name == "shutdown" and len(args) == 1 and options.get("date"):
         args.append(options.pop("date"))
 
@@ -755,6 +760,7 @@ def is_empty_game(game: dict) -> bool:
         or game.get("achievement_groups")
         or game.get("summary_en")
         or game.get("summary_pt")
+        or game.get("depots")
     )
 
 
@@ -1019,6 +1025,9 @@ def _apply(feed: dict, cmd: Command, now: int) -> str | None:
             for app_id in _uses_tag(feed, key):
                 _touch(feed["games"][app_id])
 
+    elif cmd.name == "depot":
+        _apply_depot(games, cmd)
+
     else:
         raise CommandError(f"Unknown command `!{cmd.name}`. Type `!help`.")
 
@@ -1026,6 +1035,61 @@ def _apply(feed: dict, cmd: Command, now: int) -> str | None:
     feed["updated_at"] = now
     feed["version"] = FEED_VERSION
     return None
+
+
+# ---------------------------------------------------------------- depots
+
+
+DEPOT_LABEL_MAX = 60
+DEPOT_BRANCH_MAX = 40
+MAX_DEPOTS_PER_GAME = 50
+
+
+def _depot_id(text: str) -> str:
+    """Número da depot: só dígitos, de 1 a 4294967295."""
+    t = (text or "").strip()
+    if not re.fullmatch(r"\d{1,10}", t) or not 0 < int(t) <= 4_294_967_295:
+        raise CommandError(f"`{t}` is not a valid depot number (digits only).")
+    return str(int(t))
+
+
+def _one_line(text: str, limit: int) -> str:
+    return " ".join((text or "").split())[:limit].strip()
+
+
+def _apply_depot(games: dict, cmd: Command) -> None:
+    """`!depot <appid> <depot_id> <alvos> [label=…] [branch=…]` ou `!depot <appid> <depot_id> remove`."""
+    usage = 'Usage: `!depot <appid> <depot_id> <ACH|ACH_1;ACH_2> [label="…"] [branch="…"]` or `!depot <appid> <depot_id> remove`'
+    if len(cmd.args) != 3:
+        raise CommandError(usage)
+    app_id, depot_id = _app_id(cmd.args[0]), _depot_id(cmd.args[1])
+    if cmd.args[2].strip().lower() == "remove":
+        depots = (games.get(app_id) or {}).get("depots") or {}
+        if depot_id not in depots:
+            raise CommandError(f"Depot `{depot_id}` is not linked in `{app_id}`.")
+        game = games[app_id]
+        del depots[depot_id]
+        if not depots:
+            game.pop("depots", None)
+        _touch(game)
+        return
+    targets = _targets(cmd.args[2])
+    if targets == "all":
+        raise CommandError("List the achievements this depot is for (several with `;`).")
+    game = _game(games, app_id)
+    depots = game.setdefault("depots", {})
+    if depot_id not in depots and len(depots) >= MAX_DEPOTS_PER_GAME:
+        raise CommandError(f"`{app_id}` already has {MAX_DEPOTS_PER_GAME} depots linked.")
+    current = depots.get(depot_id, {})
+    entry = {
+        "label": _one_line(cmd.options["label"], DEPOT_LABEL_MAX) if "label" in cmd.options else current.get("label", ""),
+        "branch": _one_line(cmd.options["branch"], DEPOT_BRANCH_MAX) if "branch" in cmd.options else current.get("branch", ""),
+        "achievements": targets,
+    }
+    depots[depot_id] = entry
+    # Ordem fixa (por número): o arquivo só muda quando o conteúdo muda.
+    game["depots"] = {k: depots[k] for k in sorted(depots, key=int)}
+    _touch(game)
 
 
 # ---------------------------------------------------------------- Sets Oficiais
