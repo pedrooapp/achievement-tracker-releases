@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797870724,
+  "updated_at": 1797871053,
   "games": {
     "366260": {
       "revision": 2,
@@ -10389,7 +10389,7 @@
       "status": "servers_shutdown"
     },
     "622630": {
-      "revision": 8,
+      "revision": 9,
       "summary_en": "",
       "summary_pt": "",
       "achievements": {
@@ -10432,7 +10432,8 @@
           "tags": [],
           "note_en": "download_depot 622630 622631 6903447245733343780",
           "note_pt": "",
-          "type": ""
+          "type": "partial_broken",
+          "obtainability": "broken_but_obtainable"
         }
       },
       "status": "partial_broken"
