@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797887468,
+  "updated_at": 1797951742,
   "games": {
     "366260": {
       "revision": 2,
@@ -58556,6 +58556,29 @@
           "name": "BioShock",
           "achievements": 0,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1797288061"
+        }
+      }
+    },
+    "39": {
+      "tag": "franchise",
+      "color": "sky",
+      "order": 39,
+      "app_ids": [
+        438740,
+        795100
+      ],
+      "cover": 438740,
+      "name_en": "Friday the 13th",
+      "apps_info": {
+        "438740": {
+          "name": "Friday the 13th: The Game",
+          "achievements": 53,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438740/header.jpg?t=1704032773"
+        },
+        "795100": {
+          "name": "Friday the 13th: Killer Puzzle",
+          "achievements": 51,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/795100/header.jpg?t=1674496870"
         }
       }
     }
