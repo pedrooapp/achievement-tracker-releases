@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": 1797980468,
+  "updated_at": 1797989335,
   "games": {
     "366260": {
       "revision": 2,
@@ -58592,7 +58592,7 @@
         960420,
         1321680,
         2206320,
-        18561
+        1856190
       ],
       "name_en": "Hello Neighbor",
       "apps_info": {
@@ -58620,6 +58620,11 @@
           "name": "Hello Neighbor VR: Search and Rescue",
           "achievements": 20,
           "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2206320/header.jpg?t=1781539134"
+        },
+        "1856190": {
+          "name": "Hello Engineer: Scrap Machines Constructor",
+          "achievements": 14,
+          "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1856190/header.jpg?t=1781538423"
         }
       }
     }
